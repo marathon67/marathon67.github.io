@@ -1,0 +1,1263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
+<title>Bac à Sable</title>
+<link href="https://www.bac-a-sable.eu/feed.xml" rel="self" type="application/atom+xml"/>
+<link href="https://www.bac-a-sable.eu/" rel="alternate" type="text/html"/>
+<id>https://www.bac-a-sable.eu/</id>
+<updated>2026-12-03T10:04:18Z</updated>
+<author><name>Pierre Kessler</name></author>
+<entry><title>On the web again…</title><link href="https://www.bac-a-sable.eu/divers/webslides-revisited/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/divers/webslides-revisited/</id><published>2019-05-28T11:00:00+01:00</published><updated>2019-05-28T11:00:00+01:00</updated><summary>Après deux ans de silence, on redémarre…</summary><content type="html">&lt;h2 id=&quot;deux-ans-de-silence&quot;&gt;Deux ans de silence&lt;/h2&gt;
+&lt;p&gt;Le précédent &amp;ldquo;post&amp;rdquo; sur ce blog / site date maintenant de près de deux ans&amp;hellip; 21 septembre 2017 pour être précis.&lt;br /&gt;
+Entretemps,une fin de vie professionnelle assez chaotique. Un début de retraite plutôt &lt;em&gt;ramollo&lt;/em&gt;. Et surtout, une grosse remise en question de mes différentes activités, avec un regard plus que critique sur la qualité, entre autre, de mes photos.  &lt;/p&gt;
+&lt;p&gt;D&amp;rsquo;où un silence prolongé ici et un retrait total des différents forums où je sévissais. Le coup de blues, rien de bien original.  &lt;/p&gt;
+&lt;h2 id=&quot;un-redémarrage-modeste&quot;&gt;Un redémarrage modeste&lt;/h2&gt;
+&lt;p&gt;J&amp;rsquo;ai définitivement renoncé à jouer dans &lt;em&gt;la cour des grands&lt;/em&gt;. Et me satisfais aujourd&amp;rsquo;hui d&amp;rsquo;images moyennes, mais qui me font plaisir. Avec quelques regrets néanmoins du temps passé à tourner en rond pour lever certaines de mes difficultés techniques, en photo ou en informatique.&lt;br /&gt;
+Des regrets aussi de certains achats de matériel, qui se sont avérés fort discutables&amp;hellip;&lt;/p&gt;
+&lt;p&gt;Il me reste juste une envie de partager, sans vouloir donner de leçons ou de cours à quiconque, mes petites découvertes et mes divers errements. Quelques enthousiasmes ou quelques agacements. Et si ça peut servir à quelqu&amp;rsquo;un ou en amuser un autre&amp;hellip;&lt;/p&gt;
+&lt;h2 id=&quot;évolutions&quot;&gt;Évolutions&lt;/h2&gt;
+&lt;p&gt;Évidemment, depuis 2017, nombre de changements dans les façons de faire, logiciels et matériels utillisés. Avec pas mal de satisfaction dans le cas des &lt;em&gt;softs&lt;/em&gt;. On se reparle de tout ça dans un prochain billet&amp;hellip;&lt;/p&gt;</content></entry>
+<entry><title>WebSlides.js, revisité</title><link href="https://www.bac-a-sable.eu/twine/webslides-revisited/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/webslides-revisited/</id><published>2017-09-21T15:00:00+01:00</published><updated>2017-09-21T15:00:00+01:00</updated><summary>Améliorer Webslides.js par une extension bien utile.</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#la-feuille-de-style&quot;&gt;La feuille de style&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#le-fichier-indexhtml&quot;&gt;Le fichier index.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Si vous êtes adepte de &lt;strong&gt;Powerpoint&lt;/strong&gt; ou apparenté, vous utilisez probablement l&amp;rsquo;apparition d&amp;rsquo;éléments successifs sur la même diapo. Lignes de texte, portions de graphiques&amp;hellip; Pour produire ces effets, il manque à &lt;strong&gt;WebSlides.js&lt;/strong&gt; une possibilité d&amp;rsquo;animation à l&amp;rsquo;intérieur d&amp;rsquo;une section.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id=&quot;merci-tatsuya-iwamatsu&quot;&gt;Merci, Tatsuya Iwamatsu&lt;/h1&gt;
+&lt;p&gt;L&amp;rsquo;auteur original de &lt;strong&gt;Webslides.js&lt;/strong&gt; ne semblant pas désireux d&amp;rsquo;ajouter cette fonctionnalité dans l&amp;rsquo;immédiat, un autre développeur, &lt;strong&gt;Tatsuya Iwamatsu&lt;/strong&gt;, propose sur Github une extension à &lt;strong&gt;Webslides&lt;/strong&gt;. Nommée &lt;a href=&quot;https://github.com/iwamatsu0430/WebSlidesAnimation&quot; target=&quot;_blank&quot;&gt;WebSlidesAnimation&lt;/a&gt;, cette extension permet d&amp;rsquo;ajouter, à l&amp;rsquo;intérieur d&amp;rsquo;une section (diapositive), des effets d&amp;rsquo;animation par apparition/disparition ou mouvement des objets. Un peu de Javascript, un peu de CSS : &lt;strong&gt;WebslideAnimation&lt;/strong&gt; est facile à mettre en œuvre et bien efficace. &lt;/p&gt;
+&lt;p&gt;Pour vous en convaincre, j&amp;rsquo;ai modifié ma &lt;a href=&quot;https://www.bac-a-sable.eu/platypus/&quot; target=&quot;_blank&quot;&gt;démonstration de Webslides.js&lt;/a&gt; en intégrant l&amp;rsquo;extension &lt;strong&gt;WebslidesAnimation&lt;/strong&gt;. J&amp;rsquo;en est profité pour mettre à jour Webslides.js, qui en est maintenant à sa version &lt;strong&gt;1.50&lt;/strong&gt;.&lt;/p&gt;
+&lt;h1 id=&quot;intégrer-webslidesanimation&quot;&gt;Intégrer WebSlidesAnimation&lt;/h1&gt;
+&lt;p&gt;La documentation de &lt;strong&gt;WebslidesAnimation&lt;/strong&gt; est relativement claire et explicite. Pour résumer, il faut rajouter quelques lignes au code HTML de votre page, charger un fichier .css et un script .js. Vous pouvez télécharger l&amp;rsquo;ensemble du code de mon exemple depuis le &lt;a href=&quot;https://github.com/marathon67/platypus&quot; target=&quot;_blank&quot;&gt;dépôt Github&lt;/a&gt; correspondant : &lt;/p&gt;
+&lt;h3 id=&quot;la-feuille-de-style&quot;&gt;La feuille de style&lt;/h3&gt;
+&lt;p&gt;Je ne modifie pas la feuille de style de Websildes, mais rajoute une nouvelle feuille, custom.css, dans laquelle je fais mes surcharges et mes ajouts. Ceci m&amp;rsquo;évite bien des pertes de temps au moment des mises à jour assez fréquentes de &lt;strong&gt;Webslides&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Voici ci-dessous le contenu actuel de ma feuille de style :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;.animate-show {
+    display: none !important;
+  }
+  .animate-show.animated {
+    display: inherit !important;
+  }
+
+  .animate-show-visibility {
+    opacity: 0 !important;
+    visibility: hidden;
+  }
+  .animate-show-visibility.animated {
+    opacity: 1 !important;
+    visibility: visible;
+  }
+
+  .animate-hide {
+    display: inherit !important;
+  }
+  .animate-hide.animated {
+    display: none !important;
+  }
+
+  .animate-hide-visibility {
+    opacity: 1 !important;
+  }
+  .animate-hide-visibility.animated {
+    opacity: 0 !important;
+  }
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;le-fichier-indexhtml&quot;&gt;Le fichier index.html&lt;/h3&gt;
+&lt;p&gt;Chargement des feuilles de style :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;   &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; type=&#x27;text/css&#x27; media=&#x27;all&#x27; href=&amp;quot;static/css/webslides.css&amp;quot;&amp;gt;
+   &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; type=&#x27;text/css&#x27; media=&#x27;all&#x27; href=&amp;quot;static/css/svg-icons.css&amp;quot;&amp;gt;
+   &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; type=&#x27;text/css&#x27; media=&#x27;all&#x27; href=&amp;quot;static/css/custom.css&amp;quot;&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Puis modification de la section 6, une photo plein écran avec une légende apparaissant au dessus après utilisation de la roulette de la souris ou de la touche [Flèche vers le bas] du clavier. 
+Notez les deux lignes comprenant &lt;em&gt;data&lt;/em&gt;. La première indique le nombre total d&amp;rsquo;étapes d&amp;rsquo;animation dans la section : &lt;code&gt;data-step-count=1&lt;/code&gt; La seconde indique quel élément de la page doit apparaître : &lt;code&gt;animate-show&quot; data-step=1&lt;/code&gt;.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;section&amp;gt;
+  &amp;lt;!-- Overlay/Opacity: [class*=&amp;quot;bg-&amp;quot;] &amp;gt; .background.dark or .light --&amp;gt;
+    &amp;lt;span data-step-count=1&amp;gt;&amp;lt;/span&amp;gt;
+    &amp;lt;span class=&amp;quot;background&amp;quot; style=&amp;quot;background-image:url(&#x27;static/images/ayers_rock.jpg&#x27;)&amp;quot;&amp;gt;&amp;lt;/span&amp;gt;
+    &amp;lt;div class=&amp;quot;wrap&amp;quot;&amp;gt;
+      &amp;lt;div class=&amp;quot;content-left bg-trans-dark fadeInUp animate-show&amp;quot; data-step=1&amp;gt;
+        &amp;lt;h2&amp;gt;&amp;lt;strong&amp;gt;Projet Ornithorynque&amp;lt;/strong&amp;gt;&amp;lt;/h2&amp;gt;
+        &amp;lt;p&amp;gt;Découvrez ici les travaux des élèves de CP de la classe de Madame Marckert ... après les congés d&#x27;été.&amp;lt;/p&amp;gt;
+      &amp;lt;/div&amp;gt;
+    &amp;lt;/div&amp;gt; 
+&amp;lt;/section&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Et enfin, chargement du nouveau script .js, en fin de fichier HTML évidemment.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;    &amp;lt;script src=&amp;quot;static/js/webslides.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;
+    &amp;lt;script src=&amp;quot;static/js/webslides-animation.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;
+    &amp;lt;script defer src=&amp;quot;static/js/svg-icons.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;
+    &amp;lt;script type=&#x27;text/javascript&#x27; src=&#x27;https://cdn.knightlab.com/libs/soundcite/latest/js/soundcite.min.js&#x27;&amp;gt;&amp;lt;/script&amp;gt;
+    &amp;lt;script&amp;gt;
+      window.ws = new WebSlides();
+      new WebSlidesAnimation(window.ws);
+    &amp;lt;/script&amp;gt;
+  &amp;lt;/body&amp;gt;
+&amp;lt;/html&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Et voilà, rien de bien compliqué. Il me reste à espérer que vous trouverez beaucoup de plaisir et/ou d&amp;rsquo;utilité à utiliser ce &lt;strong&gt;Webslides.js&lt;/strong&gt; enrichi.&lt;/p&gt;</content></entry>
+<entry><title>WebSlides, un outil de storytelling</title><link href="https://www.bac-a-sable.eu/twine/Vous-prendrez-bien-un-doigt-de-storytelling/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/Vous-prendrez-bien-un-doigt-de-storytelling/</id><published>2017-07-07T15:00:00+01:00</published><updated>2017-07-07T15:00:00+01:00</updated><summary>Raconter efficacement une histoire en ligne, sans forcémment la rendre interactive.</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ma fille me demande : &lt;span style=&quot;font-style:normal&quot;&gt;&amp;ldquo;Aurais-tu une solution sympa pour mettre en ligne les dessins de mes élèves&amp;hellip; un projet artistique sur les ornithorynques ?&amp;rdquo;&lt;/span&gt; Et c&amp;rsquo;est en cherchant comment faire que j&amp;rsquo;ai trouvé &lt;strong&gt;WebSlides&lt;/strong&gt; au détour de GitHub&amp;hellip;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id=&quot;vu-sur-le-web&quot;&gt;Vu sur le Web&lt;/h1&gt;
+&lt;p&gt;Vous avez certainement vu, dans les journaux en ligne, par exemple, de ces articles un peu longs qui intègrent de grandes images, des vidéos en pleine page et des textes fouillés, dans une présentation inspirée des sites &amp;ldquo;One pager&amp;rdquo; ? Attention, je ne vise pas ici à recréer les grosses machines que vous trouverez &lt;a href=&quot;http://www.arte.tv/sites/webdocs/&quot; target=&quot;_blank&quot;&gt;sur Arte&lt;/a&gt; : superbes, spectulaires mais qui demandent des moyens financiers, techniques, humains&amp;hellip; qui ne sont pas à la portée du premier venu. Et dépassent largement mes possibilités.&lt;/p&gt;
+&lt;p&gt;Je ne m&amp;rsquo;arrêterai pas non plus aux nombreuses réalisations de Réseau Canopé, comme la série &lt;a href=&quot;https://www.reseau-canope.fr/raconte-ta-ville/webdoc/20162017.html&quot; target=&quot;_blank&quot;&gt;Raconte ta ville&lt;/a&gt;. Il s&amp;rsquo;agit là de webdocumentaires réalisés par des classes avec la solution &lt;a href=&quot;http://www.klynt.net/fr/&quot; target=&quot;_blank&quot;&gt;Klynt&lt;/a&gt;. Klynt est un outil superbe, très utilisé par les grands médias, et suffisament facile à prendre en main pour travailler avec des élèves. Il a néanmoins l&amp;rsquo;inconvénient d&amp;rsquo;un prix non négligeable&amp;hellip;&lt;/p&gt;
+&lt;p&gt;Ce que je recherche, c&amp;rsquo;est une présentation simple et gratuite, pour mettre en ligne une ou deux interviews de façon plaisante et efficace. Ou un conte illustré. Sans tomber dans ces présentations de site à l&amp;rsquo;ancienne, avec une malheureuse vidéo en petit format qui se bat en duel avec trois bouts de texte. Quand ce n&amp;rsquo;est pas avec des bannières de pub, toutes choses que je supporte de plus en plus difficilement.  &lt;/p&gt;
+&lt;p&gt;Il y a quelques années, pour réaliser un &lt;a href=&quot;http://formation.crdp-strasbourg.fr/webdoc/roman_photo/haute_bruche/s_entendre/&quot; target=&quot;_blank&quot;&gt;roman-photo en ligne&lt;/a&gt; avec des élèves de lycée, j&amp;rsquo;avais découvert &lt;a href=&quot;http://blog.evolya.fr/labo/fr/jdocumentary-v2/&quot; target=&quot;_blank&quot;&gt;JDocumentary&lt;/a&gt;. Malheureusement, cet outil n&amp;rsquo;est plus maintenu par son auteur et utilise des technologies obsolètes, comme le &lt;em&gt;plugin Flash&lt;/em&gt;.&lt;/p&gt;
+&lt;h1 id=&quot;webslides-un-framework-de-présentation&quot;&gt;WebSlides, un framework de présentation&lt;/h1&gt;
+&lt;p&gt;D&amp;rsquo;où ma satifaction d&amp;rsquo;avoir découvert &lt;a href=&quot;https://webslides.tv&quot; target=&quot;_blank&quot;&gt;WebSlides&lt;/a&gt;. Cet outil libre, disponible sur &lt;a href=&quot;https://github.com/webslides/webslides&quot; target=&quot;_blank&quot;&gt;Github&lt;/a&gt;, vous permettra de réaliser sans grande difficulté des présentations /sites /récits superbes. Faites directement un tour du côté des &lt;a href=&quot;https://webslides.tv/demos/&quot; target=&quot;_blank&quot;&gt;démos&lt;/a&gt; pour en voir tous le potentiel&amp;hellip; J&amp;rsquo;ai été impressionné par la qualité des résultats.&lt;/p&gt;
+&lt;p&gt;Évidemment, ce n&amp;rsquo;est pas vraiment un outil destiné à &lt;em&gt;Madame Michu&lt;/em&gt;&amp;hellip; Il s&amp;rsquo;agit d&amp;rsquo;un &lt;em&gt;framework&lt;/em&gt; &lt;strong&gt;CSS&lt;/strong&gt; + &lt;strong&gt;Javascript&lt;/strong&gt; et il nous faudra coder notre récit à la main. Utilisez pour ce faire un IDE &lt;em&gt;light&lt;/em&gt;, comme &lt;strong&gt;Sublime Text&lt;/strong&gt;, &lt;strong&gt;Atom&lt;/strong&gt; ou &lt;strong&gt;Visual Code Studio&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;J&amp;rsquo;apprécie beaucoup le compromis entre les nombreuses possibilités offertes d&amp;rsquo;une part, et la cohérence des présentations graphiques plutôt simplifiées, d&amp;rsquo;autre part. L&amp;rsquo;auteur a su faire des choix très efficaces.&lt;br /&gt;
+Vous pourrez faire défiler vos récits, au choix, horizontalement ou verticalement, par clic, scroll de la souris, touches &lt;code&gt;Fléches&lt;/code&gt; ou &lt;code&gt;Espace&lt;/code&gt; du clavier. &lt;strong&gt;WebSlides&lt;/strong&gt; fait la part belle aux éléments graphiques de grand format, comme des vidéos ou des photos plein écran.&lt;br /&gt;
+Notez l&amp;rsquo;apparition des éléments de navigation au survol par la souris du haut ou du bas de page.  &lt;/p&gt;
+&lt;p&gt;Deux ou trois petites choses me gênent toutefois avec &lt;strong&gt;Webslides&lt;/strong&gt;, malgré ses indéniables qualités.
+D&amp;rsquo;abord la présentation du code sous forme d&amp;rsquo;un interminable fichier HTML. J&amp;rsquo;aimerais bien quelque chose de plus modulaire, avec un fichier par section/page par exemple.  Chacun des écrans correspond dans le code à une balise &lt;code&gt;&amp;lt;section&amp;gt; ... &amp;lt;/section&amp;gt;&lt;/code&gt;. Voyez l&amp;rsquo;exemple ci-dessous, présentant une page avec une photo couvrant toute la partie gauche de l&amp;rsquo;écran et le texte correspondant sur la droite :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;section class=&amp;quot;fullscreen bg-apple text-apple text-context&amp;quot;&amp;gt;   &amp;lt;!-- slide 06 --&amp;gt;
+    &amp;lt;div class=&amp;quot;card-50&amp;quot;&amp;gt;      
+      &amp;lt;div class=&amp;quot;flex-content&amp;quot;&amp;gt;
+        &amp;lt;h2&amp;gt;À suivre !&amp;lt;/h2&amp;gt;
+        &amp;lt;p&amp;gt;Le site &amp;lt;em&amp;gt;Platypus&amp;lt;/em&amp;gt; est un chantier en cours.&amp;lt;/p&amp;gt;
+        &amp;lt;p class=&amp;quot;text-intro&amp;quot;&amp;gt;Retenez bien notre adresse, notez-là dans vos favoris et ne manquez pas d&#x27;y revenir au mois de septembre.&amp;lt;/p&amp;gt;
+        &amp;lt;h3 class=&amp;quot;anime zoomIn&amp;quot;&amp;gt;https://www.bac-a-sable.eu/platypus&amp;lt;/h3&amp;gt;
+      &amp;lt;/div&amp;gt;
+      &amp;lt;!-- end .flex-content--&amp;gt;
+      &amp;lt;figure&amp;gt;
+        &amp;lt;img src=&amp;quot;static/images/bushwalking.jpg&amp;quot; alt=&amp;quot;Áqaba, Jordan&amp;quot;&amp;gt;
+        &amp;lt;figcaption&amp;gt;
+          &amp;lt;a href=&amp;quot;https://unsplash.com/@dburka&amp;quot; title=&amp;quot;Daniel Burka&amp;quot;&amp;gt;
+            &amp;lt;svg class=&amp;quot;fa-camera&amp;quot;&amp;gt;
+              &amp;lt;use xlink:href=&amp;quot;#fa-camera&amp;quot;&amp;gt;&amp;lt;/use&amp;gt;
+            &amp;lt;/svg&amp;gt;
+            Daniel Burka (Unsplash)
+          &amp;lt;/a&amp;gt;
+        &amp;lt;/figcaption&amp;gt;
+      &amp;lt;/figure&amp;gt;
+    &amp;lt;/div&amp;gt;
+    &amp;lt;!-- end .card-50--&amp;gt;
+&amp;lt;/section&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Il me manque aussi la possibilité de faire apparaître un texte / un élément de page seulement au bout d&amp;rsquo;un temps donné ou après un clic de souris / un appui sur la touche &lt;code&gt;Espace&lt;/code&gt;. Pour avoir le temps d&amp;rsquo;admirer en détail une photo plein écran, avant d&amp;rsquo;en découvrir la légende. &lt;/p&gt;
+&lt;p&gt;Et enfin la documentation est remplacée par les nombreux fichiers de démo. Mais trouver dans les fichiers d&amp;rsquo;exemple (interminables, comme dit plus haut) une syntaxe précise est un peu galère.&lt;/p&gt;
+&lt;p&gt;Parmi les points positifs, le projet, disponible sur Github, est régulièrement maintenant et amélioré. Et son auteur, &lt;strong&gt;José Luis Antúnez&lt;/strong&gt; répond rapidement aux éventuelles questions posées.&lt;/p&gt;
+&lt;p&gt;De mon côté, je travaille à la mise en place d&amp;rsquo;un thème &lt;strong&gt;Jekyll&lt;/strong&gt; basé sur &lt;strong&gt;WebSlides&lt;/strong&gt;, afin de rendre la création des présentation un peu plus efficace. Au cas où les ornithorynques se présenteraient en troupeaux. Je vous en reparlerais ici, pour autant que le résultat soit satisfaisant.&lt;/p&gt;
+&lt;h1 id=&quot;webslides-pour-quoi-faire&quot;&gt;WebSlides, pour quoi faire ?&lt;/h1&gt;
+&lt;p&gt;Je compte bien utiliser cet outil de façon quasi systématique pour des récits longs. Un peu en concurrence avec &lt;a href=&quot;https://twinery.org&quot; target=&quot;_blank&quot;&gt;Twine&lt;/a&gt;, quand il n&amp;rsquo;y a pas besoin d&amp;rsquo;interactivité. Idem pour la présentation de portfolios photo, où &lt;strong&gt;WebSlides&lt;/strong&gt; remplacera efficacement les galeries classiques.
+&lt;strong&gt;WebSlides&lt;/strong&gt; fera également merveille pour des reportages et des interviews mêlant photos, vidéo et fichiers sonores.   &lt;/p&gt;
+&lt;p&gt;Je mettrais à contribution pour ces reportages &lt;a href=&quot;http://soundcite.knightlab.com/&quot; target=&quot;_blank&quot;&gt;SoundCite&lt;/a&gt;. Cet outil fourni par &lt;strong&gt;Knight Lab&lt;/strong&gt;, comme le &lt;strong&gt;TimeLine.js&lt;/strong&gt; bien connu, permet d&amp;rsquo;insérer un fichier son directement et harmonieusement dans votre texte de présentation, sans le très agaçant bouton &lt;code&gt;Cliquez pour écouter&lt;/code&gt;. &lt;strong&gt;SoundCite&lt;/strong&gt; se marie vraiment très bien avec &lt;strong&gt;WebSlides&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Prenez le temps de découvrir WebSlides et ne manquez pas de me faire part de vos impressions en commentaires&amp;hellip;&lt;/p&gt;</content></entry>
+<entry><title>Des macros pour Sugarcube</title><link href="https://www.bac-a-sable.eu/twine/des-macros-pour-sugarcube/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/des-macros-pour-sugarcube/</id><published>2017-06-15T15:00:00+01:00</published><updated>2017-06-15T15:00:00+01:00</updated><summary>Quelques outils de plus pour donner de la vie à vos histoires sous Twine.</summary><content type="html">&lt;p&gt;Sous le pseudonyme de &lt;em&gt;Chapel&lt;/em&gt;, un contributeur vient d&amp;rsquo;annoncer sur le &lt;a href=&quot;http://twinery.org/forum/&quot; target=&quot;_blank&quot;&gt;forum Twine&lt;/a&gt; la mise à disposition d&amp;rsquo;un dépôt &lt;strong&gt;Github&lt;/strong&gt; intitulé &lt;a href=&quot;https://github.com/ChapelR/custom-macros-for-sugarcube-2&quot; target=&quot;_blank&quot;&gt;Custom Macros for Sugarcube 2&lt;/a&gt;. Il y propose des scripts permettant d&amp;rsquo;enrichir vos propres histoires de quelques fonctionnalités intéressantes.&lt;/p&gt;
+&lt;p&gt;L&amp;rsquo;ensemble est destiné à &lt;strong&gt;Sugarcube 2&lt;/strong&gt; et se présente sous forme de fichiers &lt;em&gt;.js&lt;/em&gt;. Les exemples sont à copier dans la fenêtre *Modifier le Javascript de l&amp;rsquo;histoire&amp;rdquo; de Twine. Quelques outils inttéressants sont proposés à ce jour, et la liste devrait s&amp;rsquo;allonger.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Système simple d&amp;rsquo;inventaire&lt;/li&gt;
+&lt;li&gt;Système de cycles : jour et nuit, saisons, tours de jeux&amp;hellip;&lt;/li&gt;
+&lt;li&gt;Compteur de temps : décompte et affiche le temps de jeu d&amp;rsquo;un joueur&lt;/li&gt;
+&lt;li&gt;et quelques macros mineures&amp;hellip;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Notons que l&amp;rsquo;auteur a assorti cette ressource d&amp;rsquo;une documentation complète.&lt;/p&gt;
+&lt;p&gt;P.S. Allez faire un tour dans la partie &lt;a href=&quot;https://www.bac-a-sable.eu/aventures&quot;&gt;Aventures&lt;/a&gt; de ce blog, vous y trouverez aussi pas mal de snippets à &lt;em&gt;grappiller&lt;/em&gt;.&lt;/p&gt;
+&lt;div class=&quot;footnote&quot;&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn:snippets&quot;&gt;
+&lt;p&gt;Petits bouts de code utiles, partagés par un développeur et à recopier dans votre propre application / histoire.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:snippets&quot; title=&quot;Retour à la note 1&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content></entry>
+<entry><title>Mon choix de thèmes pour Jekyll</title><link href="https://www.bac-a-sable.eu/jekyll/mon-choix-de-themes-jekyll/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/jekyll/mon-choix-de-themes-jekyll/</id><published>2017-06-08T16:37:00+01:00</published><updated>2017-06-08T16:37:00+01:00</updated><summary>Libres, gratuits : à imaginer avec vos photos et vos couleurs.</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#les-thèmes-officiels&quot;&gt;Les thèmes officiels&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-thèmes-one-page&quot;&gt;Les thèmes One Page&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-thèmes-à-la-pinterest&quot;&gt;Les thèmes À la Pinterest&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-thèmes-classiques&quot;&gt;Les thèmes classiques&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-thèmes-starter&quot;&gt;Les thèmes Starter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-thèmes-photo&quot;&gt;Les thèmes Photo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-inclassables&quot;&gt;Les inclassables&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ceci n&amp;rsquo;est pas une recension exhaustive, critique&amp;hellip; des thèmes disponibles. Juste une liste de ceux que j&amp;rsquo;ai repérés et qui, pour des raisons diverses, ont su me séduire.
+Ils intègrent des fonctionnalités usuelles sur un site moderne : design &lt;em&gt;responsive&lt;/em&gt;, barre de navigation fixe, menu &lt;em&gt;hamburger&lt;/em&gt;&amp;hellip; Certains sont pourvus d&amp;rsquo;une documentation très complète pour aider à les personnaliser.
+Nombre d&amp;rsquo;entre eux sont des portages sous Jekyll de thèmes pré-exitants.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id=&quot;les-thèmes-officiels&quot;&gt;Les thèmes &lt;em&gt;officiels&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trois thèmes distribués avec Jekyll ou directement proposés par l&amp;rsquo;équipe des auteurs. Une référence pour un codage propre des thèmes, à étudier pour apprendre à personnaliser vos sites.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Minima&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://jekyll.github.io/minima/History.html&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/jekyll/minima&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteurs : Joel Glovier, Ben Balter, Parker Moore et d&amp;rsquo;autres&lt;/dd&gt;
+&lt;dd&gt;Minima est le thème par défaut installé d&amp;rsquo;origine avec toute nouvelle instance de Jekyll. Simple mais efficace, une référence.&lt;/dd&gt;
+&lt;dt&gt;Swiss&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://broccolini.net/swiss/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/jekyll/minima&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Diana Mounter&lt;/dd&gt;
+&lt;dd&gt;Swiss est un thème typographique, aux titres énormes, inspiré par le design &amp;hellip;suisse. Très élégant dans sa simplicité.&lt;/dd&gt;
+&lt;dt&gt;Athena&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://broccolini.net/athena/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/broccolini/athena&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Diana Mounter&lt;/dd&gt;
+&lt;dd&gt;Encore une création très épurée de Diana Mounter. Convient parfaitement à un blog très textuel, par exemple.&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;h3 id=&quot;les-thèmes-one-page&quot;&gt;Les thèmes &lt;em&gt;One Page&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Une présentation moderne de votre site : au lieu de parcourir diverses pages, tout le contenu se concentre sur une unique page divisée en plusieurs sections, vers lesquelles le visteur va &lt;em&gt;glisser&lt;/em&gt; successivement. Cette structure ne convient pas vraiment à des sites très complexes. Elle est parfaitement adaptée à la présentation d&amp;rsquo;un projet, d&amp;rsquo;une association ou d&amp;rsquo;une petite entreprise.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Single Paged&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://t413.com/SinglePaged/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/t413/SinglePaged#fancy-jekyll-powered-single-page-site&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Tim O&amp;rsquo;Brien&lt;/dd&gt;
+&lt;dt&gt;Agency&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://y7kim.github.io/agency-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/y7kim/agency-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Rick K.&lt;/dd&gt;
+&lt;dt&gt;Hyperspace&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.gitlab.io/hyperspace-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/hyperspace-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur :  &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dt&gt;Grayscale&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://jekyll-themes.gitlab.io/grayscale/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://startbootstrap.com/template-overviews/grayscale/&quot; target=&quot;_blank&quot;&gt;Téléchargement&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : David Miller&lt;/dd&gt;
+&lt;dt&gt;Solid State&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.gitlab.io/solid-state-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/solid-state-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur :  &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dt&gt;Urban&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://teal-worm.cloudvent.net/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/CloudCannon/urban-jekyll-template&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : CloudCannon&lt;/dd&gt;
+&lt;dd&gt;CloudCannon est un hébergeur dédié aux générateurs de site statique, qui fournit des services étendus par rapport à Github.&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;h3 id=&quot;les-thèmes-à-la-pinterest&quot;&gt;Les thèmes &lt;em&gt;À la Pinterest&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Comme sur le réseau social bien connu, des billets, sous forme de cartes illustrées, viennent s&amp;rsquo;additionner à l&amp;rsquo;infini. Ce type de thème convient très bien à des sites dont le contenu ne sera rédigé qu&amp;rsquo;au fur-et-à-mesure. Comme un blog, par exemple.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Gridster&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://digitalmind.ch/themes/gridster-jekyll-theme/demo/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/DigitalMindCH/gridster-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Digital Mind&lt;/dd&gt;
+&lt;dt&gt;Mister Brown&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://artemsheludko.pw/mr-brown/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/artemsheludko/mr-brown&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Artem Sheludko&lt;/dd&gt;
+&lt;dt&gt;Webdja Karna&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://webjeda.com/karna/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/sharu725/karna&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Sharath Kumar&lt;/dd&gt;
+&lt;dt&gt;Airspace&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://luminousrubyist.github.io/airspace-jekyll/work/index.html&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/luminousrubyist/airspace-jekyll&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : ThemeFisher / Adaptation à Jekyll : Andrew Lee&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;h3 id=&quot;les-thèmes-classiques&quot;&gt;Les thèmes &lt;em&gt;classiques&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ils présentent habituellement une arborescence plus ou moins complexe, mêlant pages et billets. Cette structure convient bien aux sites de taille importante, fortement structurés.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Feeling Responsive&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://phlow.github.io/feeling-responsive/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/Phlow/feeling-responsive&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://phlow.github.io/feeling-responsive/documentation/&quot; target=&quot;_blank&quot;&gt;Documentation&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Moritz Sauer - Phlow&lt;/dd&gt;
+&lt;dt&gt;Minimal Mistakes&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/minimal-mistakes/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/mmistakes/minimal-mistakes/&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/&quot; target=&quot;_blank&quot;&gt;Documentation&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Michael Rose&lt;/dd&gt;
+&lt;dd&gt;Avec quelques modifications, &lt;em&gt;Minimal Mistakes&lt;/em&gt; est le thème utilisé pour le site &lt;em&gt;Bac-à-sable&lt;/em&gt;.&lt;/dd&gt;
+&lt;dt&gt;Skinny Bones&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/skinny-bones-jekyll/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/mmistakes/skinny-bones-jekyll&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/skinny-bones-jekyll/getting-started/&quot; target=&quot;_blank&quot;&gt;Documentation&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Michael Rose&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;p&gt;&lt;strong&gt;Michael Rose&lt;/strong&gt; est l&amp;rsquo;un des principaux auteurs de thèmes Creative Commons pour Jekyll. Il est très actif sur le forum Jekyll, accompagne ses créations d&amp;rsquo;une documentation très fouillée et répond de façon rapide et approfondie aux questions posées par les utilisateurs.&lt;/p&gt;
+&lt;dl&gt;
+&lt;dt&gt;Forty&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.github.io/forty-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/forty-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur :  &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;p&gt;&lt;strong&gt;Andrew Banchich&lt;/strong&gt; adapte de nombreux thèmes, surtout issus du site &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; à Jekyll. Son dépôt Github est donc à surveiller régulièrement.&lt;/p&gt;
+&lt;dl&gt;
+&lt;dt&gt;Editorial&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.github.io/editorial-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/editorial-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur :  &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dt&gt;Massively&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://html5up.net/massively&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/massively-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur :  &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dt&gt;Alpha&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.gitlab.io/alpha-jekyll-theme/index.html&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/alpha-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dt&gt;Starving artist&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://chrisanthropic.github.io/starving-artist-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/chrisanthropic/starving-artist-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Chris Tarwater&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;h3 id=&quot;les-thèmes-starter&quot;&gt;Les thèmes &lt;em&gt;Starter&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Des thèmes très simples, destinés avant tout à servir de &lt;strong&gt;boîte à outils&lt;/strong&gt; pour développer vous-même vos propres créations originales. Ils ne sont pas vraiment prévus pour être utilisés tels quels.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Start Bootstrap&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://jekyll-themes.gitlab.io/creative/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://gitlab.com/jekyll-themes/creative/tree/pages&quot; target=&quot;_blank&quot;&gt;Dépôt Gitlab&lt;/a&gt;&lt;/dd&gt;
+&lt;dt&gt;So Simple&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/so-simple-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/mmistakes/so-simple-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/so-simple-theme/theme-setup/&quot; target=&quot;_blank&quot;&gt;Documentation&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Michael Rose&lt;/dd&gt;
+&lt;dt&gt;HCZ Material theme&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://codeasashu.github.io/hcz-jekyll-blog/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/codeasashu/hcz-jekyll-blog&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Ashutosh Chaudhary&lt;/dd&gt;
+&lt;dt&gt;Basically Basic&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://mmistakes.github.io/jekyll-theme-basically-basic/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/mmistakes/jekyll-theme-basically-basic&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Michael Rose&lt;/dd&gt;
+&lt;dd&gt;Michael Rose se propose ici de remplacer le thème par défaut &lt;em&gt;Minima&lt;/em&gt;, par un thème plus élaboré et facile à personnaliser. Une documentation complète est disponible sur le dépôt Github. Voir aussi les examples de &lt;em&gt;posts&lt;/em&gt; dans la démo du thème.&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;h3 id=&quot;les-thèmes-photo&quot;&gt;Les thèmes &lt;em&gt;Photo&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Comme leur nom l&amp;rsquo;indique, ces thèmes sont conçus pour mettre en valeur les œuvres d&amp;rsquo;un photographe (ou d&amp;rsquo;un graphiste) et privilégient l&amp;rsquo;image par rapport au texte.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Photography&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://photography.ramswaroop.me/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/ramswaroop/photography&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Ram Swaroop&lt;/dd&gt;
+&lt;dt&gt;Photorama&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://sunbliss.github.io/photorama/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/sunbliss/photorama&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : Anna Prigkipaki&lt;/dd&gt;
+&lt;dd&gt;Un superbe thème présentant de grandes photos animées par effet Ken Burns.&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;p&gt;*[effet Ken Burns]: Effet de zoom ou de panoramique sur une image fixe donnant l&amp;rsquo;impression de mouvement&lt;/p&gt;
+&lt;dl&gt;
+&lt;dt&gt;Lens&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.github.io/lens-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/lens-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dd&gt;Rien qu&amp;rsquo;une galerie photo, mais superbement réalisée.&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;h3 id=&quot;les-inclassables&quot;&gt;Les &lt;em&gt;inclassables&lt;/em&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Quelques trouvailles qui ne rentrent dans aucune des catégories précédentes&amp;hellip;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;dl&gt;
+&lt;dt&gt;Jekyll Documentation Thème&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;http://idratherbewriting.com/documentation-theme-jekyll/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/tomjohnson1492/documentation-theme-jekyll&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Un thème destiné à publier la documentation exhaustive d&amp;rsquo;un logiciel, voire un livre technique en ligne. Une documentation exhaustive est proposée dans la démo.&lt;/dd&gt;
+&lt;dt&gt;Malt&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://whispering-boat.cloudvent.net/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/CloudCannon/malt-jekyll-template&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Thème événementiel, les contenus défilent sur un grand graphisme fixe.&lt;/dd&gt;
+&lt;dt&gt;Ethereal&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://andrewbanchich.github.io/ethereal-jekyll-theme/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/andrewbanchich/ethereal-jekyll-theme&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur :  &lt;a href=&quot;https://html5up.net/&quot; target=&quot;_blank&quot; title=&quot;HTML5 Up!&quot;&gt;HTML5 Up!&lt;/a&gt; / Adaptation à Jekyll : Andrew Banchich&lt;/dd&gt;
+&lt;dd&gt;Un thème assez proche des &lt;em&gt;One Page&lt;/em&gt;, présentant la particularité d&amp;rsquo;un défilement uniquement horizontal d&amp;rsquo;un écran à l&amp;rsquo;autre.&lt;/dd&gt;
+&lt;dt&gt;Base&lt;/dt&gt;
+&lt;dd&gt;&lt;a href=&quot;https://orange-ape.cloudvent.net/&quot; target=&quot;_blank&quot;&gt;Démonstration du thème&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;a href=&quot;https://github.com/CloudCannon/base-jekyll-template&quot; target=&quot;_blank&quot;&gt;Dépôt Github&lt;/a&gt;&lt;/dd&gt;
+&lt;dd&gt;Auteur : CloudCannon&lt;/dd&gt;
+&lt;dd&gt;Un thème destiné à créer une base de connaissances composés d&amp;rsquo;articles et de tutoriels vidéo. Propose une recherche par Javascript intégrée.&lt;/dd&gt;
+&lt;/dl&gt;</content></entry>
+<entry><title>Mike Hadley anime vos aventures</title><link href="https://www.bac-a-sable.eu/twine/mike-haley-anime-vos-aventures/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/mike-haley-anime-vos-aventures/</id><published>2017-05-15T16:27:00+01:00</published><updated>2017-05-15T16:27:00+01:00</updated><summary>Une collection de trucs et astuces pour donner de la vie à vos histoires sous Twine.</summary><content type="html">&lt;p&gt;&lt;strong&gt;Mike Hadley&lt;/strong&gt; (pseudo &lt;em&gt;mikewesthad&lt;/em&gt;) vient d&amp;rsquo;annoncer sur le &lt;a href=&quot;http://twinery.org/forum/&quot; target=&quot;_blank&quot;&gt;forum Twine&lt;/a&gt; la mise à disposition d&amp;rsquo;un dépôt &lt;strong&gt;Github&lt;/strong&gt; intitulé &lt;a href=&quot;https://github.com/mikewesthad/twine-resources&quot; target=&quot;_blank&quot;&gt;Twine Resources&lt;/a&gt;. Il y propose des snippets&lt;sup id=&quot;fnref:snippets&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:snippets&quot;&gt;1&lt;/a&gt;&lt;/sup&gt; pour enrichir vos propres histoires, réalisés à l&amp;rsquo;occasion d&amp;rsquo;un cours donné à ses étudiants.&lt;/p&gt;
+&lt;p&gt;L&amp;rsquo;ensemble est destiné à &lt;strong&gt;Sugarcube 2&lt;/strong&gt; et se présente sous forme de mini-histoires à télécharger et &lt;em&gt;cannibaliser&lt;/em&gt;. Les exemples proposés sont déjà assez nombreux à ce jour, et la liste devrait s&amp;rsquo;allonger.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Animations de textes et d&amp;rsquo;images, intégration de CSS et librairies Javascipt dans Twine&lt;/li&gt;
+&lt;li&gt;Images cliquables&lt;/li&gt;
+&lt;li&gt;Utilisation de polices de caractères personnalisées&lt;/li&gt;
+&lt;li&gt;Utilisation des css pour des fonds de passages individualisés, des boîtes de texte&lt;/li&gt;
+&lt;li&gt;Hébergement des histoires sur Github&amp;hellip;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;P.S. Allez faire un tour dans la partie &lt;a href=&quot;https://www.bac-a-sable.eu/aventures&quot;&gt;Aventures&lt;/a&gt; de ce blog, vous y trouverez aussi pas mal de snippets à &lt;em&gt;grappiller&lt;/em&gt;.&lt;/p&gt;
+&lt;div class=&quot;footnote&quot;&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn:snippets&quot;&gt;
+&lt;p&gt;Petits bouts de code utiles, partagés par un développeur et à recopier dans votre propre application / histoire.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:snippets&quot; title=&quot;Retour à la note 1&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content></entry>
+<entry><title>Twine : vos aventures sur Github</title><link href="https://www.bac-a-sable.eu/twine/twine-heberger-une-aventure-sur-github/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/twine-heberger-une-aventure-sur-github/</id><published>2017-05-12T10:33:00+01:00</published><updated>2017-05-12T10:33:00+01:00</updated><summary>Hébergez gratuitement vos histoires sur Internet. Et bénéficiez d’un contrôle de versions pour le même prix.</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#github-et-compagnie&quot;&gt;Github et compagnie&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#créer-un-compte&quot;&gt;Créer un compte&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#un-dépôt-par-histoire&quot;&gt;Un dépôt par histoire&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#afficher-ses-pages&quot;&gt;Afficher ses pages&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#charger-les-fichiers-sur-github&quot;&gt;Charger les fichiers sur Github&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#vos-images-en-ligne&quot;&gt;Vos images en ligne&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#organiser-son-atelier-twine&quot;&gt;Organiser son atelier Twine&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#utiliser-git&quot;&gt;Utiliser Git&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Écrire une histoire ou une aventure avec Twine, c&amp;rsquo;est bien. Il est ensuite nécessaire de lui trouver un public à la mesure des efforts fournis. Si vous ne disposez pas d&amp;rsquo;un site institutionnel, voici une possibilité simple, efficace et gratuite de diffuser vos œuvres.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;github-et-compagnie&quot;&gt;Github et compagnie&lt;/h2&gt;
+&lt;p&gt;Github et ses quasi-clônes&lt;/p&gt;
+&lt;h2 id=&quot;créer-un-compte&quot;&gt;Créer un compte&lt;/h2&gt;
+&lt;h3 id=&quot;un-dépôt-par-histoire&quot;&gt;Un dépôt par histoire&lt;/h3&gt;
+&lt;h3 id=&quot;afficher-ses-pages&quot;&gt;Afficher ses pages&lt;/h3&gt;
+&lt;h2 id=&quot;charger-les-fichiers-sur-github&quot;&gt;Charger les fichiers sur Github&lt;/h2&gt;
+&lt;h3 id=&quot;vos-images-en-ligne&quot;&gt;Vos images en ligne&lt;/h3&gt;
+&lt;p&gt;Une des particularités un peu agaçantes de Twine est qu&amp;rsquo;il ne permet pas de façon simple d&amp;rsquo;intégrer les images dans vos aventures si elles ne sont pas préalablement mises en ligne.
+Une façon de faire agréable, si elles ne sont pas trop lourdes/nombreuses consiste à les charger préalablement sur votre dépôt Github. Et à les insérer grâce à leur URL : ainsi, dès la phase de test dans Twine, vous pourrez les voir en place.&lt;/p&gt;
+&lt;h3 id=&quot;organiser-son-atelier-twine&quot;&gt;Organiser son atelier Twine&lt;/h3&gt;
+&lt;h2 id=&quot;utiliser-git&quot;&gt;Utiliser Git&lt;/h2&gt;
+&lt;dl&gt;
+&lt;dt&gt;&lt;a href=&quot;http://rogerdudler.github.io/git-guide/index.fr.html&quot; target=&quot;_blank&quot;&gt;Git : petit guide&lt;/a&gt;&lt;/dt&gt;
+&lt;dd&gt;Une introduction sommaire mais efficace : les commandes essentielles de Git, résumées dans quelques pages en gros caratères, à la manière d&amp;rsquo;un Powerpoint.&lt;/dd&gt;
+&lt;dt&gt;&lt;a href=&quot;https://www.miximum.fr/blog/enfin-comprendre-git/&quot; target=&quot;_blank&quot;&gt;Pour arrêter de galérer avec Git&lt;/a&gt;&lt;/dt&gt;
+&lt;dd&gt;Une initiation un peu plus complète (et non sans humour). Les principes sous-jacents sont présentés de façon très abordables.&lt;/dd&gt;
+&lt;dt&gt;&lt;a href=&quot;https://try.github.io/&quot; target=&quot;_blank&quot;&gt;Try Git&lt;/a&gt;&lt;/dt&gt;
+&lt;dd&gt;Un tutoriel interactif vous permet de prendre en main Git pour une formation pas-à-pas. Un &lt;em&gt;must&lt;/em&gt; pour commencer, si vous ne craignez pas l&amp;rsquo;anglais.&lt;/dd&gt;
+&lt;dt&gt;&lt;a href=&quot;http://gitimmersion.com/index.html&quot; target=&quot;_blank&quot;&gt;Git immersion&lt;/a&gt;&lt;/dt&gt;
+&lt;dd&gt;Assez proche du précédent, mais plus complet. Principale différence : vous travaillez ici sur un dépôt Git réellement créé sur votre ordinateur. Également en langue anglaise.&lt;/dd&gt;
+&lt;/dl&gt;</content></entry>
+<entry><title>Twine : nouvelles versions</title><link href="https://www.bac-a-sable.eu/twine/twine-nouvelles-versions/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/twine-nouvelles-versions/</id><published>2017-05-11T10:04:00+01:00</published><updated>2017-05-11T10:04:00+01:00</updated><summary>Sortie pendant le week-end du 1er mai 2017 de la version 2.1.3 de Twine.</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#twine-213&quot;&gt;Twine 2.1.3&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#une-habitude-à-prendre&quot;&gt;Une habitude à prendre&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#harlowe-201&quot;&gt;Harlowe 2.0.1&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#revenir-à-un-thème-clair&quot;&gt;Revenir à un thème clair&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#sugarcube-2180&quot;&gt;Sugarcube 2.18.0&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Depuis mon &lt;a href=&quot;https://www.bac-a-sable.eu/twine/twine-quelle-version-choisir/&quot;&gt;article&lt;/a&gt; sur le choix d&amp;rsquo;une version de &lt;strong&gt;Twine&lt;/strong&gt;, pas mal de nouveautés. Et des progrès, autant pour le logiciel &lt;strong&gt;Twine&lt;/strong&gt; que pour ses principaux formats d&amp;rsquo;histoire, &lt;strong&gt;Harlowe&lt;/strong&gt; et &lt;strong&gt;Sugarcube&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;twine-213&quot;&gt;Twine 2.1.3&lt;/h2&gt;
+&lt;p&gt;Depuis le début de la série 2.1 de &lt;strong&gt;Twine&lt;/strong&gt;, je déplorais une série de bugs sévères m&amp;rsquo;obligeant à en rester à la bonne vieille et éprouvée version 2.0.11. La version 2.1.3 lève (presque) entièrement la malédiction.&lt;/p&gt;
+&lt;p&gt;Les améliorations apportées ici sont surtout visibles au niveau de l&amp;rsquo;ergonomie. L&amp;rsquo;interface graphique a été entièrement repris, pour une bien meilleure lisibilité de la &lt;em&gt;carte des passages&lt;/em&gt;. Un plus notable dès que votre histoire commence à s&amp;rsquo;étoffer quelque peu.&lt;/p&gt;
+&lt;p&gt;Quand vous lancez votre histoire dans &lt;strong&gt;Twine&lt;/strong&gt;, un clic droit vous permet maintenant d&amp;rsquo;inspecter l&amp;rsquo;élément de votre choix avec les outils de développement de &lt;strong&gt;Chrome&lt;/strong&gt;. Bien pratique pour effectuer rapidement des modifications de CSS.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://twinery.org/wiki/twine2:release_notes&quot; target=&quot;_blank&quot;&gt;Notes de version&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://twinery.org/&quot; target=&quot;_blank&quot;&gt;Téléchargements&lt;/a&gt;&lt;/li&gt;
+&lt;li class=&quot;notice&quot;&gt;&lt;a href=&quot;https://twinery.org/wiki/twine2:guide&quot; target=&quot;_blank&quot;&gt;Documentation complète&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;La version 2.1.3 intègre les formats d&amp;rsquo;histoire &lt;strong&gt;Harlowe&lt;/strong&gt; 2.0.1 et &lt;strong&gt;Sugarcube&lt;/strong&gt; 2.18.0. Voyez ci-dessous leurs présentations plus détaillées.&lt;/p&gt;
+&lt;h3 id=&quot;une-habitude-à-prendre&quot;&gt;Une habitude à prendre&lt;/h3&gt;
+&lt;p&gt;Dans &lt;strong&gt;Twine&lt;/strong&gt;, la syntaxe suivante est utilisée pour faire un lien entre le passage que vous êtes en train d&amp;rsquo;éditer et un autre passage :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt; [[Mon passage|passage]]
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Si le nouveau passage n&amp;rsquo;existe pas, &lt;strong&gt;Twine&lt;/strong&gt; le crée automatiqument, du moins en théorie. Un petit bug, facile à contourner, produit parfois la situation illustrée dans la figure 2 ci-dessous.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 1 : éditeur de passages.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-bug01.jpg&quot; /&gt;&lt;figcaption&gt;Figure 1 : éditeur de passages.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;Si je ferme le passage en train d&amp;rsquo;être édité en cliquant n&amp;rsquo;importe où en dehors du cadre d&amp;rsquo;édition : pas de nouveau passage créé automatiquement, juste la croix rouge d&amp;rsquo;erreur de lien&amp;hellip;&lt;/li&gt;
+&lt;li&gt;Si je ferme proprement le passage en train d&amp;rsquo;être édité en cliquant sur la petite croix noire (fléchée en figure 1), tout se passe normalement.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Prenons donc, en attendant la correction de ce bug minime, l&amp;rsquo;habitude de fermer &lt;em&gt;proprement&lt;/em&gt; l&amp;rsquo;éditeur.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 2 : J&#x27;ai mal fermé l&#x27;éditeur.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-bug02.jpg&quot; /&gt;&lt;figcaption&gt;Figure 2 : J&#x27;ai mal fermé l&#x27;éditeur.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Pour mettre à jour les formats d&amp;rsquo;histoire, voir la section correspondante dans mon article  &lt;a href=&quot;https://www.bac-a-sable.eu/twine/quelformatchoisir/&quot;&gt;Twine : quel format choisir&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;harlowe-201&quot;&gt;Harlowe 2.0.1&lt;/h2&gt;
+&lt;p&gt;La version 2 de &lt;strong&gt;Harlowe&lt;/strong&gt; apporte de nombreuses améliorations en ce qui concerne la mise en page et la programmation. Elle refait ainsi une partie de son retard sur &lt;strong&gt;Sugarcube&lt;/strong&gt;, qui est jusqu&amp;rsquo;à présent mon format favori&amp;hellip; Il va falloir que je fasse de nouveaux essais.
+Parmi toutes ces nouveautés, j&amp;rsquo;ai entre autres noté un nouveau marquage permettant de disposer les textes en colonne dans un passage. Et une série d&amp;rsquo;ajouts, tant dans le marquage que les macros, pour gérer l&amp;rsquo;apparition et la disparition de liens dans les passages.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://bitbucket.org/_L_/harlowe&quot; target=&quot;_blank&quot;&gt;Notes de version&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://bitbucket.org/_L_/harlowe/downloads/&quot; target=&quot;_blank&quot;&gt;Téléchargements&lt;/a&gt;&lt;/li&gt;
+&lt;li class=&quot;notice&quot;&gt;&lt;a href=&quot;https://twine2.neocities.org/&quot; target=&quot;_blank&quot;&gt;Documentation complète&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;revenir-à-un-thème-clair&quot;&gt;Revenir à un thème clair&lt;/h3&gt;
+&lt;p&gt;Le thème de base dans &lt;strong&gt;Harlowe&lt;/strong&gt; est désormais sombre, texte blanc sur fond noir, comme dans &lt;strong&gt;Sugarcube&lt;/strong&gt;, alors qu&amp;rsquo;il proposait des caractères noirs sur fond blanc dans les précédentes versions.
+L&amp;rsquo;ancien thème clair peut être restauré en insérant le code suivant dans un passage portant le tag &lt;code&gt;header&lt;/code&gt;.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;(enchant: ?page, (text-colour:black)+(background:white))
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&quot;sugarcube-2180&quot;&gt;Sugarcube 2.18.0&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Sugarcube&lt;/strong&gt; se développe à un rythme nettement plus rapide que son rival &lt;strong&gt;Harlowe&lt;/strong&gt;. Huit mises à jour se sont déjà succédées depuis le début de l&amp;rsquo;année 2017 ! Vous y trouverez une série d&amp;rsquo;ajouts fort intéressants dans les dernières versions. Les évolutions récentes les plus importantes se situent probablement dans les possibilités offertes par l&amp;rsquo;auteur de modifier (assez) facilement l&amp;rsquo;interface utilisateur.(API &lt;em&gt;UiBar&lt;/em&gt; et special passage &lt;em&gt;StoryInterface&lt;/em&gt;).&lt;/p&gt;
+&lt;p&gt;J&amp;rsquo;ai également appécié l&amp;rsquo;introduction de &lt;code&gt;Config.navigation.override&lt;/code&gt; dont vous voyez ci-dessous un exemple d&amp;rsquo;utilisation tiré de mon &lt;a href=&quot;https://www.bac-a-sable.eu/mini-monde/&quot; target=&quot;_blank&quot;&gt;Mini-monde&lt;/a&gt;.
+En glissant dans le Javascript de votre aventure un &lt;em&gt;bout de code&lt;/em&gt; équivalent, vous allez pouvoir surveiller dans l&amp;rsquo;ensemble des passages, une condition fixée à l&amp;rsquo;avance. Ici, à chaque lien vers un autre passage, je teste si le joueur a déjà rencontré tous les animaux. Auquel cas il a gagné et est automatiquement envoyé au passage &lt;code&gt;victoire&lt;/code&gt;.
+Pratique, et pas bien compliqué.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;/*! Passage Override en cas de victoire */
+Config.navigation.override = function (passageName) {
+  if (State.variables.animaux == State.variables.max_animaux)
+  {return &amp;quot;victoire&amp;quot;;}
+};
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Si comme moi, vous n&amp;rsquo;appréciez pas la présentation blanc sur fond noir de &lt;strong&gt;Sugarcube&lt;/strong&gt;, sachez que l&amp;rsquo;auteur a également mis à jour la feuille de style spécifique &lt;em&gt;Bleachit&lt;/em&gt;, qui permet d&amp;rsquo;obtenir un &lt;strong&gt;Sugarcube&lt;/strong&gt; clair. Voyez l&amp;rsquo;article &lt;a href=&quot;https://www.bac-a-sable.eu/twine/ready-made-css/&quot;&gt;Feuilles de style ready-made pour Sugarcube&lt;/a&gt; pour plus de détails sur la façon de la télécharger et de l&amp;rsquo;utiliser.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;http://www.motoslave.net/sugarcube/2/releases.php&quot; target=&quot;_blank&quot;&gt;Notes de version&lt;/a&gt;&lt;/li&gt;
+&lt;li class=&quot;notice&quot;&gt;&lt;a href=&quot;http://www.motoslave.net/sugarcube/2/&quot; target=&quot;_blank&quot;&gt;Documentation complète et téléchargements&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content></entry>
+<entry><title>Votre atelier Jekyll sous Windows</title><link href="https://www.bac-a-sable.eu/jekyll/installer-jekyll-sous-windows/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/jekyll/installer-jekyll-sous-windows/</id><published>2017-05-09T17:36:00+01:00</published><updated>2017-05-09T17:36:00+01:00</updated><summary>Jekyll est très utilisé chez les Linuxiens, mais fonctionne aussi sous Windows.</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#prélude-installer-ruby&quot;&gt;Prélude : installer Ruby&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#ruby-devkit&quot;&gt;Ruby DevKit&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#installer-jekyll&quot;&gt;Installer Jekyll&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#erreur-ssl&quot;&gt;Erreur SSL&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#installer-git-pour-windows&quot;&gt;Installer Git pour Windows&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#installer-atom&quot;&gt;Installer Atom&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#et-quelques-packages&quot;&gt;Et quelques packages&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Je vais vous proposer ici d&amp;rsquo;installer sous Windows non seulement le générateur de sites statiques &lt;strong&gt;Jekyll&lt;/strong&gt;, mais aussi deux outils complémentaires, &lt;strong&gt;Git&lt;/strong&gt;, gestionnaire de versions et &lt;strong&gt;Atom&lt;/strong&gt;, outil avancé d&amp;rsquo;édition de programmes et de sites web. En un mot, un &lt;em&gt;atelier Jekyll&lt;/em&gt; complet. Il y faudra un peu plus de trois clics&amp;hellip;
+Ce billet s&amp;rsquo;inspire partiellement d&amp;rsquo;un article de Sverrir Sigmundarson &lt;a href=&quot;https://labs.sverrirs.com/jekyll/&quot; target=&quot;_blank&quot;&gt;Jekyll 3 on Windows&lt;/a&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;prélude-installer-ruby&quot;&gt;Prélude : installer Ruby&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Jekyll&lt;/strong&gt; est un logiciel développé avec le langage de programmation &lt;strong&gt;Ruby&lt;/strong&gt;. Relativement récent, &lt;strong&gt;Ruby&lt;/strong&gt; est présent par défaut sur les systèmes Mac et Linux, mais pas sous Windows. Il nous faudra donc commencer par installer  &lt;strong&gt;Ruby&lt;/strong&gt;. Ce sera aussi l&amp;rsquo;occasion de nous remettre à utiliser une bonne vieille fenêtre de commandes.&lt;/p&gt;
+&lt;p&gt;Rendez-vous sur le site de &lt;strong&gt;&lt;a href=&quot;https://rubyinstaller.org/downloads/&quot; target=&quot;_blank&quot;&gt;RubyInstaller&lt;/a&gt;&lt;/strong&gt; et téléchargez la dernière version de la série 2.2 de &lt;em&gt;Ruby-installer pour Windows 64&lt;/em&gt;. Début juin 2017, il s&amp;rsquo;agit de &lt;em&gt;Ruby 2.2.6 (x64)&lt;/em&gt;. Téléchargez également la version correspondante du &lt;em&gt;Ruby Dev-kit&lt;/em&gt;, en bas de la même page web.&lt;/p&gt;
+&lt;p&gt;Installez &lt;strong&gt;Ruby&lt;/strong&gt; de la façon habituelle : lancez l&amp;rsquo;installeur par un double clic. Deux points de détails à respecter cependant :
+* Choisissez un dossier d&amp;rsquo;installation dont le nom ne comprend pas d&amp;rsquo;espace (Plutôt &lt;code&gt;C:\Ruby&lt;/code&gt; que &lt;code&gt;C:\Program Files\Ruby&lt;/code&gt;)
+* Dans la boîte de dialogue initiale, si elle est visible, cochez la case &lt;code&gt;Add Ruby executables to your PATH&lt;/code&gt;.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 1 : Installer Ruby.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/rubyinstaller.png&quot; /&gt;&lt;figcaption&gt;Figure 1 : Installer Ruby.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;ruby-devkit&quot;&gt;Ruby DevKit&lt;/h3&gt;
+&lt;p&gt;Le Ruby DevKit est un ensemble d&amp;rsquo;utilitaires dont nous aurons besoin pour faire fonctionner Jekyll.
+Le fichier que vous avez téléchargé plus haut est une archive auto-extractible. Cliquez deux fois pour lancer sa décompression. Là aussi, vous choisirez un dossier dont le nom ne comporte pas d&amp;rsquo;espace. Par exemple &lt;code&gt;C:\RubyDevKit\&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Il faut maintenant initialiser le DevKit et le lier à votre installation de Ruby.&lt;/p&gt;
+&lt;h4 id=&quot;fenêtre-de-commandes-windows&quot;&gt;Fenêtre de commandes Windows&lt;/h4&gt;
+&lt;p&gt;Les étapes suivantes passent par l&amp;rsquo;utilisation de la fenêtre de commandes Windows. Pour la lancer :
+* Allez dans le &lt;em&gt;Menu démarrer&lt;/em&gt;
+* Repérez le champ &lt;em&gt;Rechercher les programmes et fichiers&lt;/em&gt;
+* Tapez-y &lt;code&gt;cmd&lt;/code&gt; : Windows vous propose, en haut du menu &lt;code&gt;cmd.exe&lt;/code&gt;
+* Cliquez deux fois sur &lt;code&gt;cmd.exe&lt;/code&gt; pour lancer la fenêtre de commandes
+* Repérez l&amp;rsquo;icône correspondante dans la barre des tâches, en bas de votre écran. Faites-y un clic-droit et sélectionnez &lt;code&gt;Attacher à la barre des tâches&lt;/code&gt;. Ceci vous permettra d&amp;rsquo;accéder très rapidement à la fenêtre de commandes.&lt;/p&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Suivant votre version de Windows, vous pouvez également ouvrir le navigateur de fichiers, aller dans le dossier voulu et y faire un &lt;code&gt;Majuscule+Clic Droit&lt;/code&gt;. Vous verrez alors apparaître un item de menu &lt;code&gt;Ouvrir une fenêtre de commandes ici&lt;/code&gt;.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 2 : La fenêtre de comandes Windows.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/cmd.png&quot; /&gt;&lt;figcaption&gt;Figure 2 : La fenêtre de comandes Windows.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h4 id=&quot;initialiser-le-devkit&quot;&gt;Initialiser le DevKit&lt;/h4&gt;
+&lt;p&gt;Ouvrez la fenêtre de commandes Windows et allez dans le dossier où vous avez extrait le DevKit puis initialisez-le.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd C:\RubyDevKit
+ruby dk.rb init
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Vérifiez que l&amp;rsquo;initialisation du DevKit s&amp;rsquo;est faite sans erreur :&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;ruby dk.rb review&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Complétez maintenant l&amp;rsquo;instllation en liant le DevKit à votre version de Ruby.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;ruby dk.rb install&lt;/code&gt;&lt;/p&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Chaque fois que, comme ici, vous utilisez des commandes qui vont modifier les chemins de recherche de Windows, le &lt;em&gt;Path&lt;/em&gt;, il est nécessaire de fermer puis de réouvrir la fenêtre de commandes. Sans quoi elle ne prendra pas en compte les nouveaux chemins, et vous obtiendrez des messages d&amp;rsquo;erreur.&lt;/p&gt;
+&lt;h2 id=&quot;installer-jekyll&quot;&gt;Installer Jekyll&lt;/h2&gt;
+&lt;p&gt;Dans une fenêtre de commandes, tapez :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;gem install jekyll bundler
+gem install wdm
+
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;L&amp;rsquo;utilitaire &lt;strong&gt;wdm&lt;/strong&gt; permet de mettre à jour automatiquement votre serveur web local, pour y voir les modifications apportées aux pages votre site en temps réel.&lt;/p&gt;
+&lt;p&gt;Vérifiez enfin votre installation, toujours dans la fenêtre de commandes :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;jekyll --version
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Si tout se passe bien, vous pouvez maintenant sauter la section suivante et aller directement à &lt;a href=&quot;#installer-git-pour-windows&quot;&gt;Installer Git pour Windows&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;erreur-ssl&quot;&gt;Erreur SSL&lt;/h3&gt;
+&lt;p&gt;Il est possible que votre première installation d&amp;rsquo;un fichier .gem échoue, avec un message dans votre fenêtre de commandes similaire à celui-ci :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;ERROR: Could not find a valid gem &#x27;jekyll&#x27; (&amp;gt;= 0), here is why:
+Unable to download data from https://rubygems.org/
+- SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed (https://rubygems.org/latest_specs.4.8.gz)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Il s&amp;rsquo;agit d&amp;rsquo;un bug dans l&amp;rsquo;établissement d&amp;rsquo;une liaison sécurisée avec le dépôt officiel des fichiers .gem. Pour le corriger, il faudra installer manuellement une mise à jour.&lt;/p&gt;
+&lt;h4 id=&quot;télécharger-rubygems-update&quot;&gt;Télécharger rubygems-update&lt;/h4&gt;
+&lt;p&gt;Vous devez tout d&amp;rsquo;abord déterminer votre version de RubyGems en entrant &lt;code&gt;gem -v&lt;/code&gt; dans votre fenêtre de commande Windows. Seuls les deux premiers chiffres sont à retenir. Par exemple si &lt;code&gt;gem -v&lt;/code&gt; vous renvoie &lt;code&gt;2.5.1&lt;/code&gt;, vous retiendrez seulement &lt;code&gt;2.5&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Allez sur la page des &lt;a href=&quot;https://rubygems.org/gems/rubygems-update/versions&quot; target=&quot;_blank&quot;&gt;rubygems-update&lt;/a&gt; et repérez dans la liste l&amp;rsquo;entrée la plus récente correspondant à votre version. Ici, ce serait :&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;**2.5.2** - February 01, 2016 (464 KB)&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Cliquez sur le lien correspondant à cette version de rubygems-update. Il vous consuit à une page présentant en détails cette version de
+RubyGems. Sur la droite de cette page repérez une barre de navigation latérale proposant une liste de liens.
+Cliquez sur &lt;code&gt;Download&lt;/code&gt; et sauvegardez le fichier .gem, par exemple sous &lt;code&gt;C:\rubygems-update-2.5.2.gem&lt;/code&gt; (pas d&amp;rsquo;espace dans le nom de dossier !).&lt;/p&gt;
+&lt;h4 id=&quot;mettre-à-jour-rubygems&quot;&gt;Mettre à jour rubygems&lt;/h4&gt;
+&lt;p&gt;Entrez les commandes suivantes dans votre fenêtre de commandes Windows :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd C:
+gem install --local rubygems-update-2.5.2.gem
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Fermez, puis rouvrez votre fenêtre de commandes. Ceci fait, vous pouvez maintenant recommencer la séquence installer &lt;strong&gt;Jekyll&lt;/strong&gt; comme indiqué plus haut.&lt;/p&gt;
+&lt;h2 id=&quot;installer-git-pour-windows&quot;&gt;Installer Git pour Windows&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Git&lt;/strong&gt; est un logiciel intimement lié au développement de Linux : il a été développé initialement par &lt;em&gt;Linus Torvalds&lt;/em&gt;, le père de l&amp;rsquo;OS libre il y a une dizaine d&amp;rsquo;années. &lt;strong&gt;Git&lt;/strong&gt; est un logiciel de contrôle de versions : il vous permet de gérer les différents étapes de la construction de votre projet et de revenir en arrière à tout moment. &lt;strong&gt;Git&lt;/strong&gt; facilite grandement le travail coopératif. Il est disponible sous Linux, Mac et Windows.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://git-scm.com/download/win&quot; target=&quot;_blank&quot;&gt;Téléchargez&lt;/a&gt; le logiciel et installez-le de la façon habituelle. Il faudra porter attention à quelques options durant le processus d&amp;rsquo;installation.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 3 : Git pour Windows - Options.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/git2.png&quot; /&gt;&lt;figcaption&gt;Figure 3 : Git pour Windows - Options.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Dans les panneaux suivants, validez également les options :
+* Use Git from GitBash only
+* Checkout Windows-style, commit Linux-style line endings
+* Enable file system caching
+* Enable Git Credential Manager&lt;/p&gt;
+&lt;h2 id=&quot;installer-atom&quot;&gt;Installer Atom&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Atom&lt;/strong&gt;, logiciel à mi-chemin entre l&amp;rsquo;éditeur de code et l&amp;rsquo;IDE&lt;sup id=&quot;fnref:ide&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:ide&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;, est lui aussi une production de Github. Un bon équilibre, ce me semble, entre la richesse des fonctionnalités et une relative facilité d&amp;rsquo;emploi. Il dispose de &lt;em&gt;packages&lt;/em&gt;, de modules additionnels, pour la plupart des besoins de l&amp;rsquo;&lt;em&gt;atelier Jekyll&lt;/em&gt; et peut s&amp;rsquo;installer à l&amp;rsquo;identique sur les différents systèmes d&amp;rsquo;exploitation : Linux, Mac et Windows.
+&lt;a href=&quot;https://atom.io/&quot; target=&quot;_blank&quot;&gt;Téléchargez&lt;/a&gt; et installez le logiciel de la façon habituelle. Attention, le processus est un peu long.&lt;/p&gt;
+&lt;h3 id=&quot;et-quelques-packages&quot;&gt;Et quelques packages&lt;/h3&gt;
+&lt;p&gt;Pour installer des Packages dans Atom :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Cliquez sur &lt;code&gt;Edit -&amp;gt; Preferences&lt;/code&gt; (ou Settings) :&lt;/li&gt;
+&lt;li&gt;Les préférences s&amp;rsquo;affichent comme un nouveau document.&lt;/li&gt;
+&lt;li&gt;Dans ce pseudo-document, à gauche, cliquer sur &lt;code&gt;+ Install&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Dans le champ de recherche &lt;strong&gt;(1)&lt;/strong&gt;, tapez &lt;code&gt;Jekyll&lt;/code&gt; puis cliquez sur &lt;code&gt;Packages&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Les Packages pertinents sont affichés &lt;strong&gt;(2)&lt;/strong&gt; : faites votre choix.&lt;/li&gt;
+&lt;li&gt;Une fois la sélection des Packages terminés, sauvegardez et fermez les préférences : &lt;code&gt;CTRL-S&lt;/code&gt; puis &lt;code&gt;CTRL-W&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 4 : Installer des Packages dans Atom.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/atom01.jpg&quot; /&gt;&lt;figcaption&gt;Figure 4 : Installer des Packages dans Atom.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Installez les Packages suivants dans Atom :
+* Pour &lt;strong&gt;Jekyll&lt;/strong&gt; : &lt;em&gt;jekyll&lt;/em&gt; et &lt;em&gt;language-liquid&lt;/em&gt;
+* Pour &lt;strong&gt;Markdown&lt;/strong&gt; : &lt;em&gt;language-markdown&lt;/em&gt; et &lt;em&gt;markdown-writer&lt;/em&gt;
+* Pour &lt;strong&gt;Git&lt;/strong&gt; : &lt;em&gt;git-plus&lt;/em&gt;&lt;/p&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;&lt;strong&gt;Atom 1.18&lt;/strong&gt; (encore en beta fin mai 2015 - &lt;a href=&quot;https://atom.io/beta&quot; target=&quot;_blank&quot;&gt;téléchargement&lt;/a&gt;) propose une intégration accrue avec Git et Github comme vous pouvez le voir ci-dessous. La totalité des opérations courantes de contrôle de version et de publication en ligne peuvent se faire sans quitter Atom et donc sans fenêtre de commande ou terminal.  Inutile avec cette version d&amp;rsquo;installer le package &lt;em&gt;git-plus&lt;/em&gt;.
+Je n&amp;rsquo;y ai pas trouvé de bug gênant malgré une utilisation intensive (mais je travaille avant tout sous Linux&amp;hellip;) et vous conseille donc cette version-là pour sa simplification du &lt;em&gt;workflow&lt;/em&gt;.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 5 : Ce billet dans Atom 1.18 beta.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/atom_beta.png&quot; /&gt;&lt;figcaption&gt;Figure 5 : Ce billet dans Atom 1.18 beta.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;div class=&quot;footnote&quot;&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn:ide&quot;&gt;
+&lt;p&gt;L&amp;rsquo;&lt;strong&gt;I&lt;/strong&gt;ntegrated &lt;strong&gt;D&lt;/strong&gt;evelopment &lt;strong&gt;E&lt;/strong&gt;nvironment (Environnement de développement intégré) est un ensemble d&amp;rsquo;outils regroupés autour d&amp;rsquo;un éditeur de code et destinés à développer la productivité des programmeurs.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:ide&quot; title=&quot;Retour à la note 1&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content></entry>
+<entry><title>Twine : quel format choisir ?</title><link href="https://www.bac-a-sable.eu/twine/quelformatchoisir/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/quelformatchoisir/</id><published>2017-04-24T12:25:00+01:00</published><updated>2017-04-24T12:25:00+01:00</updated><summary>Sugarcube ou Harlowe ? Vous avez le choix…</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#illume-un-format-à-essayer&quot;&gt;Illume, un format à essayer&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#en-résumé&quot;&gt;En résumé&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Parmi les trois formats d&amp;rsquo;histoires proposés dans Twine, je n&amp;rsquo;utilise plus guère que &lt;strong&gt;Sugarcube&lt;/strong&gt;. Découvrez pourquoi dans la suite de ce billet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Prêtez attention au menu principal de Twine, dans la colonne de droite, vous trouvez un item marqué &lt;strong&gt;Formats&lt;/strong&gt;.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 1 : sélectionner les formats&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-formats01.jpg&quot; /&gt;&lt;figcaption&gt;Figure 1 : sélectionner les formats&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Voyez sur la &lt;strong&gt;figure 1&lt;/strong&gt; ci-dessus cet item marqué de rouge. Un clic fera apparaître une boîte de dialogue assez complexe : la boîte de paramétrage des formats.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 2 : boîte de dialogue des formats&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-formats02.jpg&quot; /&gt;&lt;figcaption&gt;Figure 2 : boîte de dialogue des formats&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ol&gt;
+&lt;li&gt;Onglets de sélection : ici, les formats d&amp;rsquo;histoire.&lt;/li&gt;
+&lt;li&gt;Étoile de format par défaut : cliquez dessus pour choisir le format attribué automatiquement aux nouvelles histoires.&lt;/li&gt;
+&lt;li&gt;Une première version de Sugarcube (1.0.34) livrée avec ma vieille version de Twine 2.0.11.&lt;/li&gt;
+&lt;li&gt;Une seconde version de Sugarcube (2.15.0) mise à jour manuellement.&lt;/li&gt;
+&lt;li&gt;Étoile de format par défaut : elle est bleue car j&amp;rsquo;ai sélectionné Sugarcube 2.15.0 comme format par défaut.&lt;/li&gt;
+&lt;li class=&quot;notice&quot;&gt;Poubelle : il est possible de désinstaller des formats ajoutés manuellement.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h1 id=&quot;histoire-et-correction&quot;&gt;Histoire &amp;hellip; et correction&lt;/h1&gt;
+&lt;p&gt;Twine utilise deux types différents de formats, qui bénéficient chacun d&amp;rsquo;un onglet séparé dans la boîte de dialogue. Il s&amp;rsquo;agit des formats d&amp;rsquo;histoire et des formats de correction.&lt;/p&gt;
+&lt;p&gt;Les &lt;strong&gt;formats d&amp;rsquo;histoire&lt;/strong&gt; sont utilisés pour créer un récit dans Twine. Ce sont eux qui sont &lt;em&gt;responsable&lt;/em&gt; du type de programmation utilisée, de l&amp;rsquo;aspect des commandes, de l&amp;rsquo;interface utilisée pendant le jeu. Twine est livrée d&amp;rsquo;origine avec trois formats d&amp;rsquo;histoire différents : &lt;strong&gt;Harlowe&lt;/strong&gt;, &lt;strong&gt;Snowman&lt;/strong&gt; et &lt;strong&gt;Sugarcube&lt;/strong&gt;. Ces formats d&amp;rsquo;histoire sont habituellement mis à jour plus rapidement que le logiciel Twine lui-même, mais il est très simple d&amp;rsquo;importer de nouveaux formats ou des mises à jour.&lt;/p&gt;
+&lt;p&gt;Les formats de correction permettent de visionner facilement l&amp;rsquo;ensemble d&amp;rsquo;une histoire, en la présentant sous forme textuelle, sans les &lt;em&gt;post_it&lt;/em&gt; de l&amp;rsquo;interface auteur. &lt;strong&gt;Paperthin&lt;/strong&gt; est le format de correction livré par défaut avec Twine. Très peu de fonctionnalités : toute l&amp;rsquo;histoire d&amp;rsquo;un seul tenant, les passages séparés par une ligne pointillée, leurs titres en gras.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 3 : une histoire vue dans Paperthin&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-formats06.jpg&quot; /&gt;&lt;figcaption&gt;Figure 3 : une histoire vue dans Paperthin&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;De plus, &lt;strong&gt;Paperthin&lt;/strong&gt; est un format &lt;em&gt;en lecture seulement&lt;/em&gt; : il n&amp;rsquo;est pas possible d&amp;rsquo;y effectuer des modifications au texte de votre histoire. En cas de faute d&amp;rsquo;orthographe, par exemple, la correction devra se faire obligatoirement dans les *post-it&amp;rdquo; de l&amp;rsquo;interface de saisie.&lt;/p&gt;
+&lt;h2 id=&quot;illume-un-format-à-essayer&quot;&gt;Illume, un format à essayer&lt;/h2&gt;
+&lt;p&gt;Michael McCollum nous &lt;a href=&quot;http://www.maximumverbosity.net/twine/Illume/&quot; target=&quot;_blank&quot;&gt;propose une alternative&lt;/a&gt; aux possibilités très limitées de &lt;strong&gt;Paperthin&lt;/strong&gt; : le format de correction &lt;strong&gt;Illume&lt;/strong&gt;.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 4 : une histoire vue dans Illume&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-formats07.jpg&quot; /&gt;&lt;figcaption&gt;Figure 4 : une histoire vue dans Illume&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Il offre des fonctions de statistiques, permet de lister les modifications effectuées, d&amp;rsquo;exporter le travail vers différents formats. Mais toujours pas d&amp;rsquo;éditer effectivement le texte de l&amp;rsquo;histoire avant de le ré-injecter dans Twine. Dommage&amp;hellip; comme le fait que son interface soit exclusivement en anglais. Pour l&amp;rsquo;installation de &lt;strong&gt;Illume&lt;/strong&gt;, voyez plus bas la section &lt;a href=&quot;#mise-à-jour&quot;&gt;Mise à jour&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&quot;mise-à-jour&quot;&gt;Mise à jour&lt;/h1&gt;
+&lt;p&gt;Pour mettre à jour une version de &lt;strong&gt;Harlowe&lt;/strong&gt; ou &lt;strong&gt;Sugarcube&lt;/strong&gt;,&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Allez sur leurs sites respectifs et télécharger l&amp;rsquo; archive *.zip correspondante&lt;/li&gt;
+&lt;li&gt;Décompactez-là à l&amp;rsquo;endroit de votre choix. Pour ma part, je copie les formats dans un sous-répertoire de mon dossier Twine. Sous Linux, ceci me donnera &lt;code&gt;/home/pierre/Twine_2.0.11/SugarCube-2/&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A partir de là, pour installer &lt;strong&gt;Illume&lt;/strong&gt;, la manœuvre sera identique :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ouvrez la boîte de dialogue des formats comme indiqué en figure 1&lt;/li&gt;
+&lt;li&gt;Sélectionnez l&amp;rsquo;onglet &lt;em&gt;Ajouter un format&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Dans la boîte de dialogue ci-dessus, entrez l&amp;rsquo;adresse du format. Selon les cas, ce sera une adresse de type web (&lt;code&gt;http://www.maximumverbosity.net/twine/Illume/format.js&lt;/code&gt; pour Illume) ou de type fichier pour Sugarcube (&lt;code&gt;/home/pierre/Twine_2.0.11/SugarCube-2/format.js&lt;/code&gt; sur mon ordinateur). Dans tous les cas, c&amp;rsquo;est l&amp;rsquo;adresse du fichier javascript &lt;code&gt;format.js&lt;/code&gt; qu&amp;rsquo;il faut entrer.&lt;/li&gt;
+&lt;li&gt;Cliquez sur le bouton vert &lt;code&gt;Ajouter&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Par suite de bugs récurrents, il n&amp;rsquo;est pas possible de mettre à jour ou d&amp;rsquo;installer des formats dans les versions 2.1.x de Twine. Voyez &lt;a href=&quot;https://www.bac-a-sable.eu/twine/twine-quelle-version-choisir/&quot;&gt;cet article&lt;/a&gt; pour le choix d&amp;rsquo;une version de Twine.&lt;/p&gt;
+&lt;h1 id=&quot;harlowe&quot;&gt;Harlowe&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Harlowe&lt;/strong&gt; est une création de Leon Arnott. Sa &lt;a href=&quot;https://twine2.neocities.org/2.html&quot;&gt;documentation&lt;/a&gt;{:target=&amp;rdquo;&lt;em&gt;blank&amp;rdquo;} est disponible sur le site de l&amp;rsquo;auteur. Voyez ici _Le loup et l&amp;rsquo;agneau&lt;/em&gt; un &lt;a href=&quot;https://www.bac-a-sable.eu/agneau/&quot; target=&quot;_blank&quot; title=&quot;Le loup et l&#x27;agneau&quot;&gt;example&lt;/a&gt; d&amp;rsquo;histoire réalisée avec le format d&amp;rsquo;histoire &lt;strong&gt;Harlowe&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Ce format propose par défaut une interface claire, simple et agréable. Il convient parfaitement aux nouveaux utilisateurs qui ne veulent pas utiliser de façon très approfondie les possibilités de codage offertes dans Twine. Les débutants auront tout intérêt à choisir &lt;strong&gt;Harlowe&lt;/strong&gt; pour commencer leur exploration de Twine.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;{
+(set: $photo=&#x27;&amp;lt;img src=&amp;quot;./images/&#x27;+ (passage:)&#x27;s name + &#x27;.jpg&amp;quot; /&amp;gt;&#x27;)
+(set: $son_auto=&#x27;&amp;lt;audio src=&amp;quot;./son_auto/&#x27;+ (passage:)&#x27;s name + &#x27;.mp3&amp;quot; autoplay /&amp;gt;&#x27;)
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;figcaption&gt;Figure 5 : un example de code dans Harlowe&lt;/figcaption&gt;
+
+&lt;p class=&quot;notice--danger&quot;&gt;&lt;strong&gt;Harlowe&lt;/strong&gt; est le format d&amp;rsquo;histoire par défaut dans les versions 2 de Twine.&lt;/p&gt;
+&lt;h1 id=&quot;sugarcube&quot;&gt;Sugarcube&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Sugarcube&lt;/strong&gt; est une création de Thomas Michael Edwards. Sa &lt;a href=&quot;http://www.motoslave.net/sugarcube/2/&quot;&gt;documentation&lt;/a&gt;{:target=&amp;rdquo;&lt;em&gt;blank&amp;rdquo;} est particulièrement complète et compréhensible (bien qu&amp;rsquo;en anglais&amp;hellip;). De plus, l&amp;rsquo;auteur est très actif sur le &lt;a href=&quot;http://twinery.org/forum/&quot; target=&quot;_blank&quot;&gt;forum Twine&lt;/a&gt; et fait habituellement des réponses très complètes, assorties d&amp;rsquo;exemple de code, aux questions qui sont posées. Surveillez le pseudo _TheMadExile&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Par défaut, &lt;strong&gt;Sugarcube&lt;/strong&gt; se présente avec une interface sur fond noir que j&amp;rsquo;apprécie peu. L&amp;rsquo;auteur fournit néamoins une feuille de style permettant d&amp;rsquo;afficher l&amp;rsquo;histoire de façon plus classique. Pour plus de détails, voyez &lt;a href=&quot;https://www.bac-a-sable.eu/twine/ready-made-css/&quot; title=&quot;Ready-made CSS&quot;&gt;cet article&lt;/a&gt;.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&amp;lt;&amp;lt;set $online_medias_url to &amp;quot;https://www.bac-a-sable.eu/mini-monde/medias/&amp;quot;&amp;gt;&amp;gt;
+&amp;lt;&amp;lt;initInv&amp;gt;&amp;gt;
+&amp;lt;&amp;lt;set $son_nuit to $online_medias_url+&amp;quot;start.mp3&amp;quot;&amp;gt;&amp;gt;
+&amp;lt;&amp;lt;set $son_maison to $online_medias_url+&amp;quot;maison.mp3&amp;quot;&amp;gt;&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;figcaption&gt;Figure 6 : un example de code dans Sugarcube&lt;/figcaption&gt;
+
+&lt;p class=&quot;notice--danger&quot;&gt;&lt;strong&gt;Sugarcube&lt;/strong&gt; facilite le développement d&amp;rsquo;une interface personnalisée sans trop de difficultés.&lt;/p&gt;
+&lt;h1 id=&quot;snowman&quot;&gt;Snowman&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Snowmann&lt;/strong&gt; est conçu et maintenu par le créateur de Twine lui-même, Chris Klimas. Dans le forum Twine, vous le rencontrerez sous le pseudo de &lt;em&gt;Klembot&lt;/em&gt;. Il définit son format d&amp;rsquo;histoire comme &lt;em&gt;un format minimaliste, dessiné pour des utilisateurs maîtrisant Javascript et CSS&lt;/em&gt;.
+Quasi inutilisable sans un important travail de programmation, mais ouvert à toutes les extensions et personnalisations. Si vous fréquentez le forum, vous verrez rapdement que &lt;strong&gt;Snowman&lt;/strong&gt; est, de loin, le format le moins populaire. Vous trouverez (un tout petit peu) plus d&amp;rsquo;infos dans le &lt;a href=&quot;https://bitbucket.org/klembot/snowman-1.4&quot; target=&quot;_blank&quot;&gt;dépôt Bitbucket&lt;/a&gt; de Chris.&lt;/p&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Pour quelqu&amp;rsquo;un qui débute dans la rédaction d&amp;rsquo;histoires sous Twine, &lt;strong&gt;Snowman&lt;/strong&gt; n&amp;rsquo;est pas le choix le plus pertinent.&lt;/p&gt;
+&lt;h1 id=&quot;pourquoi-plutôt-sugarcube&quot;&gt;Pourquoi plutôt Sugarcube ?&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Sugarcube&lt;/strong&gt; est aujourd&amp;rsquo;hui mon format d&amp;rsquo;histoire par défaut, bien que j&amp;rsquo;ai commencé par écrire des histoires simples sous &lt;strong&gt;Harlowe&lt;/strong&gt;. Sa plus grande richesse en matière d&amp;rsquo;outils simples pour enrichir programmatiquement une histoire a fini par me séduire. Avec &lt;strong&gt;Harlowe&lt;/strong&gt;, vous finirez presque certainement par vous trouver un peu à l&amp;rsquo;étroit dans le jeu des fonctions et commandes proposées par défaut. Certes, il est toujours possible de créer de nouvelles fonctionnalités à grands coups de Javascript. Mais &lt;strong&gt;Sugarcube&lt;/strong&gt; offre nativement la plupart des outils dont j&amp;rsquo;ai besoin. J&amp;rsquo;y ai apprécié tout particulièrement :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;l&amp;rsquo;interface de navigation latérale, facilement personnalisable&lt;/li&gt;
+&lt;li&gt;la gestion fine des ambiances sonores&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;en-résumé&quot;&gt;En résumé&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Vous êtes débutant : &lt;strong&gt;Harlowe&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Vous voulez pimenter vos histoires d&amp;rsquo;un peu de programmation : &lt;strong&gt;Sugarcube&lt;/strong&gt;&lt;/li&gt;
+&lt;li class=&quot;notice--danger&quot;&gt;Vous êtes un développeur chevronné : &lt;strong&gt;Snowman&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content></entry>
+<entry><title>Formation Twine sous Canoprof</title><link href="https://www.bac-a-sable.eu/twine/canoprof/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/canoprof/</id><published>2017-04-05T13:28:00+01:00</published><updated>2017-04-05T13:28:00+01:00</updated><summary>Tout ce que vous avez toujours voulu savoir et même un peu plus.</summary><content type="html">&lt;p&gt;Mon collègue &lt;strong&gt;Lionel Laugier&lt;/strong&gt;, médiateur numérique à l&amp;rsquo;&lt;strong&gt;Atelier Canopé 68&lt;/strong&gt; de Mulhouse est un fin connaisseur en écriture de fiction interactive. Il vient de publier sous Canoprof&lt;sup id=&quot;fnref:canoprof&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:canoprof&quot;&gt;1&lt;/a&gt;&lt;/sup&gt; un document de formation extrêmement complet. L&amp;rsquo;auteur ne se limite pas aux aspects techniques, mais détaille les différentes stratégies pédagogiques possibles avec un logiciel d&amp;rsquo;écriture de fiction interactive. Une bonne place est faite à un historique des fictions interactives, tant dans le cinéma que dans la littérature ou les jeux vidéos.&lt;/p&gt;
+&lt;p&gt;La partie plus technique, consacrée à &lt;strong&gt;Twine&lt;/strong&gt;, vous propose des pas-à-pas très détaillés pour la création des passages, l&amp;rsquo;utilisation de variables, l&amp;rsquo;insertion d&amp;rsquo;images ou de vidéos&amp;hellip; L&amp;rsquo;auteur prend le parti d&amp;rsquo;utiliser la version en ligne de &lt;strong&gt;Twine&lt;/strong&gt; et le format d&amp;rsquo;histoire &lt;strong&gt;Sugarcube&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Outre &lt;strong&gt;Twine&lt;/strong&gt;, &lt;strong&gt;Ren&amp;rsquo;Py&lt;/strong&gt; est également brièvement abordé.&lt;/p&gt;
+&lt;p&gt;Un grand bravo pour cette somme de travail considérable, qui n&amp;rsquo;a pas actuellement d&amp;rsquo;équivalent en langue française.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lionel-laugier.canoprof.fr/eleve/FORMATION%20PAF/Parcours_Fiction_Interactive/index.xhtml&quot; target=&quot;_blank&quot;&gt;&lt;button class=&quot;btn btn--info&quot; &gt;Voir la formation Canoprof&lt;/button&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;div class=&quot;footnote&quot;&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn:canoprof&quot;&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.reseau-canope.fr/canoprof.html&quot; target=&quot;_blank&quot;&gt;Canoprof&lt;/a&gt; logiciel auteur pour la  création de formations en ligne, distribué gratuitement par Réseau Canopé.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:canoprof&quot; title=&quot;Retour à la note 1&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content></entry>
+<entry><title>Twine : quelle version choisir ?</title><link href="https://www.bac-a-sable.eu/twine/twine-quelle-version-choisir/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/twine-quelle-version-choisir/</id><published>2017-03-24T15:05:00+01:00</published><updated>2017-03-24T15:05:00+01:00</updated><summary>Version en ligne ou installable ? 1.42, 2.0 ou 2.1 ?</summary><content type="html">&lt;div class=&quot;toc&quot;&gt;&lt;span class=&quot;toctitle&quot;&gt;Sur cette page&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#lancêtre-142&quot;&gt;L&amp;rsquo;ancêtre 1.4.2&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#réellement-stable-twine-2011&quot;&gt;Réellement stable : Twine 2.0.11&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#les-malheurs-de-la-série-21&quot;&gt;Les malheurs de la série 2.1&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#la-version-en-ligne&quot;&gt;La version en ligne&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#et-pour-les-geeks-twee2&quot;&gt;Et pour les geeks : Twee2&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Parmi les différentes moutures de Twine laquelle choisir ? Pourquoi ? C&amp;rsquo;est ce que vous découvrirez dans la suite de ce billet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;M.A.J.&lt;/strong&gt; : depuis la publication de cet article, une nouvelle version de Twine est disponible. Voyez &lt;a href=&quot;https://www.bac-a-sable.eu/twine/twine-nouvelles-versions/&quot;&gt;comment la situation a évolué&lt;/a&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;lancêtre-142&quot;&gt;L&amp;rsquo;ancêtre 1.4.2&lt;/h2&gt;
+&lt;p&gt;La vénérable &lt;strong&gt;version 1.4.2&lt;/strong&gt; est encore assez utilisée&amp;hellip; mais surtout par des auteurs qui en avaient pris l&amp;rsquo;habitude, et n&amp;rsquo;ont pas voulu faire les frais de changements relativement importants dans la création de leurs histoires. Ou se passer de nombre de snippets&lt;sup id=&quot;fnref:snippets&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:snippets&quot;&gt;1&lt;/a&gt;&lt;/sup&gt; et de plugins.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Cette version n&amp;rsquo;est pas disponible pour Linux&lt;/li&gt;
+&lt;li&gt;Les images sont incluses en Base64&lt;sup id=&quot;fnref:Base64&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:Base64&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; dans le code même de la page web, ce qui en limite le nombre, mais facilite la création&lt;/li&gt;
+&lt;li&gt;Il n&amp;rsquo;est pas possible d&amp;rsquo;y installer les dernières version des formats d&amp;rsquo;histoires&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 1 : l&#x27;éditeur de la version 1.4.2.&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-1-42.jpg&quot; /&gt;&lt;figcaption&gt;Figure 1 : l&#x27;éditeur de la version 1.4.2.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;Télécharger la version 1.4.2 &lt;a href=&quot;http://twinery.org/downloads/twine_1.4.2_win.exe&quot;&gt;pour Windows&lt;/a&gt; et &lt;a href=&quot;http://twinery.org/downloads/twine_1.4.2_osx.zip&quot;&gt;pour Mac&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;http://twinery.org/wiki/twine1:reference&quot; target=&quot;_blank&quot;&gt;Mode d&amp;rsquo;emploi&lt;/a&gt; de la version 1.4.2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Pour quelqu&amp;rsquo;un qui débute dans la rédaction d&amp;rsquo;histoires sous Twine, &lt;strong&gt;1.4.2&lt;/strong&gt; n&amp;rsquo;est pas, de mon point de vue, un choix  pertinent.&lt;/p&gt;
+&lt;h2 id=&quot;réellement-stable-twine-2011&quot;&gt;Réellement stable : Twine 2.0.11&lt;/h2&gt;
+&lt;p&gt;Cette version destinée à être installée sur votre ordinateur date un peu, mais elle a le gros avantage d&amp;rsquo;être d&amp;rsquo;une grande stabilité. Elle est disponible pour Linux, Mac et Windows.&lt;/p&gt;
+&lt;p&gt;Son seul réel défaut est un certain manque d&amp;rsquo;ergonomie et de clarté dans la construction graphique de l&amp;rsquo;arborescence. Dès que le nombre de passages (de &lt;em&gt;cases&lt;/em&gt;) de l&amp;rsquo;aventure devient un peu important, l&amp;rsquo;interface est assez confuse.&lt;/p&gt;
+&lt;p&gt;Les formats d&amp;rsquo;histoire (Harlowe, Sugarcube&amp;hellip;) livrés avec cette version ne sont pas à jour, mais il est facile d&amp;rsquo;en installer les dernières moutures.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 2 : l&#x27;éditeur de la version 2.0.11&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine2-0-11.jpg&quot; /&gt;&lt;figcaption&gt;Figure 2 : l&#x27;éditeur de la version 2.0.11&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;http://twinery.org/&quot; target=&quot;_blank&quot;&gt;Télécharger la version 2.0.11&lt;/a&gt; pour Linux, Mac ou Windows. Cette version est disponible en version 32 et 64 bits. Installez celle qui correspond à votre système d&amp;rsquo;exploitation.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;http://twinery.org/wiki/twine2:guide&quot; target=&quot;_blank&quot;&gt;Mode d&amp;rsquo;emploi&lt;/a&gt; des versions 2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Pour une utilisation sur votre ordinateur, Twine &lt;strong&gt;2.0.11.&lt;/strong&gt; est la version que je recommande. Et que j&amp;rsquo;utilise moi-même.&lt;/p&gt;
+&lt;h2 id=&quot;les-malheurs-de-la-série-21&quot;&gt;Les malheurs de la série 2.1&lt;/h2&gt;
+&lt;p&gt;La série 2.1 de Twine vise à améliorer l&amp;rsquo;ergonomie du logiciel. Et effectivement, comme vous pouvez le voir ci-dessous, c&amp;rsquo;est assez réussi. Malheureusement, les versions 2.1.0 et 2.1.1 sont entachées de &lt;em&gt;bugs&lt;/em&gt;, de défauts à mon sens rédhibitoires. Ils semblent surtout liés aux traductions en français, allemand&amp;hellip; du logiciel. Vous trouverez sur le forum de &lt;a href=&quot;http://twinery.org/forum/&quot;&gt;Twine&lt;/a&gt; une série de conseils pour faire fonctionner malgré tout ces versions. En ce qui me concerne, rien n&amp;rsquo;y a fait. Impossible de faire tourner les Twine 2.1.x sur l&amp;rsquo;une quelconque de mes machines, que ce soit sous Linux ou Windows.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Impossible d&amp;rsquo;enregistrer ou de charger une histoire&lt;/li&gt;
+&lt;li&gt;Plantages récurrents, allant jusqu&amp;rsquo;à bloquer l&amp;rsquo;ordinateur&lt;/li&gt;
+&lt;li&gt;Impossibilité de mettre à jour les formats d&amp;rsquo;histoire&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 3 : l&#x27;éditeur de la version 2.1&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine2-1.jpg&quot; /&gt;&lt;figcaption&gt;Figure 3 : l&#x27;éditeur de la version 2.1&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;En attendant que l&amp;rsquo;auteur de Twine réussisse à en éliminer les différents bugs, il est prudent d&amp;rsquo;éviter la série des  &lt;strong&gt;2.1.x&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;la-version-en-ligne&quot;&gt;La version en ligne&lt;/h2&gt;
+&lt;p&gt;La version en ligne de Twine, comme son nom l&amp;rsquo;indique, ne va pas nécessiter d&amp;rsquo;installation au sens strict du terme sur votre ordinateur. Elle s&amp;rsquo;exécute intégralement dans votre navigateur Internet, comme la capture de la figure 4 ci-dessous le montre. Aucune inscription ni enregistrement ne sont nécessaires.
+Afin d&amp;rsquo;obtenir un fonctionnement optimal, je vous recommande d&amp;rsquo;utiliser plutôt &lt;strong&gt;Chrome&lt;/strong&gt; pour travailler avec la version en ligne de Twine : sous &lt;strong&gt;Firefox&lt;/strong&gt; j&amp;rsquo;ai constaté de fréquents &lt;em&gt;plantages&lt;/em&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Cette version est utilisable même si vous n&amp;rsquo;avez pas le droit d&amp;rsquo;installer des logiciels&lt;/li&gt;
+&lt;li&gt;Elle nécessite une connnexion Internet et les temps de chargement peuvent s&amp;rsquo;avérer assez longs&lt;/li&gt;
+&lt;li&gt;La sauvegarde automatique de votre histoire se fait grâce aux possibilités de stockage local de votre navigateur&lt;/li&gt;
+&lt;li&gt;Twine Online est toujours la dernière version disponible du logiciel&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img alt=&quot;Figure 4 : la version en ligne&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-online.jpg&quot; /&gt;&lt;figcaption&gt;Figure 4 : la version en ligne&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Comme le montre la jauge cerclée de rouge sur la copie d&amp;rsquo;écran, l&amp;rsquo;espace de stockage disponible est ici limité. Gardez un œil sur la place restante et faites régulièrement des sauvegardes manuelles.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Accéder à &lt;a href=&quot;https://twinery.org/2&quot; target=&quot;_blank&quot;&gt;Twine Online&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;&lt;strong&gt;Twine Online&lt;/strong&gt; rendra bien des services aux enseignants et aux animateurs qui ne sont pas &lt;em&gt;maîtres&lt;/em&gt; de leurs machines. Pour des raisons de sécurité de vos fichiers, préférez néanmoins une version installable.&lt;/p&gt;
+&lt;h2 id=&quot;et-pour-les-geeks-twee2&quot;&gt;Et pour les geeks : Twee2&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://dan-q.github.io/twee2/&quot; target=&quot;_blank&quot;&gt;Twee2&lt;/a&gt; est une approche en ligne de commande de Twine. Pour des aventures un peu longues, je vous avoue le préférer à l&amp;rsquo;original. Ce logiciel nécessite l&amp;rsquo;installation préalable du langage &lt;strong&gt;Ruby&lt;/strong&gt; sur votre ordinateur, ce qui découragera probablement les moins aguerris.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Possibilité d&amp;rsquo;utiliser un éditeur performant de son choix pour travailler&lt;/li&gt;
+&lt;li&gt;Possibilité de diviser le projet en différents fichiers : css, javascript, sous-ensembles de l&amp;rsquo;histoire&lt;/li&gt;
+&lt;li&gt;Travail collaboratif plus aisé&lt;/li&gt;
+&lt;li&gt;Conversion automatique des fichiers Twine -&amp;gt; Twee2 (sauf sous Windows)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Twee2 n&amp;rsquo;est plus mis à jour depuis quelques mois. Vous trouverez dans le billet &lt;a href=&quot;https://www.bac-a-sable.eu/twine/twee2-mise-ajour/&quot;&gt;Twee2 : mise à jour&lt;/a&gt; le moyen d&amp;rsquo;y remédier.&lt;/p&gt;
+&lt;p class=&quot;notice--danger&quot;&gt;Si vous ne craignez pas la ligne de commande, Twee2 est une alternative intéressante, qui mérite un essai.&lt;/p&gt;
+&lt;div class=&quot;footnote&quot;&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn:snippets&quot;&gt;
+&lt;p&gt;Fragments de code à recopier dans son propre programme pour y inclure une fonctionnalité.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:snippets&quot; title=&quot;Retour à la note 1&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn:Base64&quot;&gt;
+&lt;p&gt;Forme de codage permettant, entre autres, d&amp;rsquo;inclure des données graphiques dans une page HTML sous forme de texte. Voir &lt;a href=&quot;https://fr.wikipedia.org/wiki/Base64&quot; target=&quot;_blank&quot;&gt;l&amp;rsquo;article Wikipédia&lt;/a&gt;&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:Base64&quot; title=&quot;Retour à la note 2&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content></entry>
+<entry><title>Marathon d’écriture interactive</title><link href="https://www.bac-a-sable.eu/twine/marathon/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/marathon/</id><published>2017-03-20T11:18:00+01:00</published><updated>2017-03-20T11:18:00+01:00</updated><summary>Le 13 mai 2017, un samedi autour de Twine et de l’écriture interactive à l’Atelier Canopé de Strasbourg.</summary><content type="html">&lt;h2 id=&quot;quoi&quot;&gt;Quoi ?&lt;/h2&gt;
+&lt;p&gt;Créer un &lt;em&gt;livre dont vous êtes le héros&lt;/em&gt; en version numérique et multimédia, incluant du texte, des images, des documents sonores et même un zeste de programmation. Neuf heures pour une écriture en équipes de trois à cinq personnes, réalisée avec le logiciel libre et gratuit &lt;a href=&quot;http://www.twinery.org&quot; target=&quot;_blank&quot;&gt;Twine&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;QUAND ?&lt;/strong&gt; : le samedi 13 mai 2017, de 9 heures à 18 heures, non-stop.
+&lt;strong&gt;OÙ ?&lt;/strong&gt; : à l&amp;rsquo;atelier Canopé 67 – 23 rue du maréchal Juin Strasbourg&lt;/p&gt;
+&lt;h3 id=&quot;qui-participe&quot;&gt;Qui participe ?&lt;/h3&gt;
+&lt;p&gt;Des équipes d&amp;rsquo;adultes issues des établissements scolaires, universitaires ou du monde associatif. Idéalement, elles regroupent des compétences diverses et complémentaires: écriture, graphisme, codage. Vous pouvez vous inscrire individuellement ou en groupe. Venir avec un projet déjà conçu&amp;hellip; ou pas.&lt;/p&gt;
+&lt;h3 id=&quot;des-animateurs-pour-vous-aider&quot;&gt;Des animateurs pour vous aider&lt;/h3&gt;
+&lt;p&gt;Les participants ne seront pas livrés à eux-mêmes : des experts de la documentation, de l’écriture, du numérique&amp;hellip; encadreront ce marathon pour soutenir, guider, encourager les équipes dans les domaines de l&amp;rsquo;écriture, du codage, du graphisme, de la prise de son.
+Pas de compétition : l&amp;rsquo;ensemble des réalisations seront proposées en ligne sur le site de Canopé.&lt;/p&gt;
+&lt;h2 id=&quot;chiche&quot;&gt;Chiche !&lt;/h2&gt;
+&lt;p&gt;Pour plus de renseignements, contactez &lt;strong&gt;Laetitia Boulom&lt;/strong&gt;, médiatrice numérique responsable du projet – laetitia.boulom@reseau-canope.fr ou 03 88 45 51 70.
+Les inscriptions se prennent en ligne sur le &lt;a href=&quot;http://www.crdp-strasbourg.fr/manifestations/marathon-decriture-interactive/&quot; target=&quot;_blank&quot;&gt;site de l&amp;rsquo;Atelier Canopé 67&lt;/a&gt;, à partir du 1er avril 2017.
+La participation au marathon d&amp;rsquo;écriture gratuite.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Une belle journée qui a rassemblé une vingtaine de participants.&lt;/strong&gt;&lt;/p&gt;</content></entry>
+<entry><title>Traduire Sugarcube</title><link href="https://www.bac-a-sable.eu/twine/twinetraduiresugarcube/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/twinetraduiresugarcube/</id><published>2017-03-19T00:00:00+01:00</published><updated>2017-03-19T00:00:00+01:00</updated><summary>Ce format d’histoire a une interface utilisateur assez conséquente : affichons-la en français.</summary><content type="html">&lt;h2 id=&quot;une-interface-étudiée-pour-la-traduction&quot;&gt;Une interface étudiée pour la traduction&lt;/h2&gt;
+&lt;p&gt;L&amp;rsquo;interface de &lt;strong&gt;Sugarcube2&lt;/strong&gt; est facile à traduire, car programmée spécifiquement pour cela. Toutes les chaînes de caractères qui en forment le texte sont codées sous forme de variables &lt;em&gt;Javascript&lt;/em&gt;. Si vous lisez l&amp;rsquo;anglais, je vous invite à voir ce qu&amp;rsquo;en dit la &lt;a href=&quot;http://www.motoslave.net/sugarcube/2/docs/localization.html&quot;&gt;documentation officielle&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Dans le code de &lt;strong&gt;Sugarcube2&lt;/strong&gt; ces variables correspondent au fichier &lt;a href=&quot;https://bitbucket.org/tmedwards/sugarcube/src/v2-release/src/l10n/strings.js&quot;&gt;strings.js&lt;/a&gt;. Je vous en propose une traduction en français que vous trouverez dans le fichier ci-dessous. Libre à vous, bien entendu, de la modifier ou de l&amp;rsquo;amender.
+Rien de plus simple ensuite que de mettre cette traduction en place dans votre histoire.&lt;/p&gt;
+&lt;h2 id=&quot;ma-traduction&quot;&gt;Ma traduction&lt;/h2&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;/*! Traduction de Sugarcube */
+l10nStrings.identity = &#x27;aventure&#x27;;
+l10nStrings.aborting = &#x27;Echec&#x27;;
+l10nStrings.cancel   = &#x27;Annuler&#x27;;
+l10nStrings.close    = &#x27;Fermer&#x27;;
+l10nStrings.ok       = &#x27;OK&#x27;;
+l10nStrings.errorTitle   =&#x27;Erreur&#x27;;
+l10nStrings.errorNonexistentPassage = &#x27;le passage &amp;quot;{passage}&amp;quot; n\&#x27;existe pas.&#x27;;
+l10nStrings.errorSaveMissingData    = &#x27;des éléments manquent dans la sauvegarde. Soit ce fichier n\&#x27;est pas une sauvegarde; soit il est corrumpu&#x27;;
+l10nStrings.errorSaveIdMismatch     = &#x27;la sauvegarde provient d\&#x27;une fausse {identity}&#x27;;
+l10nStrings._warningIntroLacking  = &#x27;Votre navigateur est incapable ou n\&#x27;autorise pas de &#x27;;
+l10nStrings._warningOutroDegraded = &#x27;; ainsi {identity} fonctionne en mode dégradé. Vous pourrez peut-être continuer; mais certaines séquences risquent de ne pas fonctionner.&#x27;;
+l10nStrings.warningNoWebStorage   = &#x27;{_warningIntroLacking} l\&#x27;API de stockage de données{_warningOutroDegraded}&#x27;;
+l10nStrings.warningDegraded       = &#x27;{_warningIntroLacking} certaines des fonctionnalités requises par {identity}{_warningOutroDegraded}&#x27;;
+l10nStrings.debugViewTitle  = &#x27;Mode débogage&#x27;;
+l10nStrings.debugViewToggle = &#x27;Basculer le mode débogage&#x27;;
+l10nStrings.uiBarToggle   = &#x27;Affiche/cache la barre d\&#x27;interface&#x27;;
+l10nStrings.uiBarBackward = &#x27;Aller en arrière dans l\&#x27;aventure {identity}&#x27;;
+l10nStrings.uiBarForward  = &#x27;Aller en avant dans l\&#x27;aventure {identity}&#x27;;
+l10nStrings.uiBarJumpto   = &#x27;Aller à un point précis de l\&#x27;aventure {identity}&#x27;;
+l10nStrings.jumptoTitle = &#x27;Sauter à&#x27;;
+l10nStrings.jumptoTurn  = &#x27;Tourner&#x27;;
+l10nStrings.jumptoUnavailable = &#x27;Aucun point de saut disponible maintenant\u2026&#x27;;
+l10nStrings.savesTitle       = &#x27;Sauvegardes&#x27;;
+l10nStrings.savesDisallowed  = &#x27;Les sauvegardes sont désactivées pour ce passage.&#x27;;
+l10nStrings.savesEmptySlot   = &#x27;— emplacement vide —&#x27;;
+l10nStrings.savesIncapable   = &#x27;{_warningIntroLacking} n\&#x27;a pas la capacité requise : les sauvegardes sont désactivées pour cette session.&#x27;;
+l10nStrings.savesLabelAuto   = &#x27;Sauvegarde Auto&#x27;;
+l10nStrings.savesLabelDelete = &#x27;Effacer&#x27;;
+l10nStrings.savesLabelExport = &#x27;Enregistrer sur le disque\u2026&#x27;;
+l10nStrings.savesLabelImport = &#x27;Charger depuis le disque\u2026&#x27;;
+l10nStrings.savesLabelLoad   = &#x27;Charger&#x27;;
+l10nStrings.savesLabelClear  = &#x27;Effacer tout&#x27;;
+l10nStrings.savesLabelSave   = &#x27;Enregistrer&#x27;;
+l10nStrings.savesLabelSlot   = &#x27;Emplacement&#x27;;
+l10nStrings.savesSavedOn     = &#x27;Enregistré sur&#x27;;
+l10nStrings.savesUnavailable = &#x27;Aucun emplacement de sauvegarde trouvé\u2026&#x27;;
+l10nStrings.savesUnknownDate = &#x27;inconnu&#x27;;
+l10nStrings.settingsTitle = &#x27;Préférences&#x27;;
+l10nStrings.settingsOff   = &#x27;Off&#x27;;
+l10nStrings.settingsOn    = &#x27;On&#x27;;
+l10nStrings.settingsReset = &#x27;Réinitialiser&#x27;;
+l10nStrings.restartTitle  = &#x27;Recommencer&#x27;;
+l10nStrings.restartPrompt = &#x27;Êtes vous sûr(e) de vouloir recommencer ? Cette partie sera perdue.&#x27;;
+l10nStrings.shareTitle = &#x27;Partager&#x27;;
+l10nStrings.autoloadTitle  = &#x27;Chargement Auto&#x27;;
+l10nStrings.autoloadCancel = &#x27;Aller au début&#x27;;
+l10nStrings.autoloadOk     = &#x27;Chargement d\&#x27;une sauvegarde automatique&#x27;;
+l10nStrings.autoloadPrompt = &#x27;Une sauvegarde automatique est disponible. La charger ou recommencer ?&#x27;;
+l10nStrings.macroBackText   = &#x27;En arrière&#x27;;
+l10nStrings.macroReturnText = &#x27;Retour&#x27;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&quot;installer-la-traduction&quot;&gt;Installer la traduction&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Affichez le code en format brut. Comme pour tous les &lt;em&gt;Gists&lt;/em&gt;, le plus pratique est de cliquer, en bas à droite de la fenêtre de code, sur &lt;code&gt;view raw&lt;/code&gt;. Le code s&amp;rsquo;affiche dans un nouvel onglet, sans aucune mise en forme.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Sélectionnez par &lt;code&gt;CTRL-a&lt;/code&gt; et copiez par &lt;code&gt;CTRL-c&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Dans &lt;strong&gt;Twine&lt;/strong&gt;, affichez l&amp;rsquo;histoire que vous voulez doter d&amp;rsquo;un format &lt;strong&gt;Sugarcube2&lt;/strong&gt; en français.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img alt=&quot;La fenêtre Javascript de Twine&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-javascript_2.jpg&quot; /&gt;&lt;figcaption&gt;La fenêtre Javascript de Twine&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;Ouvrez la fenêtre Javascript comme montré dans l&amp;rsquo;illustration précédente.&lt;/li&gt;
+&lt;li&gt;Collez la traduction française de l&amp;rsquo;interface : le raccourci clavier est ici obligatoire : &lt;code&gt;CTRL-v&lt;/code&gt;. Attention à ne pas écraser des lignes de code existantes, si vous en avez déjà insérées.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;et-voilà&quot;&gt;Et voilà !&lt;/h2&gt;
+&lt;p&gt;La copie d&amp;rsquo;écran ci-dessous vous montre le résultat obtenu dans mon démonstrateur &lt;a href=&quot;https://www.bac-a-sable.eu/mini-monde/&quot;&gt;Mini-monde&lt;/a&gt; en effectuant les opérations précédentes.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;L&#x27;interface en français&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twine-javascript_1.jpg&quot; /&gt;&lt;figcaption&gt;L&#x27;interface en français&lt;/figcaption&gt;&lt;/figure&gt;</content></entry>
+<entry><title>Afficher des images en haute définition</title><link href="https://www.bac-a-sable.eu/photo/creer-des-images-haute-definition-zoomables/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/photo/creer-des-images-haute-definition-zoomables/</id><published>2017-03-08T15:12:00+01:00</published><updated>2017-03-08T15:12:00+01:00</updated><summary>Étape “traitement de l’image en grand format” dans le processus de création de photos Gigapixels consultables en ligne.</summary><content type="html">&lt;p&gt;[TOC]
+Je vous propose aujourd&amp;rsquo;hui, toujours avec des outils libres et gratuits, d&amp;rsquo;afficher des images en haute définition sur votre site web. Vous pourrez en exploiter tous les détails en vous y déplaçant et en zoomant à volonté. Voyez ici un exemple de réalisation en ligne sur ce site.&lt;/p&gt;
+&lt;h2 id=&quot;les-outils&quot;&gt;Les outils&lt;/h2&gt;
+&lt;h3 id=&quot;vips&quot;&gt;VIPS&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS&quot;&gt;VIPS&lt;/a&gt; est un logiciel de traitement graphique en ligne de commande, extrêmement puissant. Nous ne ferons ici qu&amp;rsquo;en effleurer les possibilités. &lt;em&gt;VIPS&lt;/em&gt; nous servira à découper l&amp;rsquo;image d&amp;rsquo;origine en un grand nombre de carreaux permettant des opérations de &lt;em&gt;zooming&lt;/em&gt; et un affichage fluide.&lt;/p&gt;
+&lt;p&gt;Si votre machine tourne sous &lt;em&gt;Linux&lt;/em&gt;, &lt;em&gt;VIPS&lt;/em&gt; fait à priori partie de votre distribution. Tapez &lt;code&gt;$ vips -v&lt;/code&gt; dans un terminal pour le vérifier. Sinon, installez le package &lt;em&gt;VIPS&lt;/em&gt; par la méthode habituelle.&lt;/p&gt;
+&lt;p&gt;Sous &lt;em&gt;Windows&lt;/em&gt; ou &lt;em&gt;Mac&lt;/em&gt; : le site &lt;em&gt;VIPS&lt;/em&gt; vous propose des téléchargements adaptés à votre système. Installez &lt;em&gt;VIPS&lt;/em&gt; par ce moyen.&lt;/p&gt;
+&lt;p&gt;Il existe une interface graphique à &lt;em&gt;VIPS&lt;/em&gt;, baptisée &lt;em&gt;NIPS2&lt;/em&gt;. Je la trouve inutilement lourde et compliquée pour l&amp;rsquo;utilisation très simple que nous allons faire.&lt;/p&gt;
+&lt;h3 id=&quot;openseadragon&quot;&gt;OpenSeadragon&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;https://openseadragon.github.io/&quot;&gt;OpenSeadragon&lt;/a&gt; (&lt;em&gt;l&amp;rsquo;hippocampe libre&lt;/em&gt;) est un visualisateur d&amp;rsquo;images zoomables en haute définition. Il est &lt;em&gt;open source&lt;/em&gt; et réalisé entièrement en Javascript. &lt;em&gt;OpenSeadragon&lt;/em&gt; fonctionne aussi bien en local, sur votre clé USB par exemple, qu&amp;rsquo;en ligne sur un serveur distant. Comme il va être contenu dans une simple page web, vous pourrez l&amp;rsquo;utiliser à volonté sous &lt;em&gt;Linux&lt;/em&gt;, &lt;em&gt;Windows&lt;/em&gt; ou &lt;em&gt;Mac&lt;/em&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Téléchargez l&amp;rsquo;archive disponible en première page du site.&lt;/li&gt;
+&lt;li&gt;Créez un dossier de travail sur votre ordinateur. Appelez-le &lt;code&gt;zoom&lt;/code&gt; pour simplifier.&lt;/li&gt;
+&lt;li&gt;Décompactez-y votre archive.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;découpons-limage&quot;&gt;Découpons l&amp;rsquo;image&lt;/h2&gt;
+&lt;p&gt;Je suppose pour ce billet que vous disposez déjà d&amp;rsquo;une image en grand format. Que ce soit le &lt;em&gt;scan&lt;/em&gt; d&amp;rsquo;une page de registres paroissiaux, un grand panorama&lt;sup id=&quot;fnref:1&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt; que vous avez réalisé vous même, un tableau mis en ligne par un musée&lt;sup id=&quot;fnref:2&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:2&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; ou une photo issue d&amp;rsquo;une agence spatiale&lt;sup id=&quot;fnref:3&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:3&quot;&gt;3&lt;/a&gt;&lt;/sup&gt;.
+Dans de nombreux cas, l&amp;rsquo;image &lt;em&gt;telle quelle&lt;/em&gt; produite par un appareil photo d&amp;rsquo;une bonne définition sera suffisante. Pour notre démonstration, j&amp;rsquo;ai choisi une photo de la &lt;a href=&quot;http://imgsrc.hubblesite.org/hvi/uploads/image_file/image_attachment/29604/ps16_16x20.jpg&quot;&gt;Nébuleuse d&amp;rsquo;Orion&lt;/a&gt; (3,29 Mo) disponible sur le site du télescope spatial. Je la renomme &lt;code&gt;orion.jpg&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Procédons au découpage proprement dit :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;ouvrez un terminal de commande&lt;/li&gt;
+&lt;li&gt;entrez-y la ligne suivante : &lt;code&gt;vips dzsave orion.jpg orion&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img alt=&quot;VIPS&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/vips01.jpg&quot; /&gt;&lt;figcaption&gt;VIPS&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;La capture ci-dessus vous montre à la fois le terminal et le résultat produit dans l&amp;rsquo;explorateur de fichiers :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;orion.dzi&lt;/code&gt; est un fichier de métadonnées permettant l&amp;rsquo;affichage de votre image&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;orion_files&lt;/code&gt; est un dossier renfermant tous les carrés de l&amp;rsquo;image découpée&lt;/li&gt;
+&lt;li&gt;les 13 sous-dossiers, contiennent des carrés d&amp;rsquo;image, regroupés par niveau de zoom&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Pour compléter, je crée dans &lt;em&gt;The Gimp&lt;/em&gt; une vignette en 256x256 pixels, que je nomme &lt;code&gt;orion_th.jpg&lt;/code&gt;&lt;sup id=&quot;fnref:4&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:4&quot;&gt;4&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;un-espace-de-travail&quot;&gt;Un espace de travail&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&quot;VIPS&quot; class=&quot;align-left&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/vips02.jpg&quot; /&gt;
+Pour tout processus de création informatique, il est primordial de ranger ses fichiers selon une arborescence réfléchie.&lt;/p&gt;
+&lt;p&gt;Pour en obtenir une semblable à la mienne :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Allez dans votre dossier &lt;code&gt;zoom&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Créez un sous-dossier &lt;code&gt;scripts&lt;/code&gt; et un sous-dossier &lt;code&gt;giga&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Dans giga, copiez le fichier &lt;code&gt;openseadragon.min.js&lt;/code&gt; et le dossier &lt;code&gt;images&lt;/code&gt; tirés de l&amp;rsquo;archive d&amp;rsquo;&lt;em&gt;OpenSeadragon&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;Déplacez dans giga le fichier &lt;code&gt;orion.dzi&lt;/code&gt; et le dossier &lt;code&gt;orion_files&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;la-page-web&quot;&gt;La page Web&lt;/h2&gt;
+&lt;p&gt;Pour afficher notre nébuleuse, il ne nous manque plus une page HTML à visiter avec notre navigateur.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Créez dans votre dossier zoom un nouveau fichier &lt;code&gt;index.html&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Ouvrez-le dans votre éditeur de code favori&lt;sup id=&quot;fnref:5&quot;&gt;&lt;a class=&quot;footnote-ref&quot; href=&quot;#fn:5&quot;&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/li&gt;
+&lt;li&gt;Copiez-y le code ci-dessous&lt;/li&gt;
+&lt;li&gt;Enregistrez&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;!DOCTYPE html&amp;gt;
+&amp;lt;html&amp;gt;
+&amp;lt;head&amp;gt;
+    &amp;lt;meta charset=&#x27;utf-8&#x27;&amp;gt;
+    &amp;lt;title&amp;gt;OpenSeadragon&amp;lt;/title&amp;gt;
+  &amp;lt;link rel=&#x27;stylesheet&#x27; type=&#x27;text/css&#x27; media=&#x27;screen&#x27; href=&#x27;zoom.css&#x27;/&amp;gt;
+&amp;lt;/head&amp;gt;
+&amp;lt;body&amp;gt;
+    &amp;lt;div id=&amp;quot;zoomDiv&amp;quot; class=&amp;quot;openseadragon front-page&amp;quot;&amp;gt;&amp;lt;/div&amp;gt;
+        &amp;lt;script src=&amp;quot;scripts/openseadragon.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;
+        &amp;lt;script type=&amp;quot;text/javascript&amp;quot;&amp;gt;
+        OpenSeadragon({
+        id:              &amp;quot;zoomDiv&amp;quot;,
+        prefixUrl:       &amp;quot;scripts/images/&amp;quot;,
+        tileSources:     &amp;quot;giga/orion.dzi&amp;quot;
+        });
+        &amp;lt;/script&amp;gt;
+    &amp;lt;/div&amp;gt;
+&amp;lt;/body&amp;gt;
+&amp;lt;/html&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;une-pincée-de-css&quot;&gt;Une pincée de css&lt;/h3&gt;
+&lt;p&gt;Pour rendre les choses un peu plus élégantes, rajoutons une feuille de style.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Créez dans votre dossier zoom un nouveau fichier &lt;code&gt;zoom.css&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Ouvrez-le dans votre éditeur de code favori&lt;/li&gt;
+&lt;li&gt;Copiez-y le code ci-dessous&lt;/li&gt;
+&lt;li&gt;Enregistrez&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;body {
+   margin:     0;
+   color:          #333;
+   background-color: #121621;/*#0e182e;*/
+}
+
+.openseadragon
+{
+   width:      800px;
+   height:     600px;
+   border:     1px solid black;
+   color:      #333; /* text color for messages */
+   background-color: black;
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&quot;et-voilà&quot;&gt;Et voilà !&lt;/h2&gt;
+&lt;p&gt;Il vous reste maintenant à ouvrir &lt;code&gt;index.html&lt;/code&gt; dans votre navigateur et vérifier que tout fonctionne. Voyez mon &lt;a href=&quot;https://www.bac-a-sable.eu/gigapics/&quot;&gt;exemple&lt;/a&gt; sur Github.
+Évidemment il vous faudrait encore enrichir la feuille de style pour adapter le &lt;em&gt;look&lt;/em&gt; d&amp;rsquo;&lt;em&gt;OpenSeadragon&lt;/em&gt; à celui de votre site.
+Je vous montre dans un tout prochain billet ce que cela donne intégré dans mon site &lt;em&gt;Jeckyll&lt;/em&gt;.&lt;/p&gt;
+&lt;div class=&quot;footnote&quot;&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id=&quot;fn:1&quot;&gt;
+&lt;p&gt;Nous verrons dans un prochain billet la &lt;em&gt;fabrication&lt;/em&gt; de telles images.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:1&quot; title=&quot;Retour à la note 1&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn:2&quot;&gt;
+&lt;p&gt;Parcourez par exemple les collections du &lt;a href=&quot;http://www.metmuseum.org/art/collection&quot;&gt;Metropolitan Museum of Art&lt;/a&gt; de New-York.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:2&quot; title=&quot;Retour à la note 2&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn:3&quot;&gt;
+&lt;p&gt;Allez faire votre &lt;em&gt;marché&lt;/em&gt; sur le site du téléscope spatial &lt;a href=&quot;http://hubblesite.org/images/wallpaper&quot;&gt;Hubble&lt;/a&gt;.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:3&quot; title=&quot;Retour à la note 3&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn:4&quot;&gt;
+&lt;p&gt;&lt;code&gt;_th&lt;/code&gt; comme &lt;em&gt;thumbnail&lt;/em&gt;, miniature en anglais.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:4&quot; title=&quot;Retour à la note 4&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn:5&quot;&gt;
+&lt;p&gt;En ce qui me concerne, et depuis un bout de temps, c&amp;rsquo;est &lt;a href=&quot;https://atom.io/&quot;&gt;Atom&lt;/a&gt;.&amp;#160;&lt;a class=&quot;footnote-backref&quot; href=&quot;#fnref:5&quot; title=&quot;Retour à la note 5&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</content></entry>
+<entry><title>Twee2 : mise à jour</title><link href="https://www.bac-a-sable.eu/twine/twee2-mise-ajour/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/twee2-mise-ajour/</id><published>2017-03-07T14:58:00+01:00</published><updated>2017-03-07T14:58:00+01:00</updated><summary>Twee2 est un outil bien sympathique, mais plus mis à jour depuis quelques mois. Voyons comment y remédier.</summary><content type="html">&lt;p&gt;[TOC]
+Je me suis quelque peu énervé avec les dernières versions de &lt;em&gt;Twine&lt;/em&gt;, les 2.1 et 2.1.1. Impossible de les faire tourner convenablement sur l&amp;rsquo;un quelconque de mes ordinateurs, que ce soit à la maison ou au bureau. Sous Linux ou Windows. Je me suis même laissé aller à un commentaire peu amène sur le forum&amp;hellip;&lt;/p&gt;
+&lt;h2 id=&quot;pourquoi-twee2&quot;&gt;Pourquoi Twee2 ?&lt;/h2&gt;
+&lt;p&gt;Du coup, j&amp;rsquo;en reviens à &lt;a href=&quot;https://dan-q.github.io/twee2/&quot;&gt;Twee2&lt;/a&gt;. En gros, il s&amp;rsquo;agit d&amp;rsquo;un compilateur en ligne de commande pour des jeux Twine. Il présente quelques avantages en terme de souplesse d&amp;rsquo;utilisation :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Possibilité de scinder l&amp;rsquo;aventure en fichiers multiples&lt;/li&gt;
+&lt;li&gt;Facilité d&amp;rsquo;un travail collectif dans un dépôt Github&lt;/li&gt;
+&lt;li&gt;Utilisation possible de &lt;em&gt;Sass&lt;/em&gt; pour les feuilles de style&lt;/li&gt;
+&lt;li&gt;Utilisation possible de &lt;em&gt;Coffeescript&lt;/em&gt; pour le javascript&lt;/li&gt;
+&lt;li&gt;Édition du code dans Atom, autrement plus confortable que l&amp;rsquo;éditeur des passages dans &lt;em&gt;Twine&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Pour peu que &lt;em&gt;Ruby&lt;/em&gt; soit installé sur votre machine, rien de plus simple que d&amp;rsquo;installer &lt;em&gt;Twee2&lt;/em&gt; :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;$ gem install twee2
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Remarquez que je n&amp;rsquo;ai pas utilisé &lt;code&gt;sudo&lt;/code&gt;. Car installer des &lt;em&gt;gems&lt;/em&gt; au niveau du système peut poser de sérieux problèmes de sécurité. Je reviendrais sur l&amp;rsquo;installation de &lt;em&gt;Ruby&lt;/em&gt; dans un billet ultérieur.&lt;/p&gt;
+&lt;h3 id=&quot;les-soucis&quot;&gt;Les soucis&lt;/h3&gt;
+&lt;p&gt;Si vous compilez en l&amp;rsquo;état un fichier &lt;em&gt;Twine&lt;/em&gt;, vous allez avoir deux problèmes :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;L&amp;rsquo;auteur de &lt;em&gt;Twee2&lt;/em&gt;, &lt;strong&gt;Dan-Q&lt;/strong&gt; a choisi de ne pas traiter des passages aux noms spéciaux, comme &lt;strong&gt;StoryMenu&lt;/strong&gt;. Ils étaient utilisés dans &lt;em&gt;Twine 1.4&lt;/em&gt;, abandonnés dans les premières versions de &lt;em&gt;Sugarcube&lt;/em&gt;, puis réintroduits dans les plus récentes.&lt;/li&gt;
+&lt;li&gt;La version de &lt;em&gt;Sugarcube&lt;/em&gt; utilisée n&amp;rsquo;est pas non plus à jour. Les dernières livraisons ont apporté quelques ajouts que j&amp;rsquo;apprécie de pouvoir utiliser, comme la macro &lt;code&gt;&amp;lt;&amp;lt;capture&amp;gt;&amp;gt;&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;où-est-twee2&quot;&gt;Où est Twee2 ?&lt;/h3&gt;
+&lt;p&gt;Pour réaliser cette mise à jour, il faut d&amp;rsquo;abord localiser où est installé &lt;em&gt;Twee2&lt;/em&gt; sur votre ordinateur. La procédure est identique sous &lt;em&gt;Windows&lt;/em&gt; et &lt;em&gt;Linux&lt;/em&gt;, seuls les noms des dossiers vont changer. Ouvrez un terminal de commande et entrez :&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;$ gem env
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Vous obtiendrez un écran qui va ressembler à ceci :&lt;/p&gt;
+&lt;figure&gt;&lt;img alt=&quot;Gem : où est installé Twee2 ?&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twee2.jpg&quot; /&gt;&lt;figcaption&gt;Gem : où est installé Twee2 ?&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;em&gt;Twee2&lt;/em&gt; se trouve dans l&amp;rsquo;un des dossiers intitulés &lt;strong&gt;INSTALLATION DIRECTORY&lt;/strong&gt; ou &lt;strong&gt;USER INSTALLATION DITECTORY&lt;/strong&gt;. Ouvrez les l&amp;rsquo;un après l&amp;rsquo;autre jusqu&amp;rsquo;à repérer notre &lt;em&gt;gem Twee2&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;Twee2 : mon dossier d&#x27;installation&quot; class=&quot;align-left&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/twee2a.jpg&quot; /&gt;
+Deux fichiers sont ici à remplacer &lt;code&gt;format.js&lt;/code&gt; et &lt;code&gt;story_file.rb&lt;/code&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;mettre-à-jour-sugarcube&quot;&gt;Mettre à jour Sugarcube&lt;/h3&gt;
+&lt;p&gt;Le premier fichier, &lt;code&gt;format.js&lt;/code&gt; est simplement la dernière version de &lt;em&gt;Sugarcube2&lt;/em&gt;. Pour mettre à jour :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Allez sur le site de &lt;a href=&quot;http://www.motoslave.net/sugarcube/2/&quot;&gt;Sugarcube&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Dans la section &lt;strong&gt;Downloads&lt;/strong&gt;, récupérez l&amp;rsquo;archive de la dernière version pour &lt;em&gt;Twine 2.0&lt;/em&gt;. Au 7/03/17, c&amp;rsquo;est la &lt;a href=&quot;http://www.motoslave.net/sugarcube/download.php/2/sugarcube-2.14.0-for-twine-2.0-local.zip&quot;&gt;V2.14&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Décompressez l&amp;rsquo;archive sur votre ordinateur&lt;/li&gt;
+&lt;li&gt;Remplacez le fichier &lt;code&gt;format.js&lt;/code&gt; dans le dossier &lt;em&gt;Sugarcube2&lt;/em&gt; de votre installation de &lt;em&gt;Twee2&lt;/em&gt; par celui extrait de l&amp;rsquo;archive. Et voilà.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;prise-en-compte-des-noms-de-passage-spéciaux&quot;&gt;Prise en compte des noms de passage spéciaux&lt;/h3&gt;
+&lt;p&gt;Sur le &lt;a href=&quot;https://github.com/Dan-Q/twee2&quot;&gt;dépôt Github&lt;/a&gt; de &lt;em&gt;Twee2&lt;/em&gt;, un utilisateur, &lt;strong&gt;MCDemarco&lt;/strong&gt; a posté une modification du logiciel permettant de faire accepter les noms de passage spéciaux comme &lt;em&gt;StoryMenu&lt;/em&gt;. Malheureusement, &lt;strong&gt;Dan-Q&lt;/strong&gt;, ne l&amp;rsquo;a pas prise en compte pour l&amp;rsquo;instant. Nous allons le faire nous-mêmes, &lt;em&gt;à la main&lt;/em&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Copiez le contenu du fichier &lt;code&gt;story_file.rb&lt;/code&gt; reproduit ci-dessous&lt;/li&gt;
+&lt;li&gt;Ouvrez le fichier &lt;code&gt;story_file.rb&lt;/code&gt; présent sur votre ordinateur&lt;/li&gt;
+&lt;li&gt;Remplacez-y le code d&amp;rsquo;origine par celui que vous venez de copier. Enregistrez. Et voilà&amp;hellip;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre&gt;&lt;code class=&quot;language-ruby&quot;&gt;require &#x27;rubygems&#x27;
+require &#x27;haml&#x27;
+require &#x27;coffee_script&#x27;
+require &#x27;sass&#x27;
+require &#x27;builder&#x27;
+
+module Twee2
+  class StoryFileNotFoundException &amp;lt; Exception; end
+
+  class StoryFile
+    attr_accessor :passages
+    attr_reader :child_story_files
+
+    HAML_OPTIONS = {
+      remove_whitespace: true
+    }
+    Tilt::CoffeeScriptTemplate.default_bare = true # bare mode for HAML :coffeescript blocks
+    COFFEESCRIPT_OPTIONS = {
+      bare: true
+    }
+
+    # Loads the StoryFile with the given name
+    def initialize(filename)
+      raise(StoryFileNotFoundException) if !File::exists?(filename)
+      @passages, current_passage = {}, nil
+      @child_story_files = []
+
+      # Load file into memory to begin with
+      lines = File::read(filename).split(/\r?\n/)
+      # First pass - go through and perform &#x27;includes&#x27;
+      i, in_story_includes_section = 0, false
+      while i &amp;lt; lines.length
+        line = lines[i]
+        if line =~ /^:: *StoryIncludes */
+          in_story_includes_section = true
+        elsif line =~ /^::/
+          in_story_includes_section = false
+        elsif in_story_includes_section &amp;amp;&amp;amp; (line.strip != &#x27;&#x27;)
+          child_file = line.strip
+          # include a file here because we&#x27;re in the StoryIncludes section
+          if File::exists?(child_file)
+            lines.push(*File::read(child_file).split(/\r?\n/)) # add it on to the end
+            child_story_files.push(child_file)
+          else
+            puts &amp;quot;WARNING: tried to include file &#x27;#{line.strip}&#x27; via StoryIncludes but file was not found.&amp;quot;
+          end
+        elsif line =~ /^( *)::@include (.*)$/
+          # include a file here because an @include directive was spotted
+          prefix, filename = $1, $2.strip
+          if File::exists?(filename)
+            lines[i,1] = File::read(filename).split(/\r?\n/).map{|l|&amp;quot;#{prefix}#{l}&amp;quot;} # insert in-place, with prefix of appropriate amount of whitespace
+            i-=1 # process this line again, in case of ::@include nesting
+          else
+            puts &amp;quot;WARNING: tried to ::@include file &#x27;#{filename}&#x27; but file was not found.&amp;quot;
+          end
+        end
+        i+=1
+      end
+      # Second pass - parse the file
+      lines.each do |line|
+        if line =~ /^:: *([^\[]*?) *(\[(.*?)\])? *(&amp;lt;(.*?)&amp;gt;)? *$/
+          @passages[current_passage = $1.strip] = { tags: ($3 || &#x27;&#x27;).split(&#x27; &#x27;), position: $5, content: &#x27;&#x27;, exclude_from_output: false, pid: nil}
+        elsif current_passage
+          @passages[current_passage][:content] &amp;lt;&amp;lt; &amp;quot;#{line}\n&amp;quot;
+        end
+      end
+      @passages.each_key{|k| @passages[k][:content].strip!} # Strip excessive trailing whitespace
+      # Run each passage through a preprocessor, if required
+      run_preprocessors
+      # Extract &#x27;special&#x27; passages and mark them as not being included in output
+      story_css, pid, @story_js, @story_start_pid, @story_start_name = &#x27;&#x27;, 0, &#x27;&#x27;, nil, &#x27;Start&#x27;
+      @passages.each_key do |k|
+        if k == &#x27;StoryTitle&#x27;
+          Twee2::build_config.story_name = @passages[k][:content]
+          @passages[k][:exclude_from_output] = true
+        elsif k == &#x27;StoryIncludes&#x27;
+          @passages[k][:exclude_from_output] = true # includes should already have been handled above
+        elsif @passages[k][:tags].include? &#x27;stylesheet&#x27;
+          story_css &amp;lt;&amp;lt; &amp;quot;#{@passages[k][:content]}\n&amp;quot;
+          @passages[k][:exclude_from_output] = true
+        elsif @passages[k][:tags].include? &#x27;script&#x27;
+          @story_js &amp;lt;&amp;lt; &amp;quot;#{@passages[k][:content]}\n&amp;quot;
+          @passages[k][:exclude_from_output] = true
+        elsif @passages[k][:tags].include? &#x27;twee2&#x27;
+          eval @passages[k][:content]
+          @passages[k][:exclude_from_output] = true
+        else
+          @passages[k][:pid] = (pid += 1)
+        end
+      end
+      @story_start_pid = (@passages[@story_start_name] || {pid: 1})[:pid]
+      # Generate XML in Twine 2 format
+      @story_data = Builder::XmlMarkup.new
+      # TODO: what is tw-storydata&#x27;s &amp;quot;options&amp;quot; attribute for?
+      @story_data.tag!(&#x27;tw-storydata&#x27;, {
+                                        name: Twee2::build_config.story_name,
+                                   startnode: @story_start_pid,
+                                     creator: &#x27;Twee2&#x27;,
+                         &#x27;creator-version&#x27; =&amp;gt; Twee2::VERSION,
+                                        ifid: Twee2::build_config.story_ifid,
+                                      format: &#x27;{{STORY_FORMAT}}&#x27;,
+                                     options: &#x27;&#x27;
+                      }) do
+        @story_data.style(story_css, role: &#x27;stylesheet&#x27;, id: &#x27;twine-user-stylesheet&#x27;, type: &#x27;text/twine-css&#x27;)
+        @story_data.script(&#x27;{{STORY_JS}}&#x27;, role: &#x27;script&#x27;, id: &#x27;twine-user-script&#x27;, type: &#x27;text/twine-javascript&#x27;)
+        @passages.each do |k,v|
+          unless v[:exclude_from_output]
+            @story_data.tag!(&#x27;tw-passagedata&#x27;, { pid: v[:pid], name: k, tags: v[:tags].join(&#x27; &#x27;), position: v[:position] }, v[:content])
+          end
+        end
+      end
+    end
+
+    # Returns the rendered XML that represents this story
+    def xmldata
+      data = @story_data.target!
+      data.gsub(&#x27;{{STORY_JS}}&#x27;, @story_js)
+    end
+
+    # Runs HAML, Coffeescript etc. preprocessors across each applicable passage
+    def run_preprocessors
+      @passages.each_key do |k|
+        # HAML
+        if @passages[k][:tags].include? &#x27;haml&#x27;
+          @passages[k][:content] = Haml::Engine.new(@passages[k][:content], HAML_OPTIONS).render
+          @passages[k][:tags].delete &#x27;haml&#x27;
+        end
+        # Coffeescript
+        if @passages[k][:tags].include? &#x27;coffee&#x27;
+          @passages[k][:content] = CoffeeScript.compile(@passages[k][:content], COFFEESCRIPT_OPTIONS)
+          @passages[k][:tags].delete &#x27;coffee&#x27;
+        end
+        # SASS / SCSS
+        if @passages[k][:tags].include? &#x27;sass&#x27;
+          @passages[k][:content] =  Sass::Engine.new(@passages[k][:content], :syntax =&amp;gt; :sass).render
+        end
+        if @passages[k][:tags].include? &#x27;scss&#x27;
+          @passages[k][:content] =  Sass::Engine.new(@passages[k][:content], :syntax =&amp;gt; :scss).render
+        end
+      end
+    end
+  end
+end
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&quot;si-ça-marche&quot;&gt;Si ! Ça marche&lt;/h2&gt;
+&lt;p&gt;Et pour vous montrez que tout ça fonctionne de façon satisfaisante, j&amp;rsquo;ai mis sur &lt;em&gt;Github&lt;/em&gt; un dépôt contenant la version à la sauce &lt;em&gt;Twee2&lt;/em&gt; de mon démonstrateur &lt;a href=&quot;https://github.com/marathon67/m_monde-twee2&quot;&gt;Le mini-monde&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Mes excuses enfin aux lecteurs pour lesquels une bonne partie de cet article n&amp;rsquo;était que charabia indigeste. J&amp;rsquo;écris mes billets suivant deux rythmes, deux planifications différentes.
+ Il y a d&amp;rsquo;abord ceux d&amp;rsquo;actualité : une manip&amp;rsquo; que je viens de mener, une découverte du moment que j&amp;rsquo;ai envie de partager.
+ Il y a (aura) aussi des billets à la parution plus &lt;em&gt;raisonnée&lt;/em&gt;, plus pédagogique, prenant les choses par leur commencement. Je reviendrais donc dans cette série là sur l&amp;rsquo;installation de &lt;em&gt;Ruby&lt;/em&gt; ou le choix des formats d&amp;rsquo;histoire pour &lt;em&gt;Twine&lt;/em&gt;.&lt;/p&gt;</content></entry>
+<entry><title>Feuilles de style ready-made pour Sugarcube</title><link href="https://www.bac-a-sable.eu/twine/ready-made-css/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/ready-made-css/</id><published>2017-02-28T10:14:00+01:00</published><updated>2017-02-28T10:14:00+01:00</updated><summary>Vous n’aimez pas le look de base du format Sugarcube ? Moi non plus.</summary><content type="html">&lt;p&gt;Twine utilise des &lt;em&gt;formats d&amp;rsquo;histoire&lt;/em&gt;, qui déterminent à la fois l&amp;rsquo;apparence de votre récit, mais aussi la syntaxe des principales commandes et les possibilités de programmation.
+Nombre d&amp;rsquo;utilisateurs un peu &lt;em&gt;débrouillés&lt;/em&gt; préfèrent &lt;strong&gt;Sugarcube&lt;/strong&gt; au format par défaut, &lt;strong&gt;Harlowe&lt;/strong&gt;. Moi aussi&amp;hellip; Je vous expliquerai en détail pourquoi dans un &lt;a href=&quot;https://www.bac-a-sable.eu/twine/quelformatchoisir/&quot;&gt;prochain billet&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Dans sa version standard, le format &lt;strong&gt;Sugarcube&lt;/strong&gt; a une présentation en caractères blancs sur fond noir, avec une barre de navigation sur la gauche de l&amp;rsquo;écran. Cette présentation, vous pouvez la modifier à votre guise en personnalisant la feuille de style de votre histoire.&lt;/p&gt;
+&lt;h2 id=&quot;modifier-la-feuille-de-style&quot;&gt;Modifier la feuille de style&lt;/h2&gt;
+&lt;figure&gt;&lt;img alt=&quot;Sugarcube : modifier la feuille de style&quot; src=&quot;https://www.bac-a-sable.eu/assets/images/css_sugarcube01a.jpg&quot; /&gt;&lt;figcaption&gt;Sugarcube : modifier la feuille de style&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Dans la fenêtre qui s&amp;rsquo;ouvre alors, vous pouvez entrer directement les règles de style que vous voulez modifier. Évidemment, il vaut mieux pour cela connaître au moins un peu le langage CSS 😄. Nous y reviendrons.&lt;/p&gt;
+&lt;p&gt;Je vous propose aujourd&amp;rsquo;hui, beaucoup plus simplement, d&amp;rsquo;y coller quelques feuilles de style toutes prêtes. Une seule à la fois, bien sûr.&lt;/p&gt;
+&lt;h2 id=&quot;version-light-dorigine&quot;&gt;Version light d&amp;rsquo;origine&lt;/h2&gt;
+&lt;p&gt;L&amp;rsquo;auteur de &lt;strong&gt;Sugarcube&lt;/strong&gt;, Thomas Michael Edwards, vous propose sur son &lt;a href=&quot;http://www.motoslave.net/sugarcube/2/&quot; target=&quot;_blank&quot;&gt;site&lt;/a&gt; un certain nombre de &lt;em&gt;goodies&lt;/em&gt;. En bas de page, sous le titre &lt;strong&gt;Stylesheets&lt;/strong&gt; voyez &lt;em&gt;Bleachit&lt;/em&gt; qui est une variante claire de la feuille de style originale. C&amp;rsquo;est celle que j&amp;rsquo;utilise, avec quelques retouches mineures, dans mon démonstrateur le &lt;a href=&quot;https://www.bac-a-sable.eu/mini-monde/&quot;&gt;mini-monde&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;barre-en-haut&quot;&gt;Barre en haut&lt;/h2&gt;
+&lt;p&gt;Cet &lt;a href=&quot;http://twinery.org/forum/discussion/8405/heres-a-few-style-sheets-for-sugarcube-2-menu-bar-at-the-top-and-some-other-changes&quot;&gt;article&lt;/a&gt; du forum Twine propose une organisation de la page avec une barre de navigation en haut. Trois variantes sont disponibles.&lt;/p&gt;
+&lt;p&gt;Attention à bien lire l&amp;rsquo;article avant d&amp;rsquo;essayer : quelques lignes de Javascript sont indispensables.&lt;/p&gt;</content></entry>
+<entry><title>On ouvre…</title><link href="https://www.bac-a-sable.eu/divers/on-ouvre/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/divers/on-ouvre/</id><published>2017-02-26T18:52:00+01:00</published><updated>2017-02-26T18:52:00+01:00</updated><summary>Le nouveau site est lancé. Quelques infos sur sa construction…</summary><content type="html">&lt;h2 id=&quot;bonjour-à-toutes-et-à-tous&quot;&gt;Bonjour à toutes et à tous&lt;/h2&gt;
+&lt;p&gt;Ça y est. Le nouveau site &lt;em&gt;Bac à sable&lt;/em&gt; n&amp;rsquo;est plus totalement en chantier. J&amp;rsquo;ai réussi à y implémenter l&amp;rsquo;ensemble des fonctionnalités dont j&amp;rsquo;avais envie.
+À première vue, tout fonctionne de façon satisfaisante.&lt;/p&gt;
+&lt;p&gt;Le thème &lt;em&gt;Minimal Mistakes&lt;/em&gt; pour &lt;strong&gt;Jekyll&lt;/strong&gt;, après quelques travaux de &amp;ldquo;customisation&amp;rdquo; me donne satisfaction. Je suis encore loin de maîtriser &lt;em&gt;Sass&lt;/em&gt;, mais je devrais y arriver assez rapidement, car l&amp;rsquo;outil donne une grande souplesse aux feuilles de style.&lt;/p&gt;
+&lt;p&gt;Je me suis finalement décidé à garder &lt;em&gt;Disqus&lt;/em&gt; pour gérer les commentaires. J&amp;rsquo;aurais préféré quelque chose de plus libre, mais c&amp;rsquo;est tellement facilement mis en place&amp;hellip; Je m&amp;rsquo;intéresserai à &lt;em&gt;Staticman&lt;/em&gt; quand j&amp;rsquo;aurais un peu plus de temps.&lt;/p&gt;
+&lt;p&gt;Pour fournir un accès en &lt;strong&gt;https&lt;/strong&gt; à toutes les pages, un détour par &lt;em&gt;Cloudflare&lt;/em&gt; a été nécessaire. Je n&amp;rsquo;ai pas encore activé la mise en cache systématique de tous les contenus : j&amp;rsquo;attends déjà d&amp;rsquo;en avoir écrit davantage, des contenus.&lt;/p&gt;
+&lt;p&gt;Si tout ceci est encore pour vous &lt;em&gt;du chinois&lt;/em&gt;, je détaillerai dans les billets à venir l&amp;rsquo;ensemble des techniques employées. Ce n&amp;rsquo;est pas trop compliqué : si j&amp;rsquo;y suis arrivé, vous en êtes sûrement capable. Attendu que j&amp;rsquo;ai plus du &lt;em&gt;noob&lt;/em&gt; que du &lt;em&gt;geek&lt;/em&gt;. (:&lt;/p&gt;
+&lt;p&gt;Merci en tout cas à tous ceux et celles qui passeront par ici. N&amp;rsquo;hésitez pas à user des commentaires pour me faire part de votre ressenti ou me signaler des bricoles qui demandent à être améliorées. Et à bientôt pour le prochain billet&amp;hellip;&lt;/p&gt;</content></entry>
+<entry><title>Mini-monde</title><link href="https://www.bac-a-sable.eu/twine/minimonde/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/twine/minimonde/</id><published>2017-02-16T15:40:00+01:00</published><updated>2017-02-16T15:40:00+01:00</updated><summary>Un démonstrateur Twine + Sugarcube, disponible sur Github. À cloner ou télécharger pour en cannibaliser toutes les fonctionnalités. Attention Javascript inside !</summary><content type="html">&lt;h2 id=&quot;bienvenue-dans-mon-mini-monde&quot;&gt;Bienvenue dans mon Mini-monde&lt;/h2&gt;
+&lt;p&gt;Je vous propose de visiter une &lt;em&gt;aventure dont vous êtes le héros&lt;/em&gt;. Elle est, comme à mon habitude, réalisée avec &lt;a href=&quot;http://twinery.org&quot;&gt;Twine&lt;/a&gt;. En soi, elle n&amp;rsquo;a guère d&amp;rsquo;intérêt. Sinon de me permettre de vous montrer quelques photos.
+Son but réel est d&amp;rsquo;être téléchargée et démontée, &lt;em&gt;cannibalisée&lt;/em&gt;, pour vous permettre de récupérer des éléments de design et de programmation que vous pourrez inclure dans vos propres histoires.
+Le format d&amp;rsquo;histoire utilisé ici est la toute dernière version de &lt;strong&gt;Sugarcube&lt;/strong&gt;, la 2.13.0, publiée hier. Ce n&amp;rsquo;est pas le format le plus simple : aux utilisateurs qui ne connaissent pas grand&amp;rsquo;chose au codage, je recommande plutôt &lt;strong&gt;Harlowe&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Parmi les différents gadgets que vous allez retrouver dans le Mini-monde :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Une barre latérale largement customisée&lt;/li&gt;
+&lt;li&gt;Des préférences pour règler l&amp;rsquo;histoire&lt;/li&gt;
+&lt;li&gt;Une gestion des ambiances (son + coloris) par groupes de passages&lt;/li&gt;
+&lt;li&gt;Un mécanisme de gestion du gain de partie quand tous les &lt;em&gt;trésors&lt;/em&gt; ont été ramassés&lt;/li&gt;
+&lt;li&gt;Un inventaire plutôt sympa&amp;hellip;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Je n&amp;rsquo;ai évidemment pas créé la majorité des &lt;em&gt;snippets&lt;/em&gt;, des bouts de code à recopier qui sont présents dans cette histoire. Ils doivent beaucoup aux nombreuses suggestions des animateurs du forum Twine.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Le Mini-monde en &lt;a href=&quot;https://www.bac-a-sable.eu/mini-monde/&quot;&gt;version jouable&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;et le &lt;a href=&quot;https://github.com/marathon67/mini-monde&quot;&gt;dépôt Github&lt;/a&gt; pour en récupérer les fichiers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Dans un premier temps, je vous laisse découvrir la chose. Je reviendrais dans mes prochains billets sur les différentes fonctionnalités énumérées &lt;em&gt;supra&lt;/em&gt; et la façon de les intégrer dans vos propres réalisations.&lt;/p&gt;</content></entry>
+<entry><title>De la critique bien conduite</title><link href="https://www.bac-a-sable.eu/photo/de-la-critique-bien-conduite/" rel="alternate" type="text/html"/><id>https://www.bac-a-sable.eu/photo/de-la-critique-bien-conduite/</id><published>2016-11-25T14:30:00+01:00</published><updated>2016-11-25T14:30:00+01:00</updated><summary>Je vous propose un petit questionnaire, destiné à faciliter une critique raisonnée et approfondie des photographies.</summary><content type="html">&lt;p&gt;[TOC]
+En m’inspirant très librement d’une grille de lecture proposée, en anglais, sur le site fameux de &lt;a href=&quot;http://fredmiranda.com&quot; target=&quot;_blank&quot;&gt;Fred Miranda&lt;/a&gt;, je vous propose ce petit questionnaire, destiné à faciliter une critique raisonnée et approfondie des photographies.&lt;/p&gt;
+&lt;h3 id=&quot;quelques-éléments-à-prendre-en-compte&quot;&gt;Quelques éléments à prendre en compte&lt;/h3&gt;
+&lt;h4 id=&quot;mise-au-point&quot;&gt;Mise au point&lt;/h4&gt;
+&lt;p&gt;Voyez-vous au moins un élément bien net dans la photo ? Est-ce le sujet principal ? S’il s’agit d’un portrait ou d’une photo d’animal, l’œil est-il net ?
+La profondeur de champ est-elle appropriée ? Le sujet principal est-il dans la zone de netteté ou présente-t-il trop de parties floues ?
+Des éléments d’arrière-plan, qui distraient le regard devraient-ils être floutés avec une plus grande ouverture ?&lt;/p&gt;
+&lt;h4 id=&quot;exposition&quot;&gt;Exposition&lt;/h4&gt;
+&lt;p&gt;La photo est-elle correctement exposée ? Avec des détails et dans les parties les plus claires et dans les ombres ? Ou y-a-t-il des zones claires cramées et des zones sombres bouchées ?
+Si l’auteur a décalé l’exposition vers les tons clairs (&lt;em&gt;high-key&lt;/em&gt;) ou vers les tons sombres (&lt;em&gt;low-key&lt;/em&gt;), est-ce un choix judicieux ?&lt;/p&gt;
+&lt;h4 id=&quot;couleur&quot;&gt;Couleur&lt;/h4&gt;
+&lt;p&gt;La photo présente-t-elle des dominantes colorées ? L’auteur a-t-il joué sur les tonalités de l’image ? Les couleurs sont-elles trop ou pas assez saturées ?
+Si la photo est en noir et blanc, est-ce un bon choix ? A l’inverse, la couleur apporte-t’elle quelque chose à l’image ? Ou détourne-t-elle l’attention du sujet principal ?&lt;/p&gt;
+&lt;h4 id=&quot;traitement-de-limage&quot;&gt;Traitement de l’image&lt;/h4&gt;
+&lt;p&gt;La photo montre-t-elle des taches de capteur ou de petits éléments disgracieux qui devraient être tamponnés ? Des défauts liés à une accentuation excessive ?
+Y-a-t-il un bruit gênant ? L’image pourrait-elle être améliorée par un post-traitement différent ?&lt;/p&gt;
+&lt;h4 id=&quot;lecture-de-limage&quot;&gt;Lecture de l’image&lt;/h4&gt;
+&lt;p&gt;Que voyez-vous d’abord ? Est-ce bien le sujet principal ? Faut-il le chercher ou crève-t-il l’écran ?
+Vos yeux sont-ils attirés par des éléments perturbateurs, plutôt que par le sujet ?
+Le regard vient-il buter sur le bord de la photo, à la recherche d’un élément absent de l’image ?&lt;/p&gt;
+&lt;h4 id=&quot;répartition-des-éléments-et-composition&quot;&gt;Répartition des éléments et composition&lt;/h4&gt;
+&lt;p&gt;Le sujet est-il centré ? Choix douteux le plus souvent mais qui peut s’imposer pour des images très symétriques. Est-ce le cas ici ?
+Des éléments de l’image semblent-ils s’écraser contre les bords ? Dans le cas d&amp;rsquo;un portait ou d’une photo d’animal, manque-t-il de l’espace devant le regard de l’animal ?
+Y-a-t-il de grands vides sur les bords de l’image, qui gagnerait à un recadrage ?
+Voyez-vous nettement un sujet occuper l’essentiel du cadre ? Ou est-il mal défini, trop petit et entouré d’éléments indésirables ?&lt;/p&gt;
+&lt;h4 id=&quot;travail-de-création&quot;&gt;Travail de création&lt;/h4&gt;
+&lt;p&gt;L’auteur a-t-il tiré le maximum de la situation ou s’est-il contenté de photographier en face de lui ? Des améliorations étaient-elles possibles avec un effort supplémentaire ? En se mettant au niveau du sujet ? En prenant la photo à un autre moment ?
+Le sujet est-il une plante ou un animal rare ? Un personnage insolite ? Dans une attitude qui sort de l’ordinaire ? Une scène extraordinaire ? Avez-vous vu souvent une photo analogue ?&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Publié initialement le 30 octobre 2011&lt;/em&gt;&lt;/p&gt;</content></entry>
+</feed>

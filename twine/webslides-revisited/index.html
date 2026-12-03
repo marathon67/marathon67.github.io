@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebSlides.js, revisité - Bac à Sable</title>
+  <meta name="description" content="Améliorer Webslides.js par une extension bien utile.">
+  <link rel="canonical" href="https://www.bac-a-sable.eu/twine/webslides-revisited/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WebSlides.js, revisité - Bac à Sable">
+  <meta property="og:description" content="Améliorer Webslides.js par une extension bien utile.">
+  <meta property="og:url" content="https://www.bac-a-sable.eu/twine/webslides-revisited/">
+  <meta property="og:image" content="https://www.bac-a-sable.eu/assets/images/bandeau_agrion01.jpg">
+  <link rel="alternate" type="application/atom+xml" title="Bac à Sable" href="/feed.xml">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="saut" href="#contenu">Aller au contenu</a>
+  <header class="menu"><input type="checkbox" id="menu-bouton" class="menu__case" aria-label="Afficher le menu"><label for="menu-bouton" class="menu__bouton"><span></span></label><a class="menu__titre" href="/">Bac à Sable</a><nav class="menu__liens" aria-label="Menu principal"><ul><li><a href="/categories/twine/">Twine</a></li><li><a href="/aventures/">Aventures</a></li><li><a href="/categories/jekyll/">Jekyll</a></li><li><a href="/categories/photo/">Photo</a></li><li><a href="/collection-archive/">Mégapixels</a></li><li><a href="/categories/divers/">Divers</a></li><li><a href="/about/">À propos</a></li></ul></nav></header>
+  <div class="bandeau" style="background-color: #666626;"><div class="bandeau__texte"><h1><em>WebSlides.js</em>, revisité</h1><p class="bandeau__resume">Améliorer <em>Webslides.js</em> par une extension bien utile.</p><p class="bandeau__meta">3 minutes de lecture</p></div></div>
+  <div class="principal"><aside class="lateral"><nav class="lateral__nav" aria-label="Navigation complémentaire"><h4>Archives</h4><ul><li><a href="/year/">Par année</a></li><li><a href="/categories/">Par catégories</a></li></ul><h4>Références</h4><ul><li><a href="https://twinery.org" rel="noopener">Twinery</a></li><li><a href="http://twinery.org/forum/" rel="noopener">Forum Twine</a></li><li><a href="https://lionel-laugier.canoprof.fr/eleve/FORMATION%20PAF/Parcours_Fiction_Interactive/index.xhtml" rel="noopener">Canoprof Twine</a></li><li><a href="http://www.motoslave.net/sugarcube/2/" rel="noopener">Sugarcube 2</a></li><li><a href="https://twine2.neocities.org/2.html" rel="noopener">Harlowe 2</a></li><li><a href="https://dan-q.github.io/twee2/" rel="noopener">Twee2</a></li><li><a href="https://git-scm.com/" rel="noopener">Git</a></li><li><a href="https://github.com/mikewesthad/twine-resources" rel="noopener">Twine ressources</a></li><li><a href="https://github.com/" rel="noopener">Github</a></li><li><a href="http://ifiction.free.fr/" rel="noopener">IFiction-fr</a></li></ul><h4>Aventures</h4><ul><li><a href="/mini-monde/">Le mini-monde</a></li><li><a href="/agneau/">Le loup et l&#x27;agneau</a></li><li><a href="/chaperon/">Le petit chaperon rouge</a></li></ul></nav></aside><main id="contenu" class="contenu"><article class="billet"><section class="billet__texte"><div class="toc"><span class="toctitle">Sur cette page</span><ul>
+<li><a href="#la-feuille-de-style">La feuille de style</a></li>
+<li><a href="#le-fichier-indexhtml">Le fichier index.html</a></li>
+</ul>
+</div>
+<blockquote>
+<p>Si vous êtes adepte de <strong>Powerpoint</strong> ou apparenté, vous utilisez probablement l&rsquo;apparition d&rsquo;éléments successifs sur la même diapo. Lignes de texte, portions de graphiques&hellip; Pour produire ces effets, il manque à <strong>WebSlides.js</strong> une possibilité d&rsquo;animation à l&rsquo;intérieur d&rsquo;une section.</p>
+</blockquote>
+<h1 id="merci-tatsuya-iwamatsu">Merci, Tatsuya Iwamatsu</h1>
+<p>L&rsquo;auteur original de <strong>Webslides.js</strong> ne semblant pas désireux d&rsquo;ajouter cette fonctionnalité dans l&rsquo;immédiat, un autre développeur, <strong>Tatsuya Iwamatsu</strong>, propose sur Github une extension à <strong>Webslides</strong>. Nommée <a href="https://github.com/iwamatsu0430/WebSlidesAnimation" target="_blank">WebSlidesAnimation</a>, cette extension permet d&rsquo;ajouter, à l&rsquo;intérieur d&rsquo;une section (diapositive), des effets d&rsquo;animation par apparition/disparition ou mouvement des objets. Un peu de Javascript, un peu de CSS : <strong>WebslideAnimation</strong> est facile à mettre en œuvre et bien efficace. </p>
+<p>Pour vous en convaincre, j&rsquo;ai modifié ma <a href="https://www.bac-a-sable.eu/platypus/" target="_blank">démonstration de Webslides.js</a> en intégrant l&rsquo;extension <strong>WebslidesAnimation</strong>. J&rsquo;en est profité pour mettre à jour Webslides.js, qui en est maintenant à sa version <strong>1.50</strong>.</p>
+<h1 id="intégrer-webslidesanimation">Intégrer WebSlidesAnimation</h1>
+<p>La documentation de <strong>WebslidesAnimation</strong> est relativement claire et explicite. Pour résumer, il faut rajouter quelques lignes au code HTML de votre page, charger un fichier .css et un script .js. Vous pouvez télécharger l&rsquo;ensemble du code de mon exemple depuis le <a href="https://github.com/marathon67/platypus" target="_blank">dépôt Github</a> correspondant : </p>
+<h3 id="la-feuille-de-style">La feuille de style</h3>
+<p>Je ne modifie pas la feuille de style de Websildes, mais rajoute une nouvelle feuille, custom.css, dans laquelle je fais mes surcharges et mes ajouts. Ceci m&rsquo;évite bien des pertes de temps au moment des mises à jour assez fréquentes de <strong>Webslides</strong>.</p>
+<p>Voici ci-dessous le contenu actuel de ma feuille de style :</p>
+<pre><code>.animate-show {
+    display: none !important;
+  }
+  .animate-show.animated {
+    display: inherit !important;
+  }
+
+  .animate-show-visibility {
+    opacity: 0 !important;
+    visibility: hidden;
+  }
+  .animate-show-visibility.animated {
+    opacity: 1 !important;
+    visibility: visible;
+  }
+
+  .animate-hide {
+    display: inherit !important;
+  }
+  .animate-hide.animated {
+    display: none !important;
+  }
+
+  .animate-hide-visibility {
+    opacity: 1 !important;
+  }
+  .animate-hide-visibility.animated {
+    opacity: 0 !important;
+  }
+</code></pre>
+<h3 id="le-fichier-indexhtml">Le fichier index.html</h3>
+<p>Chargement des feuilles de style :</p>
+<pre><code>   &lt;link rel=&quot;stylesheet&quot; type='text/css' media='all' href=&quot;static/css/webslides.css&quot;&gt;
+   &lt;link rel=&quot;stylesheet&quot; type='text/css' media='all' href=&quot;static/css/svg-icons.css&quot;&gt;
+   &lt;link rel=&quot;stylesheet&quot; type='text/css' media='all' href=&quot;static/css/custom.css&quot;&gt;
+</code></pre>
+<p>Puis modification de la section 6, une photo plein écran avec une légende apparaissant au dessus après utilisation de la roulette de la souris ou de la touche [Flèche vers le bas] du clavier. 
+Notez les deux lignes comprenant <em>data</em>. La première indique le nombre total d&rsquo;étapes d&rsquo;animation dans la section : <code>data-step-count=1</code> La seconde indique quel élément de la page doit apparaître : <code>animate-show" data-step=1</code>.</p>
+<pre><code>&lt;section&gt;
+  &lt;!-- Overlay/Opacity: [class*=&quot;bg-&quot;] &gt; .background.dark or .light --&gt;
+    &lt;span data-step-count=1&gt;&lt;/span&gt;
+    &lt;span class=&quot;background&quot; style=&quot;background-image:url('static/images/ayers_rock.jpg')&quot;&gt;&lt;/span&gt;
+    &lt;div class=&quot;wrap&quot;&gt;
+      &lt;div class=&quot;content-left bg-trans-dark fadeInUp animate-show&quot; data-step=1&gt;
+        &lt;h2&gt;&lt;strong&gt;Projet Ornithorynque&lt;/strong&gt;&lt;/h2&gt;
+        &lt;p&gt;Découvrez ici les travaux des élèves de CP de la classe de Madame Marckert ... après les congés d'été.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt; 
+&lt;/section&gt;
+</code></pre>
+<p>Et enfin, chargement du nouveau script .js, en fin de fichier HTML évidemment.</p>
+<pre><code>    &lt;script src=&quot;static/js/webslides.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;static/js/webslides-animation.js&quot;&gt;&lt;/script&gt;
+    &lt;script defer src=&quot;static/js/svg-icons.js&quot;&gt;&lt;/script&gt;
+    &lt;script type='text/javascript' src='https://cdn.knightlab.com/libs/soundcite/latest/js/soundcite.min.js'&gt;&lt;/script&gt;
+    &lt;script&gt;
+      window.ws = new WebSlides();
+      new WebSlidesAnimation(window.ws);
+    &lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<p>Et voilà, rien de bien compliqué. Il me reste à espérer que vous trouverez beaucoup de plaisir et/ou d&rsquo;utilité à utiliser ce <strong>Webslides.js</strong> enrichi.</p></section><footer class="billet__meta"><p><strong>Catégories :</strong> <a href="/categories/twine/">Twine</a> <a href="/categories/photo/">Photo</a></p><p><strong>Mis à jour :</strong> <time datetime="2017-09-21">21/09/2017</time></p></footer><nav class="pagination pagination--billets"><a href="/twine/Vous-prendrez-bien-un-doigt-de-storytelling/" title="WebSlides, un outil de storytelling">Précédent</a><a href="/divers/webslides-revisited/" title="On the web again…">Suivant</a></nav></article></main></div>
+  <footer class="pied">
+    <ul class="pied__suivre">
+      <li><strong>Nous suivre :</strong></li>
+      <li><a rel="me" href="https://mastouille.fr/@hans_trapp">Mastodon</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/marathon67">GitHub</a></li>
+      <li><a href="/feed.xml">Flux RSS</a></li>
+    </ul>
+    <p>&copy; 2026 Pierre Kessler. Site fabriqué à la main à partir de fichiers Markdown et hébergé par GitHub Pages.</p>
+  </footer>
+</body>
+</html>

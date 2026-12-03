@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votre atelier Jekyll sous Windows - Bac à Sable</title>
+  <meta name="description" content="Jekyll est très utilisé chez les Linuxiens, mais fonctionne aussi sous Windows.">
+  <link rel="canonical" href="https://www.bac-a-sable.eu/jekyll/installer-jekyll-sous-windows/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Votre atelier Jekyll sous Windows - Bac à Sable">
+  <meta property="og:description" content="Jekyll est très utilisé chez les Linuxiens, mais fonctionne aussi sous Windows.">
+  <meta property="og:url" content="https://www.bac-a-sable.eu/jekyll/installer-jekyll-sous-windows/">
+  <meta property="og:image" content="https://www.bac-a-sable.eu/assets/images/bandeau_agrion01.jpg">
+  <link rel="alternate" type="application/atom+xml" title="Bac à Sable" href="/feed.xml">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="saut" href="#contenu">Aller au contenu</a>
+  <header class="menu"><input type="checkbox" id="menu-bouton" class="menu__case" aria-label="Afficher le menu"><label for="menu-bouton" class="menu__bouton"><span></span></label><a class="menu__titre" href="/">Bac à Sable</a><nav class="menu__liens" aria-label="Menu principal"><ul><li><a href="/categories/twine/">Twine</a></li><li><a href="/aventures/">Aventures</a></li><li><a href="/categories/jekyll/">Jekyll</a></li><li><a href="/categories/photo/">Photo</a></li><li><a href="/collection-archive/">Mégapixels</a></li><li><a href="/categories/divers/">Divers</a></li><li><a href="/about/">À propos</a></li></ul></nav></header>
+  <div class="bandeau" style="background-color: #26378c;"><div class="bandeau__texte"><h1>Votre atelier Jekyll sous Windows</h1><p class="bandeau__resume">Jekyll est très utilisé chez les Linuxiens, mais fonctionne aussi sous Windows.</p><p class="bandeau__meta">9 minutes de lecture</p></div></div>
+  <div class="principal"><aside class="lateral"><nav class="lateral__nav" aria-label="Navigation complémentaire"><h4>Archives</h4><ul><li><a href="/year/">Par année</a></li><li><a href="/categories/">Par catégories</a></li></ul><h4>Références</h4><ul><li><a href="https://jekyllrb.com/" rel="noopener">Jekyll</a></li><li><a href="http://jekyll.tips/" rel="noopener">Jekyll Tips</a></li><li><a href="http://themes.jekyllrc.org/" rel="noopener">Jekyll Themes</a></li><li><a href="https://jamstatic.fr/" rel="noopener">Jamstatic</a></li><li><a href="https://sass-guidelin.es/fr/" rel="noopener">Sass Guidelines</a></li><li><a href="https://git-scm.com/" rel="noopener">Git</a></li><li><a href="https://github.com/" rel="noopener">Github</a></li><li><a href="https://www.linuxmint.com/" rel="noopener">Linux Mint</a></li></ul></nav></aside><main id="contenu" class="contenu"><article class="billet"><section class="billet__texte"><div class="toc"><span class="toctitle">Sur cette page</span><ul>
+<li><a href="#prélude-installer-ruby">Prélude : installer Ruby</a><ul>
+<li><a href="#ruby-devkit">Ruby DevKit</a></li>
+</ul>
+</li>
+<li><a href="#installer-jekyll">Installer Jekyll</a><ul>
+<li><a href="#erreur-ssl">Erreur SSL</a></li>
+</ul>
+</li>
+<li><a href="#installer-git-pour-windows">Installer Git pour Windows</a></li>
+<li><a href="#installer-atom">Installer Atom</a><ul>
+<li><a href="#et-quelques-packages">Et quelques packages</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<blockquote>
+<p>Je vais vous proposer ici d&rsquo;installer sous Windows non seulement le générateur de sites statiques <strong>Jekyll</strong>, mais aussi deux outils complémentaires, <strong>Git</strong>, gestionnaire de versions et <strong>Atom</strong>, outil avancé d&rsquo;édition de programmes et de sites web. En un mot, un <em>atelier Jekyll</em> complet. Il y faudra un peu plus de trois clics&hellip;
+Ce billet s&rsquo;inspire partiellement d&rsquo;un article de Sverrir Sigmundarson <a href="https://labs.sverrirs.com/jekyll/" target="_blank">Jekyll 3 on Windows</a>.</p>
+</blockquote>
+<h2 id="prélude-installer-ruby">Prélude : installer Ruby</h2>
+<p><strong>Jekyll</strong> est un logiciel développé avec le langage de programmation <strong>Ruby</strong>. Relativement récent, <strong>Ruby</strong> est présent par défaut sur les systèmes Mac et Linux, mais pas sous Windows. Il nous faudra donc commencer par installer  <strong>Ruby</strong>. Ce sera aussi l&rsquo;occasion de nous remettre à utiliser une bonne vieille fenêtre de commandes.</p>
+<p>Rendez-vous sur le site de <strong><a href="https://rubyinstaller.org/downloads/" target="_blank">RubyInstaller</a></strong> et téléchargez la dernière version de la série 2.2 de <em>Ruby-installer pour Windows 64</em>. Début juin 2017, il s&rsquo;agit de <em>Ruby 2.2.6 (x64)</em>. Téléchargez également la version correspondante du <em>Ruby Dev-kit</em>, en bas de la même page web.</p>
+<p>Installez <strong>Ruby</strong> de la façon habituelle : lancez l&rsquo;installeur par un double clic. Deux points de détails à respecter cependant :
+* Choisissez un dossier d&rsquo;installation dont le nom ne comprend pas d&rsquo;espace (Plutôt <code>C:\Ruby</code> que <code>C:\Program Files\Ruby</code>)
+* Dans la boîte de dialogue initiale, si elle est visible, cochez la case <code>Add Ruby executables to your PATH</code>.</p>
+<figure><img alt="Figure 1 : Installer Ruby." src="/assets/images/rubyinstaller.png" /><figcaption>Figure 1 : Installer Ruby.</figcaption></figure>
+<h3 id="ruby-devkit">Ruby DevKit</h3>
+<p>Le Ruby DevKit est un ensemble d&rsquo;utilitaires dont nous aurons besoin pour faire fonctionner Jekyll.
+Le fichier que vous avez téléchargé plus haut est une archive auto-extractible. Cliquez deux fois pour lancer sa décompression. Là aussi, vous choisirez un dossier dont le nom ne comporte pas d&rsquo;espace. Par exemple <code>C:\RubyDevKit\</code>.</p>
+<p>Il faut maintenant initialiser le DevKit et le lier à votre installation de Ruby.</p>
+<h4 id="fenêtre-de-commandes-windows">Fenêtre de commandes Windows</h4>
+<p>Les étapes suivantes passent par l&rsquo;utilisation de la fenêtre de commandes Windows. Pour la lancer :
+* Allez dans le <em>Menu démarrer</em>
+* Repérez le champ <em>Rechercher les programmes et fichiers</em>
+* Tapez-y <code>cmd</code> : Windows vous propose, en haut du menu <code>cmd.exe</code>
+* Cliquez deux fois sur <code>cmd.exe</code> pour lancer la fenêtre de commandes
+* Repérez l&rsquo;icône correspondante dans la barre des tâches, en bas de votre écran. Faites-y un clic-droit et sélectionnez <code>Attacher à la barre des tâches</code>. Ceci vous permettra d&rsquo;accéder très rapidement à la fenêtre de commandes.</p>
+<p class="notice--danger">Suivant votre version de Windows, vous pouvez également ouvrir le navigateur de fichiers, aller dans le dossier voulu et y faire un <code>Majuscule+Clic Droit</code>. Vous verrez alors apparaître un item de menu <code>Ouvrir une fenêtre de commandes ici</code>.</p>
+<figure><img alt="Figure 2 : La fenêtre de comandes Windows." src="/assets/images/cmd.png" /><figcaption>Figure 2 : La fenêtre de comandes Windows.</figcaption></figure>
+<h4 id="initialiser-le-devkit">Initialiser le DevKit</h4>
+<p>Ouvrez la fenêtre de commandes Windows et allez dans le dossier où vous avez extrait le DevKit puis initialisez-le.</p>
+<pre><code>cd C:\RubyDevKit
+ruby dk.rb init
+</code></pre>
+<p>Vérifiez que l&rsquo;initialisation du DevKit s&rsquo;est faite sans erreur :</p>
+<p><code>ruby dk.rb review</code></p>
+<p>Complétez maintenant l&rsquo;instllation en liant le DevKit à votre version de Ruby.</p>
+<p><code>ruby dk.rb install</code></p>
+<p class="notice--danger">Chaque fois que, comme ici, vous utilisez des commandes qui vont modifier les chemins de recherche de Windows, le <em>Path</em>, il est nécessaire de fermer puis de réouvrir la fenêtre de commandes. Sans quoi elle ne prendra pas en compte les nouveaux chemins, et vous obtiendrez des messages d&rsquo;erreur.</p>
+<h2 id="installer-jekyll">Installer Jekyll</h2>
+<p>Dans une fenêtre de commandes, tapez :</p>
+<pre><code>gem install jekyll bundler
+gem install wdm
+
+</code></pre>
+<p>L&rsquo;utilitaire <strong>wdm</strong> permet de mettre à jour automatiquement votre serveur web local, pour y voir les modifications apportées aux pages votre site en temps réel.</p>
+<p>Vérifiez enfin votre installation, toujours dans la fenêtre de commandes :</p>
+<pre><code>jekyll --version
+</code></pre>
+<p>Si tout se passe bien, vous pouvez maintenant sauter la section suivante et aller directement à <a href="#installer-git-pour-windows">Installer Git pour Windows</a>.</p>
+<h3 id="erreur-ssl">Erreur SSL</h3>
+<p>Il est possible que votre première installation d&rsquo;un fichier .gem échoue, avec un message dans votre fenêtre de commandes similaire à celui-ci :</p>
+<pre><code>ERROR: Could not find a valid gem 'jekyll' (&gt;= 0), here is why:
+Unable to download data from https://rubygems.org/
+- SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed (https://rubygems.org/latest_specs.4.8.gz)
+</code></pre>
+<p>Il s&rsquo;agit d&rsquo;un bug dans l&rsquo;établissement d&rsquo;une liaison sécurisée avec le dépôt officiel des fichiers .gem. Pour le corriger, il faudra installer manuellement une mise à jour.</p>
+<h4 id="télécharger-rubygems-update">Télécharger rubygems-update</h4>
+<p>Vous devez tout d&rsquo;abord déterminer votre version de RubyGems en entrant <code>gem -v</code> dans votre fenêtre de commande Windows. Seuls les deux premiers chiffres sont à retenir. Par exemple si <code>gem -v</code> vous renvoie <code>2.5.1</code>, vous retiendrez seulement <code>2.5</code></p>
+<p>Allez sur la page des <a href="https://rubygems.org/gems/rubygems-update/versions" target="_blank">rubygems-update</a> et repérez dans la liste l&rsquo;entrée la plus récente correspondant à votre version. Ici, ce serait :</p>
+<p><code>**2.5.2** - February 01, 2016 (464 KB)</code></p>
+<p>Cliquez sur le lien correspondant à cette version de rubygems-update. Il vous consuit à une page présentant en détails cette version de
+RubyGems. Sur la droite de cette page repérez une barre de navigation latérale proposant une liste de liens.
+Cliquez sur <code>Download</code> et sauvegardez le fichier .gem, par exemple sous <code>C:\rubygems-update-2.5.2.gem</code> (pas d&rsquo;espace dans le nom de dossier !).</p>
+<h4 id="mettre-à-jour-rubygems">Mettre à jour rubygems</h4>
+<p>Entrez les commandes suivantes dans votre fenêtre de commandes Windows :</p>
+<pre><code>cd C:
+gem install --local rubygems-update-2.5.2.gem
+</code></pre>
+<p>Fermez, puis rouvrez votre fenêtre de commandes. Ceci fait, vous pouvez maintenant recommencer la séquence installer <strong>Jekyll</strong> comme indiqué plus haut.</p>
+<h2 id="installer-git-pour-windows">Installer Git pour Windows</h2>
+<p><strong>Git</strong> est un logiciel intimement lié au développement de Linux : il a été développé initialement par <em>Linus Torvalds</em>, le père de l&rsquo;OS libre il y a une dizaine d&rsquo;années. <strong>Git</strong> est un logiciel de contrôle de versions : il vous permet de gérer les différents étapes de la construction de votre projet et de revenir en arrière à tout moment. <strong>Git</strong> facilite grandement le travail coopératif. Il est disponible sous Linux, Mac et Windows.</p>
+<p><a href="https://git-scm.com/download/win" target="_blank">Téléchargez</a> le logiciel et installez-le de la façon habituelle. Il faudra porter attention à quelques options durant le processus d&rsquo;installation.</p>
+<figure><img alt="Figure 3 : Git pour Windows - Options." src="/assets/images/git2.png" /><figcaption>Figure 3 : Git pour Windows - Options.</figcaption></figure>
+<p>Dans les panneaux suivants, validez également les options :
+* Use Git from GitBash only
+* Checkout Windows-style, commit Linux-style line endings
+* Enable file system caching
+* Enable Git Credential Manager</p>
+<h2 id="installer-atom">Installer Atom</h2>
+<p><strong>Atom</strong>, logiciel à mi-chemin entre l&rsquo;éditeur de code et l&rsquo;IDE<sup id="fnref:ide"><a class="footnote-ref" href="#fn:ide">1</a></sup>, est lui aussi une production de Github. Un bon équilibre, ce me semble, entre la richesse des fonctionnalités et une relative facilité d&rsquo;emploi. Il dispose de <em>packages</em>, de modules additionnels, pour la plupart des besoins de l&rsquo;<em>atelier Jekyll</em> et peut s&rsquo;installer à l&rsquo;identique sur les différents systèmes d&rsquo;exploitation : Linux, Mac et Windows.
+<a href="https://atom.io/" target="_blank">Téléchargez</a> et installez le logiciel de la façon habituelle. Attention, le processus est un peu long.</p>
+<h3 id="et-quelques-packages">Et quelques packages</h3>
+<p>Pour installer des Packages dans Atom :</p>
+<ul>
+<li>Cliquez sur <code>Edit -&gt; Preferences</code> (ou Settings) :</li>
+<li>Les préférences s&rsquo;affichent comme un nouveau document.</li>
+<li>Dans ce pseudo-document, à gauche, cliquer sur <code>+ Install</code>.</li>
+<li>Dans le champ de recherche <strong>(1)</strong>, tapez <code>Jekyll</code> puis cliquez sur <code>Packages</code>.</li>
+<li>Les Packages pertinents sont affichés <strong>(2)</strong> : faites votre choix.</li>
+<li>Une fois la sélection des Packages terminés, sauvegardez et fermez les préférences : <code>CTRL-S</code> puis <code>CTRL-W</code>.</li>
+</ul>
+<figure><img alt="Figure 4 : Installer des Packages dans Atom." src="/assets/images/atom01.jpg" /><figcaption>Figure 4 : Installer des Packages dans Atom.</figcaption></figure>
+<p>Installez les Packages suivants dans Atom :
+* Pour <strong>Jekyll</strong> : <em>jekyll</em> et <em>language-liquid</em>
+* Pour <strong>Markdown</strong> : <em>language-markdown</em> et <em>markdown-writer</em>
+* Pour <strong>Git</strong> : <em>git-plus</em></p>
+<p class="notice--danger"><strong>Atom 1.18</strong> (encore en beta fin mai 2015 - <a href="https://atom.io/beta" target="_blank">téléchargement</a>) propose une intégration accrue avec Git et Github comme vous pouvez le voir ci-dessous. La totalité des opérations courantes de contrôle de version et de publication en ligne peuvent se faire sans quitter Atom et donc sans fenêtre de commande ou terminal.  Inutile avec cette version d&rsquo;installer le package <em>git-plus</em>.
+Je n&rsquo;y ai pas trouvé de bug gênant malgré une utilisation intensive (mais je travaille avant tout sous Linux&hellip;) et vous conseille donc cette version-là pour sa simplification du <em>workflow</em>.</p>
+<figure><img alt="Figure 5 : Ce billet dans Atom 1.18 beta." src="/assets/images/atom_beta.png" /><figcaption>Figure 5 : Ce billet dans Atom 1.18 beta.</figcaption></figure>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:ide">
+<p>L&rsquo;<strong>I</strong>ntegrated <strong>D</strong>evelopment <strong>E</strong>nvironment (Environnement de développement intégré) est un ensemble d&rsquo;outils regroupés autour d&rsquo;un éditeur de code et destinés à développer la productivité des programmeurs.&#160;<a class="footnote-backref" href="#fnref:ide" title="Retour à la note 1">&#8617;</a></p>
+</li>
+</ol>
+</div></section><footer class="billet__meta"><p><strong>Catégories :</strong> <a href="/categories/jekyll/">Jekyll</a></p><p><strong>Mis à jour :</strong> <time datetime="2017-05-09">09/05/2017</time></p></footer><nav class="pagination pagination--billets"><a href="/twine/quelformatchoisir/" title="Twine : quel format choisir ?">Précédent</a><a href="/twine/twine-nouvelles-versions/" title="Twine : nouvelles versions">Suivant</a></nav></article></main></div>
+  <footer class="pied">
+    <ul class="pied__suivre">
+      <li><strong>Nous suivre :</strong></li>
+      <li><a rel="me" href="https://mastouille.fr/@hans_trapp">Mastodon</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/marathon67">GitHub</a></li>
+      <li><a href="/feed.xml">Flux RSS</a></li>
+    </ul>
+    <p>&copy; 2026 Pierre Kessler. Site fabriqué à la main à partir de fichiers Markdown et hébergé par GitHub Pages.</p>
+  </footer>
+</body>
+</html>

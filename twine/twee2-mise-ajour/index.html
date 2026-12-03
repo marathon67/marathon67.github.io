@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twee2 : mise à jour - Bac à Sable</title>
+  <meta name="description" content="Twee2 est un outil bien sympathique, mais plus mis à jour depuis quelques mois. Voyons comment y remédier.">
+  <link rel="canonical" href="https://www.bac-a-sable.eu/twine/twee2-mise-ajour/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Twee2 : mise à jour - Bac à Sable">
+  <meta property="og:description" content="Twee2 est un outil bien sympathique, mais plus mis à jour depuis quelques mois. Voyons comment y remédier.">
+  <meta property="og:url" content="https://www.bac-a-sable.eu/twine/twee2-mise-ajour/">
+  <meta property="og:image" content="https://www.bac-a-sable.eu/assets/images/bandeau_agrion01.jpg">
+  <link rel="alternate" type="application/atom+xml" title="Bac à Sable" href="/feed.xml">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="saut" href="#contenu">Aller au contenu</a>
+  <header class="menu"><input type="checkbox" id="menu-bouton" class="menu__case" aria-label="Afficher le menu"><label for="menu-bouton" class="menu__bouton"><span></span></label><a class="menu__titre" href="/">Bac à Sable</a><nav class="menu__liens" aria-label="Menu principal"><ul><li><a href="/categories/twine/">Twine</a></li><li><a href="/aventures/">Aventures</a></li><li><a href="/categories/jekyll/">Jekyll</a></li><li><a href="/categories/photo/">Photo</a></li><li><a href="/collection-archive/">Mégapixels</a></li><li><a href="/categories/divers/">Divers</a></li><li><a href="/about/">À propos</a></li></ul></nav></header>
+  <div class="bandeau" style="background-color: #666626;"><div class="bandeau__texte"><h1>Twee2 : mise à jour</h1><p class="bandeau__resume">Twee2 est un outil bien sympathique, mais plus mis à jour depuis quelques mois. Voyons comment y remédier.</p><p class="bandeau__meta">6 minutes de lecture</p></div></div>
+  <div class="principal"><aside class="lateral"><nav class="lateral__nav" aria-label="Navigation complémentaire"><h4>Archives</h4><ul><li><a href="/year/">Par année</a></li><li><a href="/categories/">Par catégories</a></li></ul><h4>Références</h4><ul><li><a href="https://twinery.org" rel="noopener">Twinery</a></li><li><a href="http://twinery.org/forum/" rel="noopener">Forum Twine</a></li><li><a href="https://lionel-laugier.canoprof.fr/eleve/FORMATION%20PAF/Parcours_Fiction_Interactive/index.xhtml" rel="noopener">Canoprof Twine</a></li><li><a href="http://www.motoslave.net/sugarcube/2/" rel="noopener">Sugarcube 2</a></li><li><a href="https://twine2.neocities.org/2.html" rel="noopener">Harlowe 2</a></li><li><a href="https://dan-q.github.io/twee2/" rel="noopener">Twee2</a></li><li><a href="https://git-scm.com/" rel="noopener">Git</a></li><li><a href="https://github.com/mikewesthad/twine-resources" rel="noopener">Twine ressources</a></li><li><a href="https://github.com/" rel="noopener">Github</a></li><li><a href="http://ifiction.free.fr/" rel="noopener">IFiction-fr</a></li></ul><h4>Aventures</h4><ul><li><a href="/mini-monde/">Le mini-monde</a></li><li><a href="/agneau/">Le loup et l&#x27;agneau</a></li><li><a href="/chaperon/">Le petit chaperon rouge</a></li></ul></nav></aside><main id="contenu" class="contenu"><article class="billet"><section class="billet__texte"><p>[TOC]
+Je me suis quelque peu énervé avec les dernières versions de <em>Twine</em>, les 2.1 et 2.1.1. Impossible de les faire tourner convenablement sur l&rsquo;un quelconque de mes ordinateurs, que ce soit à la maison ou au bureau. Sous Linux ou Windows. Je me suis même laissé aller à un commentaire peu amène sur le forum&hellip;</p>
+<h2 id="pourquoi-twee2">Pourquoi Twee2 ?</h2>
+<p>Du coup, j&rsquo;en reviens à <a href="https://dan-q.github.io/twee2/">Twee2</a>. En gros, il s&rsquo;agit d&rsquo;un compilateur en ligne de commande pour des jeux Twine. Il présente quelques avantages en terme de souplesse d&rsquo;utilisation :</p>
+<ul>
+<li>Possibilité de scinder l&rsquo;aventure en fichiers multiples</li>
+<li>Facilité d&rsquo;un travail collectif dans un dépôt Github</li>
+<li>Utilisation possible de <em>Sass</em> pour les feuilles de style</li>
+<li>Utilisation possible de <em>Coffeescript</em> pour le javascript</li>
+<li>Édition du code dans Atom, autrement plus confortable que l&rsquo;éditeur des passages dans <em>Twine</em></li>
+</ul>
+<p>Pour peu que <em>Ruby</em> soit installé sur votre machine, rien de plus simple que d&rsquo;installer <em>Twee2</em> :</p>
+<pre><code>$ gem install twee2
+</code></pre>
+<p>Remarquez que je n&rsquo;ai pas utilisé <code>sudo</code>. Car installer des <em>gems</em> au niveau du système peut poser de sérieux problèmes de sécurité. Je reviendrais sur l&rsquo;installation de <em>Ruby</em> dans un billet ultérieur.</p>
+<h3 id="les-soucis">Les soucis</h3>
+<p>Si vous compilez en l&rsquo;état un fichier <em>Twine</em>, vous allez avoir deux problèmes :</p>
+<ul>
+<li>L&rsquo;auteur de <em>Twee2</em>, <strong>Dan-Q</strong> a choisi de ne pas traiter des passages aux noms spéciaux, comme <strong>StoryMenu</strong>. Ils étaient utilisés dans <em>Twine 1.4</em>, abandonnés dans les premières versions de <em>Sugarcube</em>, puis réintroduits dans les plus récentes.</li>
+<li>La version de <em>Sugarcube</em> utilisée n&rsquo;est pas non plus à jour. Les dernières livraisons ont apporté quelques ajouts que j&rsquo;apprécie de pouvoir utiliser, comme la macro <code>&lt;&lt;capture&gt;&gt;</code>.</li>
+</ul>
+<h3 id="où-est-twee2">Où est Twee2 ?</h3>
+<p>Pour réaliser cette mise à jour, il faut d&rsquo;abord localiser où est installé <em>Twee2</em> sur votre ordinateur. La procédure est identique sous <em>Windows</em> et <em>Linux</em>, seuls les noms des dossiers vont changer. Ouvrez un terminal de commande et entrez :</p>
+<pre><code>$ gem env
+</code></pre>
+<p>Vous obtiendrez un écran qui va ressembler à ceci :</p>
+<figure><img alt="Gem : où est installé Twee2 ?" src="/assets/images/twee2.jpg" /><figcaption>Gem : où est installé Twee2 ?</figcaption></figure>
+<p><em>Twee2</em> se trouve dans l&rsquo;un des dossiers intitulés <strong>INSTALLATION DIRECTORY</strong> ou <strong>USER INSTALLATION DITECTORY</strong>. Ouvrez les l&rsquo;un après l&rsquo;autre jusqu&rsquo;à repérer notre <em>gem Twee2</em>.</p>
+<p><img alt="Twee2 : mon dossier d'installation" class="align-left" src="/assets/images/twee2a.jpg" />
+Deux fichiers sont ici à remplacer <code>format.js</code> et <code>story_file.rb</code>.</p>
+<h3 id="mettre-à-jour-sugarcube">Mettre à jour Sugarcube</h3>
+<p>Le premier fichier, <code>format.js</code> est simplement la dernière version de <em>Sugarcube2</em>. Pour mettre à jour :</p>
+<ul>
+<li>Allez sur le site de <a href="http://www.motoslave.net/sugarcube/2/">Sugarcube</a></li>
+<li>Dans la section <strong>Downloads</strong>, récupérez l&rsquo;archive de la dernière version pour <em>Twine 2.0</em>. Au 7/03/17, c&rsquo;est la <a href="http://www.motoslave.net/sugarcube/download.php/2/sugarcube-2.14.0-for-twine-2.0-local.zip">V2.14</a>.</li>
+<li>Décompressez l&rsquo;archive sur votre ordinateur</li>
+<li>Remplacez le fichier <code>format.js</code> dans le dossier <em>Sugarcube2</em> de votre installation de <em>Twee2</em> par celui extrait de l&rsquo;archive. Et voilà.</li>
+</ul>
+<h3 id="prise-en-compte-des-noms-de-passage-spéciaux">Prise en compte des noms de passage spéciaux</h3>
+<p>Sur le <a href="https://github.com/Dan-Q/twee2">dépôt Github</a> de <em>Twee2</em>, un utilisateur, <strong>MCDemarco</strong> a posté une modification du logiciel permettant de faire accepter les noms de passage spéciaux comme <em>StoryMenu</em>. Malheureusement, <strong>Dan-Q</strong>, ne l&rsquo;a pas prise en compte pour l&rsquo;instant. Nous allons le faire nous-mêmes, <em>à la main</em>.</p>
+<ul>
+<li>Copiez le contenu du fichier <code>story_file.rb</code> reproduit ci-dessous</li>
+<li>Ouvrez le fichier <code>story_file.rb</code> présent sur votre ordinateur</li>
+<li>Remplacez-y le code d&rsquo;origine par celui que vous venez de copier. Enregistrez. Et voilà&hellip;</li>
+</ul>
+<pre><code class="language-ruby">require 'rubygems'
+require 'haml'
+require 'coffee_script'
+require 'sass'
+require 'builder'
+
+module Twee2
+  class StoryFileNotFoundException &lt; Exception; end
+
+  class StoryFile
+    attr_accessor :passages
+    attr_reader :child_story_files
+
+    HAML_OPTIONS = {
+      remove_whitespace: true
+    }
+    Tilt::CoffeeScriptTemplate.default_bare = true # bare mode for HAML :coffeescript blocks
+    COFFEESCRIPT_OPTIONS = {
+      bare: true
+    }
+
+    # Loads the StoryFile with the given name
+    def initialize(filename)
+      raise(StoryFileNotFoundException) if !File::exists?(filename)
+      @passages, current_passage = {}, nil
+      @child_story_files = []
+
+      # Load file into memory to begin with
+      lines = File::read(filename).split(/\r?\n/)
+      # First pass - go through and perform 'includes'
+      i, in_story_includes_section = 0, false
+      while i &lt; lines.length
+        line = lines[i]
+        if line =~ /^:: *StoryIncludes */
+          in_story_includes_section = true
+        elsif line =~ /^::/
+          in_story_includes_section = false
+        elsif in_story_includes_section &amp;&amp; (line.strip != '')
+          child_file = line.strip
+          # include a file here because we're in the StoryIncludes section
+          if File::exists?(child_file)
+            lines.push(*File::read(child_file).split(/\r?\n/)) # add it on to the end
+            child_story_files.push(child_file)
+          else
+            puts &quot;WARNING: tried to include file '#{line.strip}' via StoryIncludes but file was not found.&quot;
+          end
+        elsif line =~ /^( *)::@include (.*)$/
+          # include a file here because an @include directive was spotted
+          prefix, filename = $1, $2.strip
+          if File::exists?(filename)
+            lines[i,1] = File::read(filename).split(/\r?\n/).map{|l|&quot;#{prefix}#{l}&quot;} # insert in-place, with prefix of appropriate amount of whitespace
+            i-=1 # process this line again, in case of ::@include nesting
+          else
+            puts &quot;WARNING: tried to ::@include file '#{filename}' but file was not found.&quot;
+          end
+        end
+        i+=1
+      end
+      # Second pass - parse the file
+      lines.each do |line|
+        if line =~ /^:: *([^\[]*?) *(\[(.*?)\])? *(&lt;(.*?)&gt;)? *$/
+          @passages[current_passage = $1.strip] = { tags: ($3 || '').split(' '), position: $5, content: '', exclude_from_output: false, pid: nil}
+        elsif current_passage
+          @passages[current_passage][:content] &lt;&lt; &quot;#{line}\n&quot;
+        end
+      end
+      @passages.each_key{|k| @passages[k][:content].strip!} # Strip excessive trailing whitespace
+      # Run each passage through a preprocessor, if required
+      run_preprocessors
+      # Extract 'special' passages and mark them as not being included in output
+      story_css, pid, @story_js, @story_start_pid, @story_start_name = '', 0, '', nil, 'Start'
+      @passages.each_key do |k|
+        if k == 'StoryTitle'
+          Twee2::build_config.story_name = @passages[k][:content]
+          @passages[k][:exclude_from_output] = true
+        elsif k == 'StoryIncludes'
+          @passages[k][:exclude_from_output] = true # includes should already have been handled above
+        elsif @passages[k][:tags].include? 'stylesheet'
+          story_css &lt;&lt; &quot;#{@passages[k][:content]}\n&quot;
+          @passages[k][:exclude_from_output] = true
+        elsif @passages[k][:tags].include? 'script'
+          @story_js &lt;&lt; &quot;#{@passages[k][:content]}\n&quot;
+          @passages[k][:exclude_from_output] = true
+        elsif @passages[k][:tags].include? 'twee2'
+          eval @passages[k][:content]
+          @passages[k][:exclude_from_output] = true
+        else
+          @passages[k][:pid] = (pid += 1)
+        end
+      end
+      @story_start_pid = (@passages[@story_start_name] || {pid: 1})[:pid]
+      # Generate XML in Twine 2 format
+      @story_data = Builder::XmlMarkup.new
+      # TODO: what is tw-storydata's &quot;options&quot; attribute for?
+      @story_data.tag!('tw-storydata', {
+                                        name: Twee2::build_config.story_name,
+                                   startnode: @story_start_pid,
+                                     creator: 'Twee2',
+                         'creator-version' =&gt; Twee2::VERSION,
+                                        ifid: Twee2::build_config.story_ifid,
+                                      format: '{{STORY_FORMAT}}',
+                                     options: ''
+                      }) do
+        @story_data.style(story_css, role: 'stylesheet', id: 'twine-user-stylesheet', type: 'text/twine-css')
+        @story_data.script('{{STORY_JS}}', role: 'script', id: 'twine-user-script', type: 'text/twine-javascript')
+        @passages.each do |k,v|
+          unless v[:exclude_from_output]
+            @story_data.tag!('tw-passagedata', { pid: v[:pid], name: k, tags: v[:tags].join(' '), position: v[:position] }, v[:content])
+          end
+        end
+      end
+    end
+
+    # Returns the rendered XML that represents this story
+    def xmldata
+      data = @story_data.target!
+      data.gsub('{{STORY_JS}}', @story_js)
+    end
+
+    # Runs HAML, Coffeescript etc. preprocessors across each applicable passage
+    def run_preprocessors
+      @passages.each_key do |k|
+        # HAML
+        if @passages[k][:tags].include? 'haml'
+          @passages[k][:content] = Haml::Engine.new(@passages[k][:content], HAML_OPTIONS).render
+          @passages[k][:tags].delete 'haml'
+        end
+        # Coffeescript
+        if @passages[k][:tags].include? 'coffee'
+          @passages[k][:content] = CoffeeScript.compile(@passages[k][:content], COFFEESCRIPT_OPTIONS)
+          @passages[k][:tags].delete 'coffee'
+        end
+        # SASS / SCSS
+        if @passages[k][:tags].include? 'sass'
+          @passages[k][:content] =  Sass::Engine.new(@passages[k][:content], :syntax =&gt; :sass).render
+        end
+        if @passages[k][:tags].include? 'scss'
+          @passages[k][:content] =  Sass::Engine.new(@passages[k][:content], :syntax =&gt; :scss).render
+        end
+      end
+    end
+  end
+end
+</code></pre>
+<h2 id="si-ça-marche">Si ! Ça marche</h2>
+<p>Et pour vous montrez que tout ça fonctionne de façon satisfaisante, j&rsquo;ai mis sur <em>Github</em> un dépôt contenant la version à la sauce <em>Twee2</em> de mon démonstrateur <a href="https://github.com/marathon67/m_monde-twee2">Le mini-monde</a>.</p>
+<p>Mes excuses enfin aux lecteurs pour lesquels une bonne partie de cet article n&rsquo;était que charabia indigeste. J&rsquo;écris mes billets suivant deux rythmes, deux planifications différentes.
+ Il y a d&rsquo;abord ceux d&rsquo;actualité : une manip&rsquo; que je viens de mener, une découverte du moment que j&rsquo;ai envie de partager.
+ Il y a (aura) aussi des billets à la parution plus <em>raisonnée</em>, plus pédagogique, prenant les choses par leur commencement. Je reviendrais donc dans cette série là sur l&rsquo;installation de <em>Ruby</em> ou le choix des formats d&rsquo;histoire pour <em>Twine</em>.</p></section><footer class="billet__meta"><p><strong>Catégories :</strong> <a href="/categories/twine/">Twine</a></p><p><strong>Mis à jour :</strong> <time datetime="2017-03-07">07/03/2017</time></p></footer><nav class="pagination pagination--billets"><a href="/twine/ready-made-css/" title="Feuilles de style ready-made pour Sugarcube">Précédent</a><a href="/photo/creer-des-images-haute-definition-zoomables/" title="Afficher des images en haute définition">Suivant</a></nav></article></main></div>
+  <footer class="pied">
+    <ul class="pied__suivre">
+      <li><strong>Nous suivre :</strong></li>
+      <li><a rel="me" href="https://mastouille.fr/@hans_trapp">Mastodon</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/marathon67">GitHub</a></li>
+      <li><a href="/feed.xml">Flux RSS</a></li>
+    </ul>
+    <p>&copy; 2026 Pierre Kessler. Site fabriqué à la main à partir de fichiers Markdown et hébergé par GitHub Pages.</p>
+  </footer>
+</body>
+</html>

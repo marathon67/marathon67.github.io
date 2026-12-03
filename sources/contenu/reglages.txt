@@ -1,0 +1,19 @@
+# Réglages généraux du site. Une ligne = "nom: valeur".
+titre: Bac à Sable
+url: https://www.bac-a-sable.eu
+auteur: Pierre Kessler
+description: Mon terrain de jeux : *Twine*, *Jekyll* et *photos augmentées* ou pas.
+accroche: Où l'on parle principalement d'écriture de fiction numérique avec *Twine*, de photos, souvent *enrichies*, et de publication en ligne avec *Jekyll*
+profil_nom: Bienvenue...
+profil_bio: Sur le terrain de jeu d'un éternel apprenti... depuis l'époque de la disquette en pierre polie.
+profil_lieu: Pays de Hanau
+profil_avatar: /assets/images/avatar.jpg
+lien_github: marathon67
+lien_flickr: piekes
+lien_mastodon: https://mastouille.fr/@hans_trapp
+billets_par_page: 7
+mots_par_minute: 150
+image_accueil: /assets/images/bandeau_agrion01.jpg
+legende_accueil: Photo P. Kessler
+# Aventures hébergées dans d'autres dépôts GitHub (même nom de domaine) : ne pas signaler comme liens cassés
+projets_externes: /mini-monde/ /agneau/ /chaperon/

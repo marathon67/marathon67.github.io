@@ -1,0 +1,5 @@
+# Anciennes adresses du site qui n'existent plus : une ligne = "ancienne -> nouvelle"
+/archive/ -> /year/
+/page-archive/ -> /year/
+/sitemap/ -> /year/
+/tags/ -> /categories/

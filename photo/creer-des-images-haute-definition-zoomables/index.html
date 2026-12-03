@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afficher des images en haute définition - Bac à Sable</title>
+  <meta name="description" content="Étape “traitement de l’image en grand format” dans le processus de création de photos Gigapixels consultables en ligne.">
+  <link rel="canonical" href="https://www.bac-a-sable.eu/photo/creer-des-images-haute-definition-zoomables/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Afficher des images en haute définition - Bac à Sable">
+  <meta property="og:description" content="Étape “traitement de l’image en grand format” dans le processus de création de photos Gigapixels consultables en ligne.">
+  <meta property="og:url" content="https://www.bac-a-sable.eu/photo/creer-des-images-haute-definition-zoomables/">
+  <meta property="og:image" content="https://www.bac-a-sable.eu/assets/images/bandeau_agrion01.jpg">
+  <link rel="alternate" type="application/atom+xml" title="Bac à Sable" href="/feed.xml">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="saut" href="#contenu">Aller au contenu</a>
+  <header class="menu"><input type="checkbox" id="menu-bouton" class="menu__case" aria-label="Afficher le menu"><label for="menu-bouton" class="menu__bouton"><span></span></label><a class="menu__titre" href="/">Bac à Sable</a><nav class="menu__liens" aria-label="Menu principal"><ul><li><a href="/categories/twine/">Twine</a></li><li><a href="/aventures/">Aventures</a></li><li><a href="/categories/jekyll/">Jekyll</a></li><li><a href="/categories/photo/">Photo</a></li><li><a href="/collection-archive/">Mégapixels</a></li><li><a href="/categories/divers/">Divers</a></li><li><a href="/about/">À propos</a></li></ul></nav></header>
+  <div class="bandeau" style="background-color: #266226;"><div class="bandeau__texte"><h1>Afficher des images en haute définition</h1><p class="bandeau__resume">Étape &ldquo;traitement de l&rsquo;image en grand format&rdquo; dans le processus de création de photos <em>Gigapixels</em> consultables en ligne.</p><p class="bandeau__meta">5 minutes de lecture</p></div></div>
+  <div class="principal"><aside class="lateral"><nav class="lateral__nav" aria-label="Navigation complémentaire"><h4>Archives</h4><ul><li><a href="/year/">Par année</a></li><li><a href="/categories/">Par catégories</a></li></ul><h4>Références</h4><ul><li><a href="https://openseadragon.github.io/" rel="noopener">OpenSeaDragon</a></li><li><a href="http://zerenesystems.com/cms/stacker" rel="noopener">Zerene Stacker</a></li><li><a href="http://hugin.sourceforge.net/" rel="noopener">Hugin</a></li><li><a href="http://www.picolay.de/" rel="noopener">Picolay</a></li><li><a href="http://extreme-macro.co.uk/" rel="noopener">Extreme Macro</a></li><li><a href="https://www.flickr.com/groups/insects-field-stacks/pool/" rel="noopener">Arthropods - field stacks</a></li><li><a href="https://www.flickr.com/groups/insects-studio-stacks/pool/" rel="noopener">Arthropods - studio stacks</a></li><li><a href="https://www.flickr.com/photos/johnhallmen/" rel="noopener">John Hallmèn</a></li><li><a href="http://bugs.adrianthysse.com/" rel="noopener">Splendour Awaits</a></li><li><a href="http://lemondeminuscule.com/" rel="noopener">Le monde minuscule</a></li></ul></nav></aside><main id="contenu" class="contenu"><article class="billet"><section class="billet__texte"><p>[TOC]
+Je vous propose aujourd&rsquo;hui, toujours avec des outils libres et gratuits, d&rsquo;afficher des images en haute définition sur votre site web. Vous pourrez en exploiter tous les détails en vous y déplaçant et en zoomant à volonté. Voyez ici un exemple de réalisation en ligne sur ce site.</p>
+<h2 id="les-outils">Les outils</h2>
+<h3 id="vips">VIPS</h3>
+<p><a href="http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS">VIPS</a> est un logiciel de traitement graphique en ligne de commande, extrêmement puissant. Nous ne ferons ici qu&rsquo;en effleurer les possibilités. <em>VIPS</em> nous servira à découper l&rsquo;image d&rsquo;origine en un grand nombre de carreaux permettant des opérations de <em>zooming</em> et un affichage fluide.</p>
+<p>Si votre machine tourne sous <em>Linux</em>, <em>VIPS</em> fait à priori partie de votre distribution. Tapez <code>$ vips -v</code> dans un terminal pour le vérifier. Sinon, installez le package <em>VIPS</em> par la méthode habituelle.</p>
+<p>Sous <em>Windows</em> ou <em>Mac</em> : le site <em>VIPS</em> vous propose des téléchargements adaptés à votre système. Installez <em>VIPS</em> par ce moyen.</p>
+<p>Il existe une interface graphique à <em>VIPS</em>, baptisée <em>NIPS2</em>. Je la trouve inutilement lourde et compliquée pour l&rsquo;utilisation très simple que nous allons faire.</p>
+<h3 id="openseadragon">OpenSeadragon</h3>
+<p><a href="https://openseadragon.github.io/">OpenSeadragon</a> (<em>l&rsquo;hippocampe libre</em>) est un visualisateur d&rsquo;images zoomables en haute définition. Il est <em>open source</em> et réalisé entièrement en Javascript. <em>OpenSeadragon</em> fonctionne aussi bien en local, sur votre clé USB par exemple, qu&rsquo;en ligne sur un serveur distant. Comme il va être contenu dans une simple page web, vous pourrez l&rsquo;utiliser à volonté sous <em>Linux</em>, <em>Windows</em> ou <em>Mac</em>.</p>
+<ul>
+<li>Téléchargez l&rsquo;archive disponible en première page du site.</li>
+<li>Créez un dossier de travail sur votre ordinateur. Appelez-le <code>zoom</code> pour simplifier.</li>
+<li>Décompactez-y votre archive.</li>
+</ul>
+<h2 id="découpons-limage">Découpons l&rsquo;image</h2>
+<p>Je suppose pour ce billet que vous disposez déjà d&rsquo;une image en grand format. Que ce soit le <em>scan</em> d&rsquo;une page de registres paroissiaux, un grand panorama<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup> que vous avez réalisé vous même, un tableau mis en ligne par un musée<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup> ou une photo issue d&rsquo;une agence spatiale<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup>.
+Dans de nombreux cas, l&rsquo;image <em>telle quelle</em> produite par un appareil photo d&rsquo;une bonne définition sera suffisante. Pour notre démonstration, j&rsquo;ai choisi une photo de la <a href="http://imgsrc.hubblesite.org/hvi/uploads/image_file/image_attachment/29604/ps16_16x20.jpg">Nébuleuse d&rsquo;Orion</a> (3,29 Mo) disponible sur le site du télescope spatial. Je la renomme <code>orion.jpg</code>.</p>
+<p>Procédons au découpage proprement dit :</p>
+<ul>
+<li>ouvrez un terminal de commande</li>
+<li>entrez-y la ligne suivante : <code>vips dzsave orion.jpg orion</code></li>
+</ul>
+<figure><img alt="VIPS" src="/assets/images/vips01.jpg" /><figcaption>VIPS</figcaption></figure>
+<p>La capture ci-dessus vous montre à la fois le terminal et le résultat produit dans l&rsquo;explorateur de fichiers :</p>
+<ul>
+<li><code>orion.dzi</code> est un fichier de métadonnées permettant l&rsquo;affichage de votre image</li>
+<li><code>orion_files</code> est un dossier renfermant tous les carrés de l&rsquo;image découpée</li>
+<li>les 13 sous-dossiers, contiennent des carrés d&rsquo;image, regroupés par niveau de zoom</li>
+</ul>
+<p>Pour compléter, je crée dans <em>The Gimp</em> une vignette en 256x256 pixels, que je nomme <code>orion_th.jpg</code><sup id="fnref:4"><a class="footnote-ref" href="#fn:4">4</a></sup>.</p>
+<h3 id="un-espace-de-travail">Un espace de travail</h3>
+<p><img alt="VIPS" class="align-left" src="/assets/images/vips02.jpg" />
+Pour tout processus de création informatique, il est primordial de ranger ses fichiers selon une arborescence réfléchie.</p>
+<p>Pour en obtenir une semblable à la mienne :</p>
+<ul>
+<li>Allez dans votre dossier <code>zoom</code></li>
+<li>Créez un sous-dossier <code>scripts</code> et un sous-dossier <code>giga</code></li>
+<li>Dans giga, copiez le fichier <code>openseadragon.min.js</code> et le dossier <code>images</code> tirés de l&rsquo;archive d&rsquo;<em>OpenSeadragon</em>.</li>
+<li>Déplacez dans giga le fichier <code>orion.dzi</code> et le dossier <code>orion_files</code></li>
+</ul>
+<h2 id="la-page-web">La page Web</h2>
+<p>Pour afficher notre nébuleuse, il ne nous manque plus une page HTML à visiter avec notre navigateur.</p>
+<ul>
+<li>Créez dans votre dossier zoom un nouveau fichier <code>index.html</code></li>
+<li>Ouvrez-le dans votre éditeur de code favori<sup id="fnref:5"><a class="footnote-ref" href="#fn:5">5</a></sup></li>
+<li>Copiez-y le code ci-dessous</li>
+<li>Enregistrez</li>
+</ul>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;meta charset='utf-8'&gt;
+    &lt;title&gt;OpenSeadragon&lt;/title&gt;
+  &lt;link rel='stylesheet' type='text/css' media='screen' href='zoom.css'/&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div id=&quot;zoomDiv&quot; class=&quot;openseadragon front-page&quot;&gt;&lt;/div&gt;
+        &lt;script src=&quot;scripts/openseadragon.min.js&quot;&gt;&lt;/script&gt;
+        &lt;script type=&quot;text/javascript&quot;&gt;
+        OpenSeadragon({
+        id:              &quot;zoomDiv&quot;,
+        prefixUrl:       &quot;scripts/images/&quot;,
+        tileSources:     &quot;giga/orion.dzi&quot;
+        });
+        &lt;/script&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<h3 id="une-pincée-de-css">Une pincée de css</h3>
+<p>Pour rendre les choses un peu plus élégantes, rajoutons une feuille de style.</p>
+<ul>
+<li>Créez dans votre dossier zoom un nouveau fichier <code>zoom.css</code></li>
+<li>Ouvrez-le dans votre éditeur de code favori</li>
+<li>Copiez-y le code ci-dessous</li>
+<li>Enregistrez</li>
+</ul>
+<pre><code class="language-css">body {
+   margin:     0;
+   color:          #333;
+   background-color: #121621;/*#0e182e;*/
+}
+
+.openseadragon
+{
+   width:      800px;
+   height:     600px;
+   border:     1px solid black;
+   color:      #333; /* text color for messages */
+   background-color: black;
+}
+</code></pre>
+<h2 id="et-voilà">Et voilà !</h2>
+<p>Il vous reste maintenant à ouvrir <code>index.html</code> dans votre navigateur et vérifier que tout fonctionne. Voyez mon <a href="https://www.bac-a-sable.eu/gigapics/">exemple</a> sur Github.
+Évidemment il vous faudrait encore enrichir la feuille de style pour adapter le <em>look</em> d&rsquo;<em>OpenSeadragon</em> à celui de votre site.
+Je vous montre dans un tout prochain billet ce que cela donne intégré dans mon site <em>Jeckyll</em>.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Nous verrons dans un prochain billet la <em>fabrication</em> de telles images.&#160;<a class="footnote-backref" href="#fnref:1" title="Retour à la note 1">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>Parcourez par exemple les collections du <a href="http://www.metmuseum.org/art/collection">Metropolitan Museum of Art</a> de New-York.&#160;<a class="footnote-backref" href="#fnref:2" title="Retour à la note 2">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>Allez faire votre <em>marché</em> sur le site du téléscope spatial <a href="http://hubblesite.org/images/wallpaper">Hubble</a>.&#160;<a class="footnote-backref" href="#fnref:3" title="Retour à la note 3">&#8617;</a></p>
+</li>
+<li id="fn:4">
+<p><code>_th</code> comme <em>thumbnail</em>, miniature en anglais.&#160;<a class="footnote-backref" href="#fnref:4" title="Retour à la note 4">&#8617;</a></p>
+</li>
+<li id="fn:5">
+<p>En ce qui me concerne, et depuis un bout de temps, c&rsquo;est <a href="https://atom.io/">Atom</a>.&#160;<a class="footnote-backref" href="#fnref:5" title="Retour à la note 5">&#8617;</a></p>
+</li>
+</ol>
+</div></section><footer class="billet__meta"><p><strong>Catégories :</strong> <a href="/categories/photo/">Photo</a></p><p><strong>Mis à jour :</strong> <time datetime="2017-03-08">08/03/2017</time></p></footer><nav class="pagination pagination--billets"><a href="/twine/twee2-mise-ajour/" title="Twee2 : mise à jour">Précédent</a><a href="/twine/twinetraduiresugarcube/" title="Traduire Sugarcube">Suivant</a></nav></article></main></div>
+  <footer class="pied">
+    <ul class="pied__suivre">
+      <li><strong>Nous suivre :</strong></li>
+      <li><a rel="me" href="https://mastouille.fr/@hans_trapp">Mastodon</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/marathon67">GitHub</a></li>
+      <li><a href="/feed.xml">Flux RSS</a></li>
+    </ul>
+    <p>&copy; 2026 Pierre Kessler. Site fabriqué à la main à partir de fichiers Markdown et hébergé par GitHub Pages.</p>
+  </footer>
+</body>
+</html>
